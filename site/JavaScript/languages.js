@@ -271,9 +271,9 @@
     cofounder: ['Co-founder of ', 'Сооснователь ', 'ผู้ร่วมก่อตั้ง '],
     aboutme: ['About Me', 'Обо мне', 'เกี่ยวกับผม'],
     role: [
-      'Software Engineer & Co-founder of ShumDev',
-      'Инженер-программист и сооснователь ShumDev',
-      'วิศวกรซอฟต์แวร์และผู้ร่วมก่อตั้ง ShumDev',
+      'Full-Stack Software Engineer & Co-founder of ShumDev',
+      'Full-Stack инженер-программист и сооснователь ShumDev',
+      'วิศวกรซอฟต์แวร์ฟูลสแตกและผู้ร่วมก่อตั้ง ShumDev',
     ],
     philosophy: [
       'Built on engineering.',
@@ -286,9 +286,9 @@
       'ขับเคลื่อนด้วยวิสัยทัศน์',
     ],
     bio1: [
-      'Software engineer, entrepreneur and co-founder of ShumDev, focused on building reliable, scalable and thoughtfully designed digital products.',
-      'Инженер-программист, предприниматель и сооснователь ShumDev, специализирующийся на создании надёжных, масштабируемых и продуманных цифровых продуктов.',
-      'ผมเป็นวิศวกรซอฟต์แวร์ ผู้ประกอบการ และผู้ร่วมก่อตั้ง ShumDev มุ่งเน้นการสร้างผลิตภัณฑ์ดิจิทัลที่เชื่อถือได้ รองรับการขยายตัว และได้รับการออกแบบอย่างรอบคอบ',
+      'Full-stack software engineer, entrepreneur and co-founder of ShumDev, focused on building reliable, scalable and thoughtfully designed digital products.',
+      'Full-Stack инженер-программист, предприниматель и сооснователь ShumDev, специализирующийся на создании надёжных, масштабируемых и продуманных цифровых продуктов.',
+      'ผมเป็นวิศวกรซอฟต์แวร์ฟูลสแตก ผู้ประกอบการ และผู้ร่วมก่อตั้ง ShumDev มุ่งเน้นการสร้างผลิตภัณฑ์ดิจิทัลที่เชื่อถือได้ รองรับการขยายตัว และได้รับการออกแบบอย่างรอบคอบ',
     ],
     bio2: [
       'I specialize in frontend development while maintaining strong backend engineering skills, allowing me to approach projects from a full-stack perspective. I value clean architecture, structured development processes, attention to detail and clear communication.',
@@ -331,9 +331,9 @@
     ],
     dialogtitle: ['Let’s talk.', 'Давайте обсудим.', 'มาคุยกัน'],
     meta: [
-      'Pavel Shumilov — Software Engineer and co-founder of ShumDev.',
-      'Павел Шумилов — инженер-программист и сооснователь ShumDev.',
-      'พาเวล ชูมิลอฟ — วิศวกรซอฟต์แวร์และผู้ร่วมก่อตั้ง ShumDev',
+      'Pavel Shumilov — Full-Stack Software Engineer and co-founder of ShumDev.',
+      'Павел Шумилов — Full-Stack инженер-программист и сооснователь ShumDev.',
+      'พาเวล ชูมิลอฟ — วิศวกรซอฟต์แวร์ฟูลสแตกและผู้ร่วมก่อตั้ง ShumDev',
     ],
     pagetitle: [
       'Pavel Shumilov | ShumDev',
