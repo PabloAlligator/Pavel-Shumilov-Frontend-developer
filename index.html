@@ -1,587 +1,802 @@
-<!DOCTYPE html>
-<html lang="en, ru">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <link rel="stylesheet" href="site/styles/style1.css">
-    <link rel="shortcut icon" href="site/img/croco.png">
-    <title>Pavel Shumilov | Frontend Developer</title>
-</head>
-
-<body>
-
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Pavel Shumilov — Software Engineer and founder of ShumDev."
+    />
+    <meta name="theme-color" content="#DADCE0" />
+    <title>Pavel Shumilov | ShumDev</title>
+    <link rel="icon" href="site/img/hero/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="site/styles/style1.css" />
+  </head>
+  <body>
     <main>
-        <div class="preloader">
-            <canvas id="preloader"></canvas>
-        </div>
-
-        <button class="burger-menu" id="burgerMenu">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
-
-        <nav class="navbar">
-            <ul class="navbar-links">
-                <li class="navbar-links-li">
-                    <a href="#Home">Главная</a>
-                </li>
-
-                <li class="navbar-links-li">
-                    <a href="#Projects">Проекты</a>
-                </li>
-
-                <li class="navbar-links-li">
-                    <a href="#About">Обо мне</a>
-                </li>
-            </ul>
-
-
-
-            <!-- Бургер-меню -->
-            <div class="burger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-
-            <div class="menu-overlay" id="menuOverlay" aria-hidden="true" role="dialog" aria-label="Главное меню">
-                <div class="menu-panel" role="document">
-                    <!-- <button class="menu-close" aria-label="Закрыть меню">&times;</button> -->
-
-                    <nav class="menu-nav" aria-label="Навигация">
-                        <ul>
-                            <li><a href="#Home">Главная</a></li>
-                            <li><a href="#About">Обо мне</a></li>
-                            <li><a href="#Projects">Проекты</a></li>
-                            <li><a href="#Skills">Навыки</a></li>
-                            <li><a href="#Education">Образование</a></li>
-                            <li><a href="#reviews">Отзывы</a></li>
-                            <li><a href="#Contact">Контакты</a></li>
-                        </ul>
-                    </nav>
-
-                    <div class="menu-socials">
-                        <a href="https://vk.com/away.php?to=https%3A%2F%2Ft.me%2FWinnerInYourselfWar&utf=1"><img
-                                src="site/img/icons8-tg-64.png" alt="tg" /></a>
-                        <a href="#"><img src="site/img/icons8-insta-64.png" alt="insta" /></a>
-                        <a href="https://vk.com/pasha_shum785"><img src="site/img/icons8-vk-64.png" alt="vk" /></a>
-                    </div>
+      <!-- engineering scene -->
+      <div class="engineering-track" id="home">
+        <div class="engineering-stage">
+          <!-- hero -->
+          <section class="hero" aria-label="Pavel Shumilov — introduction">
+            <!-- hero header -->
+            <header class="hero__header">
+              <a class="brand" href="#home" aria-label="ShumDev — home"
+                ><img
+                  src="site/img/hero/mark.svg"
+                  width="36"
+                  height="28"
+                  alt=""
+                /><span>SHUMDEV</span></a
+              >
+              <!-- hero navigation -->
+              <nav class="hero__nav" aria-label="Primary navigation">
+                <a
+                  class="hero__nav-link hero__nav-link--active"
+                  href="#home"
+                  aria-current="page"
+                  >Home</a
+                >
+                <a class="hero__nav-link" href="#about">About</a>
+                <a class="hero__nav-link" href="#technologies">Technologies</a>
+                <button
+                  type="button"
+                  class="hero__nav-link"
+                  disabled
+                  title="Coming in a later stage"
+                >
+                  Journey
+                </button>
+                <button
+                  type="button"
+                  class="hero__nav-link"
+                  disabled
+                  title="Coming in a later stage"
+                >
+                  Contact
+                </button>
+              </nav>
+              <!-- header actions -->
+              <div class="hero__header-right">
+                <div class="hero__clock" aria-label="Krasnoyarsk time">
+                  <span>UTC+7 / RUSSIA</span><time id="hero-clock">UTC+7</time>
                 </div>
+                <button
+                  type="button"
+                  class="hero__menu-toggle"
+                  aria-expanded="false"
+                  aria-controls="hero-menu"
+                >
+                  <span class="hero__menu-icon" aria-hidden="true"></span>MENU
+                </button>
+              </div>
+              <nav
+                class="hero__menu"
+                id="hero-menu"
+                aria-label="Expanded navigation"
+                hidden
+              >
+                <a href="#home" aria-current="page">Home</a
+                ><a href="#about">About</a><a href="#technologies">Technologies</a
+                ><button type="button" disabled>
+                  Journey <small>Soon</small></button
+                ><button type="button" disabled>
+                  Contact <small>Soon</small>
+                </button>
+              </nav>
+            </header>
+            <!-- hero wordmark -->
+            <div class="hero__wordmark" aria-hidden="true">
+              <span>SHUMDEV</span>
             </div>
-        </nav>
-
-        <div class="shadow"></div>
-
-        <!-- это главный экран=секция один -->
-        <div class="section__one" id="Home">
-            <img class="section__one-animated-tl" src="site/img/tr.png" alt="">
-            <img class="section__one-animated-rm" src="site/img/bm.png" alt="">
-            <img class="section__one-animated-bl" src="site/img/br.png" alt="">
-            <img class="section__one-animated-br" src="site/img/bl.png" alt="">
-            <img class="section__one-animated-tr" src="site/img/tl.png" alt="">
-
-            <div class="section__one-hgh">
-                <h1>
-                    <span class="first">C</span>
-                    <span class="first">o</span>
-                    <span class="first">d</span>
-                    <span class="first">e</span>
-                    <span class="first">r</span> <br>
-                    <span class="X">X</span> <br>
-                    <span class="first">D</span>
-                    <span class="first">r</span>
-                    <span class="first">e</span>
-                    <span class="first">a</span>
-                    <span class="first">m</span>
-                    <span class="first">e</span>
-                    <span class="first">r</span>
-                </h1>
+            <!-- hero portrait -->
+            <div class="hero__portrait" aria-hidden="true">
+              <img
+                src="site/img/hero/portrait.webp"
+                alt=""
+                width="1057"
+                height="928"
+                fetchpriority="high"
+              />
             </div>
-
-            <div class="section__one-mdl">
-                <h4>Ваш бизнес заслуживает сайт, который продает 24/7</h4>
-                <br>
-                <h4>Создаю лендинги, корпоративные сайты и SPA-приложения на JavaScript</h4>
+            <!-- hero text -->
+            <div class="hero__intro">
+              <p class="hero__eyebrow">
+                <span aria-hidden="true"></span>Creative Developer / IT Company
+              </p>
+              <h1 class="hero__title">
+                <span>We build digital</span><span>systems that</span
+                ><span>move <em>business.</em></span>
+              </h1>
+              <p class="hero__tagline">
+                <span class="hero__slashes" aria-hidden="true"
+                  ><i></i><i></i><i></i></span
+                >Engineering. Design. Reliability.
+              </p>
+              <!-- hero buttons -->
+              <div class="hero__actions">
+                <button
+                  class="hero__button hero__button--primary"
+                  type="button"
+                  data-action="contact"
+                  aria-haspopup="dialog"
+                >
+                  Let’s Talk
+                </button>
+                <a
+                  class="hero__button hero__button--secondary"
+                  href="#technologies"
+                  >Explore Tech</a
+                >
+              </div>
             </div>
-
-            <div class="section__one-low">
-                <a class="connect" href="#form">
-                    Начать проект
-                    <!-- <img src="site/img/icons8-right-48 (1).png" alt="" height="39px" width="39px"> -->
-                </a>
-                <a class="tg" href="https://t.me/FrontendPavel">
-                    @FrontendPavel
-                </a>
-            </div>
-        </div>
-
-        <!-- вторая секция -->
-        <div class="section__two" id="About">
-            <div class="section__two-title">
-                <h5>ОБО МНЕ</h5>
-                <h3>Обо мне</h3>
-            </div>
-
-            <div class="section__two-imgtext">
-
-                <div class="section__two-img">
-                    <img src="site/img/1me.PNG" alt="">
+            <!-- hero feature slider -->
+            <aside
+              class="feature"
+              aria-label="Engineering principles"
+              aria-roledescription="carousel"
+            >
+              <div class="feature__art" data-art="0" aria-hidden="true">
+                <div class="feature__layers"><i></i><i></i><i></i></div>
+              </div>
+              <div class="feature__body">
+                <p class="feature__title" aria-live="polite">
+                  Systems to<br />scale.
+                </p>
+                <div class="feature__footer">
+                  <div
+                    class="feature__indicators"
+                    aria-label="Select a principle"
+                  >
+                    <button
+                      type="button"
+                      aria-label="Systems to scale"
+                      aria-pressed="true"
+                    ></button
+                    ><button
+                      type="button"
+                      aria-label="Design with purpose"
+                      aria-pressed="false"
+                    ></button
+                    ><button
+                      type="button"
+                      aria-label="Built to perform"
+                      aria-pressed="false"
+                    ></button>
+                  </div>
+                  <div class="feature__controls">
+                    <button
+                      type="button"
+                      data-step="-1"
+                      aria-label="Previous principle"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="m14 7-5 5 5 5" />
+                      </svg></button
+                    ><button
+                      type="button"
+                      data-step="1"
+                      aria-label="Next principle"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="m10 7 5 5-5 5" />
+                      </svg>
+                    </button>
+                  </div>
                 </div>
-
-                <div class="section__two-text">
-                    <h2>Привет! <span>Это Павел</span></h2>
-
-                    <p>Меня зовут Павел Шумилов — я фронтенд-разработчик с более чем двухлетним опытом создания
-                        веб-сайтов и пользовательских интерфейсов. <br>
-                        У меня красный диплом по направлению «Разработка веб-приложений», а также образование в сфере
-                        туризма (СФУ, выпуск 2025).
-                        <br>
-                        Я создаю чистые, быстрые и адаптивные сайты на HTML, CSS, JavaScript и React.
-                        Работаю аккуратно, внимательно к деталям и всегда довожу проект до результата.
-                        <br>
-                        Сейчас я также являюсь автором концепции инновационного веб-приложения для туризма в России и
-                        Республике Хакасия — проект, который вскоре выйдет в Google Play и App Store. Этот опыт
-                        позволяет мне понимать, как создавать сервисы, которые действительно решают задачи пользователей
-                        и бизнеса.
-                        <br>
-                        Если вам нужен современный сайт, доработка, адаптив или интерфейс — буду рад помочь.
+              </div>
+            </aside>
+            <!-- hero info panel -->
+            <div class="hero__info">
+              <span
+                ><i class="hero__dot hero__dot--accent" aria-hidden="true"></i
+                >3+ Years Exp</span
+              ><span
+                ><i class="hero__dot" aria-hidden="true"></i>Based in
+                Russia</span
+              ><span class="hero__scroll"
+                ><a href="#technologies"
+                  ><b aria-hidden="true">↓</b> Scroll Down</a
+                ></span
+              >
+            </div>
+          </section>
+          <!-- hero transition -->
+          <div class="engineering-shade" aria-hidden="true"></div>
+          <!-- technologies -->
+          <section
+            class="technologies"
+            id="technologies"
+            aria-labelledby="tech-title"
+          >
+            <!-- technology background -->
+            <div class="tech-room" aria-hidden="true">
+              <div class="tech-room__wall"></div>
+              <div class="tech-room__side tech-room__side--left"></div>
+              <div class="tech-room__side tech-room__side--right"></div>
+              <div class="tech-room__floor"></div>
+              <div class="tech-room__glow"></div>
+            </div>
+            <!-- technology heading -->
+            <header class="tech-heading">
+              <p class="tech-kicker"><i></i> SHUMDEV / ENGINEERING STACK</p>
+              <h2 id="tech-title" tabindex="-1">Technologies<span>.</span></h2>
+              <p class="tech-heading__sub">Full-stack development.</p>
+              <a class="tech-skip" href="#about">Skip gallery</a>
+            </header>
+            <!-- technology cards -->
+            <ol class="tech-cards" aria-label="Technology stack" tabindex="0">
+              <!-- html5 -->
+              <li class="tech-card" data-tech-card>
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span>Frontend</span><span>01 / 18</span>
+                  </div>
+                  <div class="tech-card__art" aria-hidden="true">
+                    <div class="tech-card__ring"></div>
+                    <svg viewBox="0 0 152 152" fill="none" focusable="false">
+                      <path
+                        d="M39 54 18 76l21 22m74-44 21 22-21 22M87 36l-22 80"
+                      /></svg>
+                      <span>HTML</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>HTML5</h3>
+                    <p class="tech-card__description">
+                      Semantic, accessible document structure.
                     </p>
-                </div>
+                    <p class="tech-card__tags">
+                      HTML · Semantic markup · Accessibility
+                    </p>
+                  </div>
+                </article>
+              </li>
+              <!-- css3 -->
+              <li class="tech-card" data-tech-card>
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span>Frontend</span><span>02 / 18</span>
+                  </div>
+                  <div class="tech-card__art" aria-hidden="true">
+                    <div class="tech-card__ring"></div>
+                    <svg viewBox="0 0 152 152" fill="none" focusable="false">
+                      <path
+                        d="m76 22 58 34-58 34-58-34 58-34Zm-58 54 58 34 58-34m-116 20 58 34 58-34"
+                      /></svg>
+                      <span>CSS</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>CSS3</h3>
+                    <p class="tech-card__description">
+                      Responsive interfaces and visual systems.
+                    </p>
+                    <p class="tech-card__tags">
+                      Flexbox · Grid · Responsive design
+                    </p>
+                  </div>
+                </article>
+              </li>
+              <!-- sass / scss -->
+              <li class="tech-card" data-tech-card>
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span>Frontend</span><span>03 / 18</span>
+                  </div>
+                  <div class="tech-card__art" aria-hidden="true">
+                    <div class="tech-card__ring"></div>
+                    <svg viewBox="0 0 152 152" fill="none" focusable="false">
+                      <ellipse
+                        cx="76"
+                        cy="76"
+                        rx="61"
+                        ry="29"
+                        transform="rotate(-35 76 76)"
+                      />
+                      <ellipse
+                        cx="76"
+                        cy="76"
+                        rx="61"
+                        ry="29"
+                        transform="rotate(35 76 76)"
+                      />
+                      <circle cx="76" cy="76" r="11" /></svg>
+                      <span>SCSS</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>Sass / SCSS</h3>
+                    <p class="tech-card__description">
+                      Modular styling and reusable design tokens.
+                    </p>
+                    <p class="tech-card__tags">SCSS · BEM · Design systems</p>
+                  </div>
+                </article>
+              </li>
+              <!-- javascript -->
+              <li class="tech-card" data-tech-card>
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span>Frontend</span><span>04 / 18</span>
+                  </div>
+                  <div class="tech-card__art" aria-hidden="true">
+                    <div class="tech-card__ring"></div>
+                    <svg viewBox="0 0 152 152" fill="none" focusable="false">
+                      <path
+                        d="M56 26H43q-12 0-12 14v20q0 16-14 16 14 0 14 16v20q0 14 12 14h13m40-100h13q12 0 12 14v20q0 16 14 16-14 0-14 16v20q0 14-12 14H96"
+                      /></svg>
+                      <span>JS</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>JavaScript</h3>
+                    <p class="tech-card__description">
+                      Native browser logic and interactive experiences.
+                    </p>
+                    <p class="tech-card__tags">ES modules · DOM · Fetch API</p>
+                  </div>
+                </article>
+              </li>
+              <!-- gsap -->
+              <li class="tech-card" data-tech-card>
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span>Creative development</span><span>05 / 18</span>
+                  </div>
+                  <div class="tech-card__art" aria-hidden="true">
+                    <div class="tech-card__ring"></div>
+                    <svg viewBox="0 0 152 152" fill="none" focusable="false">
+                      <path d="M13 100 39 100 61 47 82 110 107 29 139 29" />
+                      <path d="M13 118H139" /></svg>
+                      <span>GSAP</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>GSAP</h3>
+                    <p class="tech-card__description">
+                      Motion design driven by interaction and scroll.
+                    </p>
+                    <p class="tech-card__tags">
+                      Timeline · ScrollTrigger · CSS 3D
+                    </p>
+                  </div>
+                </article>
+              </li>
+              <!-- node.js -->
+              <li class="tech-card" data-tech-card>
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span>Backend</span><span>06 / 18</span>
+                  </div>
+                  <div class="tech-card__art" aria-hidden="true">
+                    <div class="tech-card__ring"></div>
+                    <svg viewBox="0 0 152 152" fill="none" focusable="false">
+                      <path
+                        d="m76 13 54 31v64l-54 31-54-31V44l54-31ZM76 13v63m54-32L76 76 22 44m54 32v63"
+                      /></svg><span>NODE</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>Node.js</h3>
+                    <p class="tech-card__description">
+                      Server-side JavaScript and application services.
+                    </p>
+                    <p class="tech-card__tags">Node.js · npm · Async I/O</p>
+                  </div>
+                </article>
+              </li>
+              <!-- express.js -->
+              <li class="tech-card" data-tech-card>
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span>Backend</span><span>07 / 18</span>
+                  </div>
+                  <div class="tech-card__art" aria-hidden="true">
+                    <div class="tech-card__ring"></div>
+                    <svg viewBox="0 0 152 152" fill="none" focusable="false">
+                      <rect x="12" y="53" width="36" height="46" rx="6" />
+                      <rect x="104" y="21" width="36" height="36" rx="6" />
+                      <rect x="104" y="95" width="36" height="36" rx="6" />
+                      <path d="M48 76h28V39h28M76 76v37h28" /></svg>
+                      <span>EX</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>Express.js</h3>
+                    <p class="tech-card__description">
+                      Web services, routing and middleware.
+                    </p>
+                    <p class="tech-card__tags">
+                      Express · Zod · Nodemailer · Multer · Sharp
+                    </p>
+                  </div>
+                </article>
+              </li>
+              <!-- postgresql -->
+              <li class="tech-card" data-tech-card>
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span>Data engineering</span><span>08 / 18</span>
+                  </div>
+                  <div class="tech-card__art" aria-hidden="true">
+                    <div class="tech-card__ring"></div>
+                    <svg viewBox="0 0 152 152" fill="none" focusable="false">
+                      <ellipse cx="76" cy="34" rx="49" ry="21" />
+                      <path
+                        d="M27 34v83c0 12 22 22 49 22s49-10 49-22V34M27 62c0 12 22 22 49 22s49-10 49-22M27 89c0 12 22 22 49 22s49-10 49-22"
+                      /></svg                    ><span>PG</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>PostgreSQL</h3>
+                    <p class="tech-card__description">
+                      Relational data models and transactional systems.
+                    </p>
+                    <p class="tech-card__tags">
+                      SQL · Transactions · Data integrity
+                    </p>
+                  </div>
+                </article>
+              </li>
+              <!-- sqlite -->
+              <li class="tech-card" data-tech-card>
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span>Data engineering</span><span>09 / 18</span>
+                  </div>
+                  <div class="tech-card__art" aria-hidden="true">
+                    <div class="tech-card__ring"></div>
+                    <svg viewBox="0 0 152 152" fill="none" focusable="false">
+                      <ellipse cx="76" cy="34" rx="49" ry="21" />
+                      <path
+                        d="M27 34v83c0 12 22 22 49 22s49-10 49-22V34M27 62c0 12 22 22 49 22s49-10 49-22M27 89c0 12 22 22 49 22s49-10 49-22"
+                      /></svg                    ><span>SQL</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>SQLite</h3>
+                    <p class="tech-card__description">
+                      Embedded relational storage for compact applications.
+                    </p>
+                    <p class="tech-card__tags">
+                      SQLite · SQL · Local storage engines
+                    </p>
+                  </div>
+                </article>
+              </li>
+              <!-- prisma orm -->
+              <li class="tech-card" data-tech-card>
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span>Data engineering</span><span>10 / 18</span>
+                  </div>
+                  <div class="tech-card__art" aria-hidden="true">
+                    <div class="tech-card__ring"></div>
+                    <svg viewBox="0 0 152 152" fill="none" focusable="false">
+                      <path
+                        d="M76 12 138 132 14 132 76 12Zm0 0 17 120M14 132 76 83l62 49"
+                      /></svg                    ><span>PRISMA</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>Prisma ORM</h3>
+                    <p class="tech-card__description">
+                      Typed data access, schema models and migrations.
+                    </p>
+                    <p class="tech-card__tags">
+                      Prisma · Migrations · Relations
+                    </p>
+                  </div>
+                </article>
+              </li>
+              <!-- rest api -->
+              <li class="tech-card" data-tech-card>
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span>Backend</span><span>11 / 18</span>
+                  </div>
+                  <div class="tech-card__art" aria-hidden="true">
+                    <div class="tech-card__ring"></div>
+                    <svg viewBox="0 0 152 152" fill="none" focusable="false">
+                      <rect x="12" y="53" width="36" height="46" rx="6" />
+                      <rect x="104" y="21" width="36" height="36" rx="6" />
+                      <rect x="104" y="95" width="36" height="36" rx="6" />
+                      <path d="M48 76h28V39h28M76 76v37h28" /></svg>
+                      <span>API</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>REST API</h3>
+                    <p class="tech-card__description">
+                      Clear interfaces connecting frontend and backend.
+                    </p>
+                    <p class="tech-card__tags">HTTP · JSON · Validation</p>
+                  </div>
+                </article>
+              </li>
+              <!-- linux -->
+              <li class="tech-card" data-tech-card>
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span>Infrastructure</span><span>12 / 18</span>
+                  </div>
+                  <div class="tech-card__art" aria-hidden="true">
+                    <div class="tech-card__ring"></div>
+                    <svg viewBox="0 0 152 152" fill="none" focusable="false">
+                      <rect x="12" y="29" width="128" height="94" rx="8" />
+                      <path d="m33 55 21 20-21 20m34 0h44" /></svg>
+                      <span>LINUX</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>Linux</h3>
+                    <p class="tech-card__description">
+                      Server administration and production environments.
+                    </p>
+                    <p class="tech-card__tags">Linux · SSH · Shell</p>
+                  </div>
+                </article>
+              </li>
+              <!-- nginx -->
+              <li class="tech-card" data-tech-card>
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span>Infrastructure</span><span>13 / 18</span>
+                  </div>
+                  <div class="tech-card__art" aria-hidden="true">
+                    <div class="tech-card__ring"></div>
+                    <svg viewBox="0 0 152 152" fill="none" focusable="false">
+                      <path
+                        d="m76 13 54 31v64l-54 31-54-31V44l54-31ZM76 13v63m54-32L76 76 22 44m54 32v63"
+                      /></svg><span>NGINX</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>Nginx</h3>
+                    <p class="tech-card__description">
+                      Web delivery, reverse proxy and secure transport.
+                    </p>
+                    <p class="tech-card__tags">Nginx · HTTPS · TLS · DNS</p>
+                  </div>
+                </article>
+              </li>
+              <!-- pm2 -->
+              <li class="tech-card" data-tech-card>
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span>Infrastructure</span><span>14 / 18</span>
+                  </div>
+                  <div class="tech-card__art" aria-hidden="true">
+                    <div class="tech-card__ring"></div>
+                    <svg viewBox="0 0 152 152" fill="none" focusable="false">
+                      <path d="M13 100 39 100 61 47 82 110 107 29 139 29" />
+                      <path d="M13 118H139" /></svg>
+                      <span>PM2</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>PM2</h3>
+                    <p class="tech-card__description">
+                      Application processes and production operations.
+                    </p>
+                    <p class="tech-card__tags">
+                      Process management · Logs · Restart
+                    </p>
+                  </div>
+                </article>
+              </li>
+              <!-- git / github -->
+              <li class="tech-card" data-tech-card>
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span>Infrastructure</span><span>15 / 18</span>
+                  </div>
+                  <div class="tech-card__art" aria-hidden="true">
+                    <div class="tech-card__ring"></div>
+                    <svg viewBox="0 0 152 152" fill="none" focusable="false">
+                      <circle cx="42" cy="32" r="10" />
+                      <circle cx="42" cy="120" r="10" />
+                      <circle cx="113" cy="44" r="10" />
+                      <path d="M42 42v68m0-14c0-25 71 0 71-42" /></svg><span>GIT</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>Git / GitHub</h3>
+                    <p class="tech-card__description">
+                      Version control and collaborative development.
+                    </p>
+                    <p class="tech-card__tags">
+                      Git · GitHub · Branches · Releases
+                    </p>
+                  </div>
+                </article>
+              </li>
+              <!-- security -->
+              <li class="tech-card" data-tech-card>
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span>Application security</span><span>16 / 18</span>
+                  </div>
+                  <div class="tech-card__art" aria-hidden="true">
+                    <div class="tech-card__ring"></div>
+                    <svg viewBox="0 0 152 152" fill="none" focusable="false">
+                      <path
+                        d="m76 15 54 21v35c0 33-23 53-54 67-31-14-54-34-54-67V36l54-21Z"
+                      />
+                      <path d="m51 76 16 16 34-35" /></svg><span>SEC</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>Security</h3>
+                    <p class="tech-card__description">
+                      Security-minded application architecture.
+                    </p>
+                    <p class="tech-card__tags">
+                      RBAC · CSRF · CSP · Rate limiting · Password hashing
+                    </p>
+                  </div>
+                </article>
+              </li>
+              <!-- pwa -->
+              <li class="tech-card" data-tech-card>
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span>Web applications</span><span>17 / 18</span>
+                  </div>
+                  <div class="tech-card__art" aria-hidden="true">
+                    <div class="tech-card__ring"></div>
+                    <svg viewBox="0 0 152 152" fill="none" focusable="false">
+                      <rect x="42" y="10" width="68" height="132" rx="12" />
+                      <path d="M60 26h32m-32 99h32m-38-56 14 14 30-29" /></svg><span>PWA</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>PWA</h3>
+                    <p class="tech-card__description">
+                      Installable web applications and notifications.
+                    </p>
+                    <p class="tech-card__tags">
+                      Service Workers · Manifest · Web Push · VAPID
+                    </p>
+                  </div>
+                </article>
+              </li>
+              <!-- artificial intelligence -->
+              <li class="tech-card" data-tech-card>
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span>AI-assisted engineering</span><span>18 / 18</span>
+                  </div>
+                  <div class="tech-card__art" aria-hidden="true">
+                    <div class="tech-card__ring"></div>
+                    <svg viewBox="0 0 152 152" fill="none" focusable="false">
+                      <ellipse
+                        cx="76"
+                        cy="76"
+                        rx="61"
+                        ry="29"
+                        transform="rotate(-35 76 76)"
+                      />
+                      <ellipse
+                        cx="76"
+                        cy="76"
+                        rx="61"
+                        ry="29"
+                        transform="rotate(35 76 76)"
+                      />
+                      <circle cx="76" cy="76" r="11" /></svg><span>AI</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>Artificial Intelligence</h3>
+                    <p class="tech-card__description">
+                      AI-assisted analysis, design and development.
+                    </p>
+                    <p class="tech-card__tags">
+                      ChatGPT · Generative AI · Prompt engineering
+                    </p>
+                  </div>
+                </article>
+              </li>
+            </ol>
+            <!-- active technology caption -->
+            <div class="tech-caption" aria-hidden="true">
+              <p class="tech-caption__category"></p>
+              <p class="tech-caption__name"></p>
+              <p class="tech-caption__description"></p>
+              <p class="tech-caption__tags"></p>
             </div>
-
-            <div class="section__two-socmedia">
-                <h3>Свяжитесь со мной</h3>
-                <a href="https://vk.com/away.php?to=https%3A%2F%2Ft.me%2FWinnerInYourselfWar&utf=1"><img
-                        src="site/img/icons8-tg-64.png" alt="tg"></a>
-                <a href="#"><img src="site/img/icons8-insta-64.png" alt="insta"></a>
-                <a href="https://vk.com/pasha_shum785"><img src="site/img/icons8-vk-64.png" alt="vk"></a>
+            <!-- gallery progress -->
+            <div class="tech-progress" aria-hidden="true">
+              <div class="tech-progress__number">
+                <span>01</span><span>/ 18</span>
+              </div>
+              <div class="tech-progress__track"><i></i></div>
+              <p>SCROLL TO EXPLORE</p>
             </div>
+          </section>
         </div>
-
-        <!-- Проекты = секция три -->
-
-        <div class="Projects" id="Projects">
-            <h2>ПРОЕКТЫ</h2>
-
-            <h3>Проекты</h3>
-
-            <div class="ProjectsLineContainer">
-                <div class="ProjectsLineContainer-left"></div>
-                <div class="ProjectsLineContainer-dot"></div>
-                <div class="ProjectsLineContainer-right"></div>
+      </div>
+      <!-- about -->
+      <section class="about" id="about" aria-labelledby="about-title">
+        <!-- about wordmark -->
+        <div class="about__wordmark" aria-hidden="true">SHUMDEV</div>
+        <div class="about__inner">
+          <!-- about portrait -->
+          <div class="about__visual" data-about-reveal>
+            <div class="about__photo">
+              <img src="site/img/hero/portrait.webp" alt="Pavel Shumilov" width="1057" height="928" loading="lazy" decoding="async" />
             </div>
-
-            <h4>ПРЕДСТАВЛЯЕМЫЕ ИССЛЕДОВАНИЯ ПРИМЕРОВ</h4>
-
-            <div class="project-container">
-                <!-- Левая колонка - проект -->
-                <div class="ProjectsOne">
-                    <a href="https://pabloalligator.github.io/Magaly-Meduna-News/">
-                        <div class="ProjectsOneHead">
-                            <div class="LeftText">
-                                <p>Новостной портал с испанской телезвездой и возможностью прослушивание аудио.
-                                </p>
-                            </div>
-                            <div class="Arrow">
-                                <img src="site/img/Component 1.png" alt="">
-                            </div>
-                        </div>
-                        <div class="ProjectsOneBlock">
-                            <img src="site/img/Снимок экрана 2025-10-22 162510.png" width="300px" alt="">
-                        </div>
-                    </a>
-                </div>
-
-                <!-- Правая колонка - описание -->
-                <div class="project-details-one">
-                    <h3>RPP - News</h3>
-                    <p>Новостной портал</p>
-
-                    <div class="project-description-one">
-                        <h4>Что было сделано:</h4>
-                        <ul>
-                            <li>Адаптивная верстка главной страницы</li>
-                            <li>Интерактивные галереи изображений</li>
-                            <li>Добавление аудиоплеера</li>
-                            <li>Изменен язык на испанский</li>
-                        </ul>
-                    </div>
-
-                    <div class="tech-stack-one">
-                        <span class="tech-tag">HTML5</span>
-                        <span class="tech-tag">SCSS</span>
-                        <span class="tech-tag">JavaScript</span>
-                        <!-- <span class="tech-tag">React</span> -->
-                    </div>
-                </div>
+            <div class="about__founder">
+              <span class="about__founder-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none"><path d="m17 14-10 10 10 10m14-20 10 10-10 10M28 10 20 38" /></svg>
+              </span>
+              <span>Founder of<strong>ShumDev</strong></span>
             </div>
-
-            <!-- Контейнер для второго проекта с двумя колонками -->
-            <div class="project-container">
-                <!-- Левая колонка - проект -->
-                <div class="ProjectsTwo">
-                    <a href="https://swissholidaypark.ch/en">
-                        <div class="ProjectsTwoHead">
-                            <div class="LeftText">
-                                <p>Сайт курортного комплекса в Швейцарии с интерактивными галереями и адаптивным
-                                    дизайном.
-                                </p>
-                            </div>
-                            <div class="Arrow">
-                                <img src="site/img/Component 1.png" alt="">
-                            </div>
-                        </div>
-                        <div class="ProjectsTwoBlock">
-                            <img src="site/img/Снимок экрана 2025-10-16 142426.png" alt="">
-                        </div>
-                    </a>
-                </div>
-
-                <!-- Правая колонка - описание -->
-                <div class="project-details-two">
-                    <h3>Swiss Holiday Park</h3>
-                    <p>Курорт в Швейцарии</p>
-
-                    <div class="project-description">
-                        <h4>Что было сделано:</h4>
-                        <ul>
-                            <li>Адаптивная верстка главной страницы</li>
-                            <li>Интерактивные галереи изображений</li>
-                            <li>UI/UX дизайн интерфейсов</li>
-                            <li>Интеграция с внешним API-сервисом</li>
-                        </ul>
-                    </div>
-
-                    <div class="tech-stack">
-                        <span class="tech-tag">HTML5</span>
-                        <span class="tech-tag">SCSS</span>
-                        <span class="tech-tag">JavaScript</span>
-                    </div>
-                </div>
+          </div>
+          <!-- about content -->
+          <div class="about__content">
+            <div class="about__identity" data-about-reveal>
+              <p class="about__eyebrow"><i aria-hidden="true"></i>About Me</p>
+              <h2 id="about-title">Pavel Shumilov</h2>
+              <p class="about__role">Software Engineer &amp; Founder of ShumDev</p>
             </div>
-
-            <!-- Третий проект -->
-            <div class="project-container">
-                <!-- Левая колонка - проект -->
-                <div class="ProjectsThree">
-                    <a href="https://pabloalligator.github.io/iStudio/">
-                        <div class="ProjectsThreeHead">
-                            <div class="LeftText">
-                                <p>Главная страница сайта IStudio по продаже техники Apple</p>
-                            </div>
-                            <div class="Arrow">
-                                <img src="site/img/Component 1.png" alt="">
-                            </div>
-                        </div>
-                        <div class="ProjectsThreeBlock">
-                            <img src="site/img/istudio.png" width="300px" alt="">
-                        </div>
-                    </a>
-                </div>
-
-                <!-- Правая колонка - описание -->
-                <div class="project-details-three">
-                    <h3>IStudio</h3>
-                    <p>Федеральная сеть по продаже техники Apple</p>
-
-                    <div class="project-description-three">
-                        <h4>Что было сделано:</h4>
-                        <ul>
-                            <li>Адаптивная верстка</li>
-                            <li>Интерактивные галереи</li>
-                            <li>UI/UX дизайн</li>
-                            <li>Ускорение загрузки страницы на 42%</li>
-                        </ul>
-                    </div>
-
-                    <div class="tech-stack-three">
-                        <span class="tech-tag">HTML5</span>
-                        <span class="tech-tag">SCSS</span>
-                        <span class="tech-tag">JavaScript</span>
-                    </div>
-                </div>
+            <!-- about philosophy -->
+            <div class="about__philosophy" data-about-reveal>
+              <p class="about__headline">Built on engineering.<br /><em>Driven by vision.</em></p>
+              <div class="about__bio">
+                <span class="hero__slashes" aria-hidden="true"><i></i><i></i><i></i></span>
+                <p>Software engineer and entrepreneur focused on building reliable, scalable and thoughtful digital products. I combine engineering discipline with a product vision to create systems that solve real problems and move business forward.</p>
+              </div>
             </div>
-
-            <!-- Третий проект -->
-            <div class="project-container">
-                <!-- Левая колонка - проект -->
-                <div class="ProjectsThree ProjectsThree--second">
-                    <a href="#">
-                        <div class="ProjectsThreeHead">
-                            <div class="LeftText">
-                                <p>Продукт временно не доступен, так как находится в разработке!</p>
-                            </div>
-                            <div class="Arrow">
-                                <img src="site/img/Component 1.png" alt="">
-                            </div>
-                        </div>
-                        <div class="ProjectsThreeBlock">
-                            <img src="site/img/Твое Путешествие Хакасия.png" width="300px" alt="">
-                        </div>
-                    </a>
-                </div>
-
-                <!-- Правая колонка - описание -->
-                <div class="project-details-three project-details-three--second">
-                    <h3>Твое Путешествие Хакасия</h3>
-                    <p>Инноционное приложение для туризма в Хакасии</p>
-
-                    <div class="project-description-three">
-                        <h4>Что было сделано:</h4>
-                        <ul>
-                            <li>Адаптивная верстка</li>
-                            <li>Личный кабинет</li>
-                            <li>Страховой модуль</li>
-                            <li>База Данных объектов</li>
-                        </ul>
-                    </div>
-
-                    <div class="tech-stack-three">
-                        <span class="tech-tag">HTML5</span>
-                        <span class="tech-tag">SCSS</span>
-                        <span class="tech-tag">JavaScript</span>
-                    </div>
-                </div>
-            </div>
+            <!-- about facts -->
+            <ul class="about__facts" aria-label="Professional highlights" data-about-reveal>
+              <li class="about__fact">
+                <span class="about__fact-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="m24 6 19 10-19 10L5 16 24 6Zm-19 18 19 10 19-10M5 32l19 10 19-10" /></svg></span>
+                <span>3+ years<br />experience</span>
+              </li>
+              <li class="about__fact">
+                <span class="about__fact-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="m4 18 20-10 20 10-20 10L4 18Zm8 5v10c8 7 16 7 24 0V23m7-5v16" /></svg></span>
+                <span>SFU 2025</span>
+              </li>
+              <li class="about__fact">
+                <span class="about__fact-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="19" r="12" /><path d="m16 29-5 14 9-5 4 5 4-5 9 5-5-14m-13-10 4 4 7-8" /></svg></span>
+                <span>Graduated<br />with honors</span>
+              </li>
+              <li class="about__fact">
+                <span class="about__fact-icon about__fact-icon--brand" aria-hidden="true"><img src="site/img/hero/mark.svg" alt="" width="36" height="28" /></span>
+                <span>Founder of<br />ShumDev</span>
+              </li>
+            </ul>
+          </div>
         </div>
-
-
-        <!-- skills -->
-
-        <div class="skills" id="Skills">
-            <h2 class="skills-bg">НАВЫКИ</h2>
-            <img src="site/img/fdbadaef-8cfa-4e66-97be-e5e2d561416a.png" alt="decor" class="skills-decor">
-
-            <h3>Навыки</h3>
-
-            <div class="skillsLineContainer">
-                <div class="skillsLineContainer-left"></div>
-                <div class="skillsLineContainer-dot"></div>
-                <div class="skillsLineContainer-right"></div>
-            </div>
-
-            <h4>Я ПОСТОЯННО СТАРАЮСЬ УЛУЧШАТЬСЯ</h4>
-
-            <div class="skills-container">
-                <div class="skill-item"><img src="site/img/icons8-html5-48.png" alt="">HTML</div>
-                <div class="skill-item"><img src="site/img/icons8-css3-48.png" alt="">CSS</div>
-                <div class="skill-item"><img src="site/img/icons8-javascript-48.png" alt="">JavaScript</div>
-                <div class="skill-item"><img src="site/img/icons8-реакция-40.png" alt="">ReactJS</div>
-                <div class="skill-item"><img src="site/img/icons8-sass-48.png" alt="">Sass</div>
-                <div class="skill-item"><img src="site/img/icons8-git-48.png" alt="">Git</div>
-                <div class="skill-item"><img src="site/img/icons8-webpack-48.png" alt="">Webpack</div>
-                <div class="skill-item"><img src="site/img/icons8-figma-48.png" alt="">Figma</div>
-                <div class="skill-item"><img src="site/img/icons8-github-48.png" alt="">GitHub</div>
-            </div>
-        </div>
-
-        <!-- EDUCATION -->
-        <div class="education" id="Education">
-            <h2>ОБРАЗОВАНИЕ</h2>
-            <h3>Образование</h3>
-
-            <div class="educationLineContainer">
-                <div class="educationLineContainer-left"></div>
-                <div class="educationLineContainer-dot"></div>
-                <div class="educationLineContainer-right"></div>
-            </div>
-
-            <h4>КРАТКО О ПОДГОТОВКЕ И КУРСАХ</h4>
-
-            <div class="education_content">
-                <div class="education_content-hr" aria-hidden="true"></div>
-
-                <div class="education_content-list">
-                    <article class="education_content-item">
-                        <time class="edu-year">2021 — 2025</time>
-                        <h5 class="edu-school">Сибирский федеральный университет</h5>
-                        <h6 class="edu-degree">Направление: Туризм</h6>
-                        <p class="edu-desc">Базовые знания менеджмента и проектного подхода.</p>
-                    </article>
-
-                    <article class="education_content-item">
-                        <time class="edu-year">2023 — 2024</time>
-                        <h5 class="edu-school">Проф. Переподготовка на базе СФУ: Разработка веб‑приложений</h5>
-                        <h6 class="edu-degree">HTML / CSS / JS / React</h6>
-                        <p class="edu-desc">Красный диплом, практические проекты, адаптивная верстка, работа с API и
-                            React.</p>
-                    </article>
-
-                    <article class="education_content-item">
-                        <time class="edu-year">2024 — н.в.</time>
-                        <h5 class="edu-school">Самообучение и проекты</h5>
-                        <h6 class="edu-degree">Frontend, Tooling, Deployment</h6>
-                        <p class="edu-desc">Git, Webpack, Docker, развёртывание, оптимизация производительности.</p>
-                    </article>
-                </div>
-            </div>
-        </div>
-
-
-        <!-- Rewiews -->
-        <section class="reviews" id="reviews">
-            <h2>ОТЗЫВЫ</h2>
-            <h3>ОТЗЫВЫ</h3>
-
-            <div class="educationLineContainer">
-                <div class="educationLineContainer-left"></div>
-                <div class="educationLineContainer-dot"></div>
-                <div class="educationLineContainer-right"></div>
-            </div>
-
-            <h4>Что говорят мои клиенты?</h4>
-
-            <div class="reviews_content">
-                <div class="reviews_content-list">
-
-                    <div class="reviews_content-item">
-                        <span class="review-stars">⭐⭐⭐⭐⭐</span>
-                        <h4 class="review-name">Ангелина</h4>
-                        <p class="review-text">Павел просто потрясающий! Оперативно выполнил задание, раньше дедлайна.
-                            Быстро внес правки, так как у меня не получалось корректно настроить подпись. Пошагово
-                            помогал установить подпись. Вежлив и тактичен. Спасибо большое за помощь! При возникновении
-                            схожих задач обязательно вернусь к Павлу</p>
-                    </div>
-
-                    <div class="reviews_content-item">
-                        <span class="review-stars">⭐⭐⭐⭐⭐</span>
-                        <h4 class="review-name">Надежда К.</h4>
-                        <p class="review-text">Очень довольна работой. Разработчик создал для нашего салона красоты
-                            отличный сайт. Все сделал оперативно (за 6 дней) и качественно. Проявил себя как грамотный
-                            специалист: помог с выбором дизайна, вносил полезные предложения по функционалу. После
-                            завершения работы настроил хостинг и домен. Вежлив и адекватен в общении. Смело рекомендую.
-                        </p>
-                    </div>
-
-                    <div class="reviews_content-item">
-                        <span class="review-stars">⭐⭐⭐⭐⭐</span>
-                        <h4 class="review-name">Михаил Р.</h4>
-                        <p class="review-text">Благодарю Павла за проделанный труд. Он тщательно выполнил всю работу,
-                            уделял внимание деталям и постоянно предоставлял обратную связь. Задание выполнено в срок,
-                            качественно и по приятной цене. Помог определиться с дизайном, написал код вручную и помог
-                            подключить домен. Всем рекомендую!</p>
-                    </div>
-
-                    <div class="reviews_content-item">
-                        <span class="review-stars">⭐⭐⭐⭐⭐</span>
-                        <h4 class="review-name">Нина Т.</h4>
-                        <p class="review-text">Очень рекомендую Павла! Все было сделано в срок и без нареканий. Лендинг
-                            для интернет-магазина выполнен строго по ТЗ. Всем советую!</p>
-                    </div>
-
-                    <div class="reviews_content-item">
-                        <span class="review-stars">⭐⭐⭐⭐⭐</span>
-                        <h4 class="review-name">Данил К.</h4>
-                        <p class="review-text">Очень рекомендую Павла! Все выполнено в срок, качественно и без
-                            нареканий. Лендинг для интернет-магазина полностью соответствует ТЗ. Всем советую!</p>
-                    </div>
-
-                    <div class="reviews_content-item">
-                        <span class="review-stars">⭐⭐⭐⭐⭐</span>
-                        <h4 class="review-name">Максим Ю.</h4>
-                        <p class="review-text">Отличный исполнитель! Работа выполнена качественно, быстро и в срок.
-                            Рекомендую для любых проектов по верстке и разработке сайтов.</p>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-
-        <!--  CONTACTS -->
-
-        <div class="contacts" id="Contact">
-            <h2>КОНТАКТЫ</h2>
-
-            <h3>Контакты</h3>
-
-            <div class="contactsLineContainer">
-                <div class="contactsLineContainer-left"></div>
-                <div class="contactsLineContainer-dot"></div>
-                <div class="contactsLineContainer-right"></div>
-            </div>
-
-            <h4>В ОДНО КАСАНИЕ</h4>
-
-            <div class="contacts__container">
-                <div class="contacts-left">
-                    <h5>Ваш следующий проект ждет своего разработчика</h5>
-                    <p>Есть проект, который нужно реализовать? Давайте обсудим, как я могу помочь.</p>
-                    <p>Оставьте заявку и получите бесплатную консультацию по вашему проекту.</p>
-                    <p><strong>Отвечаю в течение 2 часов</strong> в рабочее время.</p>
-                    <a href="mailto:pavel.shumilov1001@mail.ru">pavel.shumilov1001@mail.ru</a>
-                </div>
-
-                <div class="contacts-right">
-
-                    <form class="contacts-right-form" action="https://api.web3forms.com/submit" method="POST" id="form">
-
-                        <!-- Your Access key here. Don't worry this can be public -->
-                        <input type="hidden" name="access_key" value="be4e6ccd-3f51-4689-a82a-95edc4491e77">
-                        <!-- Поле имени -->
-                        <div class="contacts-right-form-group">
-                            <label for="name" class="contact-form__label">Ваше имя</label>
-                            <input type="text" id="name" name="name" class="contact-form__input" required
-                                placeholder="Иван Иванов">
-                        </div>
-
-                        <!-- Поле почты -->
-                        <div class="contacts-right-form-group">
-                            <label for="email" class="contact-form__label">Ваш Email</label>
-                            <input type="email" id="email" name="email" class="contact-form__input" required
-                                placeholder="example@mail.com">
-                        </div>
-
-                        <!-- Поле темы -->
-                        <div class="contacts-right-form-group">
-                            <label for="subject" class="contact-form__label">Тема</label>
-                            <input type="text" id="subject" name="subject" class="contact-form__input" required
-                                placeholder="Запрос проекта">
-                        </div>
-
-                        <!-- Поле сообщения -->
-                        <div class="contacts-right-form-group">
-                            <label for="message" class="contact-form__label">Сообщение</label>
-                            <textarea id="message" name="message" class="contact-form__textarea" required
-                                placeholder="Здравствуйте, я хотел бы обсудить..." rows="5"></textarea>
-                        </div>
-
-                        <!-- Кнопка отправки -->
-                        <div class="contacts-right-form-button">
-                            <button type="submit" class="contact-form__button">
-                                Отправить сообщение
-                            </button>
-                        </div>
-                    </form>
-
-                </div>
-            </div>
-        </div>
-
-        <div class="footer">
-            <hr>
-            <div class="footer-socmedia">
-                <a href="https://vk.com/away.php?to=https%3A%2F%2Ft.me%2FWinnerInYourselfWar&utf=1"><img
-                        src="site/img/icons8-tg-64.png" alt="tg"></a>
-                <a href="#"><img src="site/img/icons8-insta-64.png" alt="insta"></a>
-                <a href="https://vk.com/pasha_shum785"><img src="site/img/icons8-vk-64.png" alt="vk"></a>
-            </div>
-
-            <div class="footerLineContainer">
-                <div class="footerLineContainer-left"></div>
-                <div class="footerLineContainer-dot"></div>
-                <div class="footerLineContainer-right"></div>
-            </div>
-
-            <div class="footer-rights">
-                <p>© 2025 Pavel Shumilov. All rights reserved.</p>
-            </div>
-        </div>
+      </section>
     </main>
-
+    <!-- hero dialog -->
+    <dialog
+      class="hero-dialog"
+      id="hero-dialog"
+      aria-labelledby="hero-dialog-title"
+    >
+      <div class="hero-dialog__inner">
+        <button
+          type="button"
+          class="hero-dialog__close"
+          aria-label="Close dialog"
+        >
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="m6 6 12 12M18 6 6 18" />
+          </svg>
+        </button>
+        <p class="hero-dialog__label">SHUMDEV / PERSONAL WEBSITE</p>
+        <h2 id="hero-dialog-title"></h2>
+        <div class="hero-dialog__content"></div>
+      </div>
+    </dialog>
+    <!-- hero contact content -->
+    <template id="hero-contact-content"
+      ><p>
+        Find me on GitHub. More contact channels will be added with the Contact
+        section.
+      </p>
+      <a
+        class="hero__button hero__button--primary"
+        href="https://github.com/PabloAlligator"
+        target="_blank"
+        rel="noopener noreferrer"
+        >GitHub</a
+      ></template
+    >
+    <!-- scripts -->
+    <script defer src="site/vendor/gsap.min.js"></script>
     <script defer src="site/JavaScript/js.js"></script>
-</body>
-
+    <script defer src="site/JavaScript/technologies.js"></script>
+    <script defer src="site/JavaScript/about.js"></script>
+  </body>
 </html>
