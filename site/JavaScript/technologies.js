@@ -11,7 +11,7 @@
   const room = tech.querySelector('.tech-room');
   const heroUi = [
     ...hero.querySelectorAll(
-      '.hero__header,.hero__intro,.hero__wordmark,.feature,.hero__info',
+      '.hero__intro,.hero__wordmark,.feature,.hero__info',
     ),
   ];
   const cards = [...tech.querySelectorAll('[data-tech-card]')];

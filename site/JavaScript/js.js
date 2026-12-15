@@ -4,27 +4,6 @@
   const hero = document.querySelector('.hero');
   if (!hero) return;
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-  // hero clock
-  const clock = hero.querySelector('#hero-clock');
-  const clockFormat = new Intl.DateTimeFormat('en-GB', {
-    timeZone: 'Asia/Krasnoyarsk',
-    hour: '2-digit',
-    minute: '2-digit',
-    hourCycle: 'h23',
-  });
-  function updateClock() {
-    if (clock) {
-      const now = new Date();
-      clock.textContent = clockFormat.format(now);
-      clock.dateTime = now.toISOString();
-    }
-  }
-  updateClock();
-  setInterval(updateClock, 15000);
-  document.addEventListener('visibilitychange', () => {
-    if (!document.hidden) updateClock();
-  });
-
   // hero wordmark
   const wordmarkBox = hero.querySelector('.hero__wordmark');
   const wordmarkText = wordmarkBox.querySelector('span');
@@ -62,7 +41,7 @@
   // hero buttons and dialog
   const dialog = document.querySelector('#hero-dialog');
   let opener = null;
-  hero.querySelectorAll('[data-action]').forEach((button) =>
+  document.querySelectorAll('[data-action]').forEach((button) =>
     button.addEventListener('click', () => {
       const action = button.dataset.action;
       const section = document.getElementById(action);
@@ -72,7 +51,9 @@
         });
         return;
       }
-      opener = button;
+      const menu = document.getElementById('site-menu');
+      opener = menu?.contains(button) ? document.querySelector('.site-header__toggle') : button;
+      if (menu?.open) menu.close();
       dialog.querySelector('#hero-dialog-title').textContent =
         action === 'contact' ? 'Let’s talk.' : 'Explore tech.';
       dialog
@@ -101,30 +82,6 @@
     }
   });
   dialog.addEventListener('close', () => opener?.focus());
-  // hero menu
-  const menuToggle = hero.querySelector('.hero__menu-toggle');
-  const menu = hero.querySelector('.hero__menu');
-  const setMenu = (open, restore = false) => {
-    menu.hidden = !open;
-    menuToggle.setAttribute('aria-expanded', String(open));
-    if (!open && restore) menuToggle.focus();
-  };
-  menuToggle.addEventListener('click', () => setMenu(menu.hidden));
-  menu.addEventListener('click', (event) => {
-    if (event.target.closest('a')) setMenu(false, true);
-  });
-  document.addEventListener('click', (event) => {
-    if (
-      !menu.hidden &&
-      !menu.contains(event.target) &&
-      !menuToggle.contains(event.target)
-    )
-      setMenu(false);
-  });
-  document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && !menu.hidden) setMenu(false, true);
-  });
-
   // hero feature slider
   const feature = hero.querySelector('.feature');
   const slides = [
@@ -185,7 +142,6 @@
       defaults: { duration: 0.8, ease: 'power3.out' },
     });
     intro
-      .from('.hero__header', { opacity: 0, y: -12 })
       .from(
         '.hero__title > span',
         { opacity: 0, y: 24, stagger: 0.09 },

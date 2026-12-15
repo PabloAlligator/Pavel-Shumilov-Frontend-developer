@@ -8,7 +8,7 @@
     />
     <meta
       name="description"
-      content="Pavel Shumilov — Software Engineer and founder of ShumDev."
+      content="Pavel Shumilov — Software Engineer and co-founder of ShumDev."
     />
     <meta name="theme-color" content="#DADCE0" />
     <title>Pavel Shumilov | ShumDev</title>
@@ -16,78 +16,57 @@
     <link rel="stylesheet" href="site/styles/style1.css" />
   </head>
   <body>
+    <!-- site header -->
+    <header class="site-header" id="site-header">
+      <a class="brand" href="#home" aria-label="ShumDev — home">
+        <img src="site/img/hero/mark.svg" width="36" height="28" alt="" />
+        <span>SHUMDEV</span>
+      </a>
+      <!-- primary navigation -->
+      <nav class="site-header__nav" aria-label="Primary navigation">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#technologies">Technologies</a>
+        <a href="#about">About</a>
+        <button type="button" disabled title="Coming soon">Journey</button>
+        <button type="button" data-action="contact" aria-haspopup="dialog">Contact</button>
+      </nav>
+      <!-- header time and menu -->
+      <div class="site-header__actions">
+        <div class="site-header__clock" aria-label="Local time in Bangkok, Thailand">
+          <span>Bangkok, Thailand · UTC+7</span>
+          <time data-header-clock>--:-- · --</time>
+        </div>
+        <button class="site-header__toggle" type="button" aria-haspopup="dialog" aria-controls="site-menu" aria-expanded="false">
+          <span class="site-header__menu-icon" aria-hidden="true"><i></i><i></i></span>
+          Menu
+        </button>
+      </div>
+    </header>
+    <!-- expanded navigation -->
+    <dialog class="site-menu" id="site-menu" aria-labelledby="site-menu-title">
+      <div class="site-menu__top">
+        <a class="brand" href="#home" aria-label="ShumDev — home"><img src="site/img/hero/mark.svg" width="36" height="28" alt="" /><span>SHUMDEV</span></a>
+        <button class="site-header__toggle site-menu__close" type="button" autofocus><span aria-hidden="true">×</span> Close</button>
+      </div>
+      <p class="site-menu__label" id="site-menu-title">Navigation</p>
+      <nav class="site-menu__nav" aria-label="Expanded navigation">
+        <a href="#home" aria-current="location"><small>01</small>Home</a>
+        <a href="#technologies"><small>02</small>Technologies</a>
+        <a href="#about"><small>03</small>About</a>
+        <button type="button" disabled><small>04</small>Journey<span>Soon</span></button>
+        <button type="button" data-action="contact" aria-haspopup="dialog"><small>05</small>Contact</button>
+      </nav>
+      <div class="site-menu__footer">
+        <div><i aria-hidden="true"></i> Based in Thailand</div>
+        <div class="site-menu__clock"><span>UTC+7 / BANGKOK</span><time data-header-clock>--:-- · --</time></div>
+      </div>
+    </dialog>
     <main>
       <!-- engineering scene -->
       <div class="engineering-track" id="home">
         <div class="engineering-stage">
           <!-- hero -->
           <section class="hero" aria-label="Pavel Shumilov — introduction">
-            <!-- hero header -->
-            <header class="hero__header">
-              <a class="brand" href="#home" aria-label="ShumDev — home"
-                ><img
-                  src="site/img/hero/mark.svg"
-                  width="36"
-                  height="28"
-                  alt=""
-                /><span>SHUMDEV</span></a
-              >
-              <!-- hero navigation -->
-              <nav class="hero__nav" aria-label="Primary navigation">
-                <a
-                  class="hero__nav-link hero__nav-link--active"
-                  href="#home"
-                  aria-current="page"
-                  >Home</a
-                >
-                <a class="hero__nav-link" href="#about">About</a>
-                <a class="hero__nav-link" href="#technologies">Technologies</a>
-                <button
-                  type="button"
-                  class="hero__nav-link"
-                  disabled
-                  title="Coming in a later stage"
-                >
-                  Journey
-                </button>
-                <button
-                  type="button"
-                  class="hero__nav-link"
-                  disabled
-                  title="Coming in a later stage"
-                >
-                  Contact
-                </button>
-              </nav>
-              <!-- header actions -->
-              <div class="hero__header-right">
-                <div class="hero__clock" aria-label="Krasnoyarsk time">
-                  <span>UTC+7 / RUSSIA</span><time id="hero-clock">UTC+7</time>
-                </div>
-                <button
-                  type="button"
-                  class="hero__menu-toggle"
-                  aria-expanded="false"
-                  aria-controls="hero-menu"
-                >
-                  <span class="hero__menu-icon" aria-hidden="true"></span>MENU
-                </button>
-              </div>
-              <nav
-                class="hero__menu"
-                id="hero-menu"
-                aria-label="Expanded navigation"
-                hidden
-              >
-                <a href="#home" aria-current="page">Home</a
-                ><a href="#about">About</a><a href="#technologies">Technologies</a
-                ><button type="button" disabled>
-                  Journey <small>Soon</small></button
-                ><button type="button" disabled>
-                  Contact <small>Soon</small>
-                </button>
-              </nav>
-            </header>
             <!-- hero wordmark -->
             <div class="hero__wordmark" aria-hidden="true">
               <span>SHUMDEV</span>
@@ -114,7 +93,7 @@
               <p class="hero__tagline">
                 <span class="hero__slashes" aria-hidden="true"
                   ><i></i><i></i><i></i></span
-                >Engineering. Design. Reliability.
+                >Pavel Shumilov
               </p>
               <!-- hero buttons -->
               <div class="hero__actions">
@@ -196,7 +175,7 @@
                 >3+ Years Exp</span
               ><span
                 ><i class="hero__dot" aria-hidden="true"></i>Based in
-                Russia</span
+                Thailand</span
               ><span class="hero__scroll"
                 ><a href="#technologies"
                   ><b aria-hidden="true">↓</b> Scroll Down</a
@@ -717,7 +696,7 @@
               <span class="about__founder-icon" aria-hidden="true">
                 <svg viewBox="0 0 48 48" fill="none"><path d="m17 14-10 10 10 10m14-20 10 10-10 10M28 10 20 38" /></svg>
               </span>
-              <span>Founder of<strong>ShumDev</strong></span>
+              <span>Co-founder of<strong>ShumDev</strong></span>
             </div>
           </div>
           <!-- about content -->
@@ -725,14 +704,18 @@
             <div class="about__identity" data-about-reveal>
               <p class="about__eyebrow"><i aria-hidden="true"></i>About Me</p>
               <h2 id="about-title">Pavel Shumilov</h2>
-              <p class="about__role">Software Engineer &amp; Founder of ShumDev</p>
+              <p class="about__role">Software Engineer &amp; Co-founder of ShumDev</p>
             </div>
             <!-- about philosophy -->
             <div class="about__philosophy" data-about-reveal>
               <p class="about__headline">Built on engineering.<br /><em>Driven by vision.</em></p>
               <div class="about__bio">
                 <span class="hero__slashes" aria-hidden="true"><i></i><i></i><i></i></span>
-                <p>Software engineer and entrepreneur focused on building reliable, scalable and thoughtful digital products. I combine engineering discipline with a product vision to create systems that solve real problems and move business forward.</p>
+                <div class="about__bio-copy">
+                  <p>Software engineer, entrepreneur and co-founder of ShumDev, focused on building reliable, scalable and thoughtfully designed digital products.</p>
+                  <p>I specialize in frontend development while maintaining strong backend engineering skills, allowing me to approach projects from a full-stack perspective. I value clean architecture, structured development processes, attention to detail and clear communication.</p>
+                  <p>My approach combines engineering discipline, creative thinking and product vision. I take responsibility for the solutions I build, approach complex challenges systematically and strive to create systems that solve real problems, deliver meaningful value and move businesses forward.</p>
+                </div>
               </div>
             </div>
             <!-- about facts -->
@@ -751,13 +734,43 @@
               </li>
               <li class="about__fact">
                 <span class="about__fact-icon about__fact-icon--brand" aria-hidden="true"><img src="site/img/hero/mark.svg" alt="" width="36" height="28" /></span>
-                <span>Founder of<br />ShumDev</span>
+                <span>Co-founder of<br />ShumDev</span>
               </li>
             </ul>
           </div>
         </div>
       </section>
     </main>
+    <!-- site footer -->
+    <footer class="site-footer" id="site-footer">
+      <div class="site-footer__identity">
+        <a class="brand" href="#home" aria-label="ShumDev — home">
+          <img src="site/img/hero/mark.svg" width="36" height="28" alt="" />
+          <span>SHUMDEV</span>
+        </a>
+        <span class="site-footer__name">Pavel Shumilov · Co-founder</span>
+      </div>
+      <!-- footer contacts -->
+      <div class="site-footer__contacts" aria-label="Contact information">
+        <a class="site-footer__contact" href="https://github.com/PabloAlligator" target="_blank" rel="noopener noreferrer">
+          <span>GitHub</span>
+          <strong>PabloAlligator</strong>
+        </a>
+        <a class="site-footer__contact" href="https://t.me/WinnerInYourselfWar" target="_blank" rel="noopener noreferrer">
+          <span>Telegram</span>
+          <strong>@WinnerInYourselfWar</strong>
+        </a>
+        <a class="site-footer__contact" href="tel:+79233906649">
+          <span>Phone</span>
+          <strong>+7 (923) 390-66-49</strong>
+        </a>
+      </div>
+      <!-- footer information -->
+      <div class="site-footer__meta">
+        <a class="site-footer__top" href="#home">Back to top</a>
+        <span>© 2026 SHUMDEV</span>
+      </div>
+    </footer>
     <!-- hero dialog -->
     <dialog
       class="hero-dialog"
@@ -780,22 +793,16 @@
       </div>
     </dialog>
     <!-- hero contact content -->
-    <template id="hero-contact-content"
-      ><p>
-        Find me on GitHub. More contact channels will be added with the Contact
-        section.
-      </p>
-      <a
-        class="hero__button hero__button--primary"
-        href="https://github.com/PabloAlligator"
-        target="_blank"
-        rel="noopener noreferrer"
-        >GitHub</a
-      ></template
-    >
+    <template id="hero-contact-content">
+      <p>Get in touch via Telegram, phone or GitHub.</p>
+      <a class="hero__button hero__button--primary" href="https://t.me/WinnerInYourselfWar" target="_blank" rel="noopener noreferrer">Telegram</a>
+      <a class="hero__button hero__button--secondary" href="tel:+79233906649">+7 (923) 390-66-49</a>
+      <a class="hero__button hero__button--secondary" href="https://github.com/PabloAlligator" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </template>
     <!-- scripts -->
     <script defer src="site/vendor/gsap.min.js"></script>
     <script defer src="site/JavaScript/js.js"></script>
+    <script defer src="site/JavaScript/header.js"></script>
     <script defer src="site/JavaScript/technologies.js"></script>
     <script defer src="site/JavaScript/about.js"></script>
   </body>
