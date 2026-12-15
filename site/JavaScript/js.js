@@ -52,10 +52,14 @@
         return;
       }
       const menu = document.getElementById('site-menu');
-      opener = menu?.contains(button) ? document.querySelector('.site-header__toggle') : button;
+      opener = menu?.contains(button)
+        ? document.querySelector('.site-header__toggle')
+        : button;
       if (menu?.open) menu.close();
       dialog.querySelector('#hero-dialog-title').textContent =
-        action === 'contact' ? (window.shumdevLanguage?.text('dialogtitle') || 'Let’s talk.') : (window.shumdevLanguage?.text('explore') || 'Explore tech.');
+        action === 'contact'
+          ? window.shumdevLanguage?.text('dialogtitle') || 'Let’s talk.'
+          : window.shumdevLanguage?.text('explore') || 'Explore tech.';
       dialog
         .querySelector('.hero-dialog__content')
         .replaceChildren(

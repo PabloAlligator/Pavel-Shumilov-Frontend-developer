@@ -2263,7 +2263,8 @@ a:focus-visible {
   gap: clamp(14px, 2vw, 35px);
 }
 
-.site-header__nav a, .site-header__nav button {
+.site-header__nav a,
+.site-header__nav button {
   position: relative;
   display: block;
   padding: 8px 0;
@@ -2275,7 +2276,8 @@ a:focus-visible {
   transition: color 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.site-header__nav a::after, .site-header__nav button::after {
+.site-header__nav a::after,
+.site-header__nav button::after {
   content: "";
   position: absolute;
   bottom: -3px;
@@ -2368,7 +2370,8 @@ a:focus-visible {
 }
 
 @media (hover: hover) and (pointer: fine) {
-  .site-header__nav a:hover, .site-header__nav button:not(:disabled):hover {
+  .site-header__nav a:hover,
+  .site-header__nav button:not(:disabled):hover {
     color: #a64e00;
     transform: translateY(-1px);
   }
@@ -2457,7 +2460,8 @@ html.site-menu-open {
   display: grid;
 }
 
-.site-menu__nav a, .site-menu__nav button {
+.site-menu__nav a,
+.site-menu__nav button {
   display: flex;
   align-items: center;
   gap: 18px;
@@ -2522,7 +2526,8 @@ html.site-menu-open {
 }
 
 @media (hover: hover) and (pointer: fine) {
-  .site-menu__nav a:hover, .site-menu__nav button:not(:disabled):hover {
+  .site-menu__nav a:hover,
+  .site-menu__nav button:not(:disabled):hover {
     padding-left: 8px;
     color: #a64e00;
   }
@@ -2589,7 +2594,8 @@ html.site-menu-open {
     display: flex;
     flex-direction: column;
   }
-  .site-menu__nav a, .site-menu__nav button {
+  .site-menu__nav a,
+  .site-menu__nav button {
     font-size: clamp(34px, 9.5vw, 64px);
     padding: clamp(12px, 2.7vh, 23px) 0;
   }
@@ -2617,7 +2623,9 @@ html.site-menu-open {
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .site-header, .site-menu, .is-spatial .tech-heading {
+  .site-header,
+  .site-menu,
+  .is-spatial .tech-heading {
     transition: none;
     animation: none;
   }
@@ -2652,7 +2660,8 @@ html.site-menu-open {
   font-weight: 800;
 }
 
-.site-footer__name, .site-footer__meta > span {
+.site-footer__name,
+.site-footer__meta > span {
   font-size: 11px;
   font-weight: 500;
   color: #5b6068;
@@ -2777,7 +2786,8 @@ html.site-menu-open {
   .site-footer a {
     transition: none;
   }
-  .site-footer__top:hover, .site-footer__top:active {
+  .site-footer__top:hover,
+  .site-footer__top:active {
     transform: none;
   }
 }
@@ -2893,7 +2903,8 @@ html:not([lang=en]) .hero__eyebrow {
   white-space: normal;
 }
 
-html[lang=th] .hero__title, html[lang=th] .about__headline {
+html[lang=th] .hero__title,
+html[lang=th] .about__headline {
   line-height: 1.35;
   letter-spacing: 0;
 }
@@ -2907,7 +2918,8 @@ html:not([lang=en]) .tech-caption__name {
   overflow-wrap: anywhere;
 }
 
-html[lang=th] .tech-caption, html[lang=th] .about__bio {
+html[lang=th] .tech-caption,
+html[lang=th] .about__bio {
   line-height: 1.65;
 }
 
@@ -2932,7 +2944,8 @@ html:not([lang=en]) .site-menu__footer {
   html:not([lang=en]) .tech-heading h2 {
     font-size: clamp(24px, 8vw, 45px);
   }
-  html[lang=th] .site-menu__nav a, html[lang=th] .site-menu__nav button {
+  html[lang=th] .site-menu__nav a,
+  html[lang=th] .site-menu__nav button {
     font-size: clamp(26px, 8vw, 43px);
     line-height: 1.4;
     letter-spacing: 0;
@@ -2946,7 +2959,9 @@ html:not([lang=en]) .site-menu__footer {
     transform: none;
   }
 }
-.hero__info, .hero__info > span, .hero__info .hero__scroll a {
+.hero__info,
+.hero__info > span,
+.hero__info .hero__scroll a {
   color: #fff;
   text-shadow: 0 1px 3px rgba(8, 8, 8, 0.7);
 }

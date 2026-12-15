@@ -1,687 +1,1145 @@
-<!DOCTYPE html>
+<!doctype html>
 
 <html lang="en">
-<head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
-<meta content="Pavel Shumilov — Software Engineer and co-founder of ShumDev." name="description"/>
-<meta content="#DADCE0" name="theme-color"/>
-<title>Pavel Shumilov | ShumDev</title>
-<link href="site/img/hero/mark.svg" rel="icon" type="image/svg+xml"/>
-<link href="site/styles/style1.css" rel="stylesheet"/>
-</head>
-<body>
-<!-- site header -->
-<header class="site-header" id="site-header">
-<a aria-label="ShumDev — home" class="brand" data-i18n-aria-label="brandaria" href="#home">
-<img alt="" height="28" src="site/img/hero/mark.svg" width="36"/>
-<span>SHUMDEV</span>
-</a>
-<!-- primary navigation -->
-<nav aria-label="Primary navigation" class="site-header__nav" data-i18n-aria-label="navaria">
-<a aria-current="location" data-i18n="home" href="#home">Home</a>
-<a data-i18n="tech" href="#technologies">Technologies</a>
-<a data-i18n="about" href="#about">About</a>
-<button data-i18n="journey" data-i18n-title="coming" disabled="" title="Coming soon" type="button">Journey</button>
-<button aria-haspopup="dialog" data-action="contact" data-i18n="contact" type="button">Contact</button>
-</nav>
-<!-- header language and menu -->
-<div class="site-header__actions">
-<div aria-label="Language" class="language-switch language-switch--header" data-i18n-aria-label="language" hidden="" role="group"><button aria-label="English" aria-pressed="true" data-language="en" lang="en" title="English" type="button">EN</button><button aria-label="Русский" aria-pressed="false" data-language="ru" lang="ru" title="Русский" type="button">RU</button><button aria-label="ภาษาไทย" aria-pressed="false" data-language="th" lang="th" title="ภาษาไทย" type="button">TH</button></div>
-<button aria-controls="site-menu" aria-expanded="false" aria-haspopup="dialog" aria-label="Menu" class="site-header__toggle" data-i18n-aria-label="menu" type="button"><span aria-hidden="true" class="site-header__menu-icon"><i></i><i></i></span><span class="language-menu-label" data-i18n="menu">Menu</span></button>
-</div>
-</header>
-<!-- expanded navigation -->
-<dialog aria-labelledby="site-menu-title" class="site-menu" id="site-menu">
-<div class="site-menu__top">
-<a aria-label="ShumDev — home" class="brand" data-i18n-aria-label="brandaria" href="#home"><img alt="" height="28" src="site/img/hero/mark.svg" width="36"/><span>SHUMDEV</span></a>
-<button autofocus="" class="site-header__toggle site-menu__close" type="button"><span aria-hidden="true">×</span><span class="language-menu-label" data-i18n="close">Close</span></button>
-</div>
-<p class="site-menu__label" data-i18n="navigation" id="site-menu-title">Navigation</p><div aria-label="Language" class="language-switch language-switch--menu" data-i18n-aria-label="language" hidden="" role="group"><button aria-label="English" aria-pressed="true" data-language="en" lang="en" title="English" type="button">EN</button><button aria-label="Русский" aria-pressed="false" data-language="ru" lang="ru" title="Русский" type="button">RU</button><button aria-label="ภาษาไทย" aria-pressed="false" data-language="th" lang="th" title="ภาษาไทย" type="button">TH</button></div>
-<nav aria-label="Expanded navigation" class="site-menu__nav" data-i18n-aria-label="menunavaria">
-<a aria-current="location" data-i18n-direct="home" href="#home"><small>01</small>Home</a>
-<a data-i18n-direct="tech" href="#technologies"><small>02</small>Technologies</a>
-<a data-i18n-direct="about" href="#about"><small>03</small>About</a>
-<button data-i18n-direct="journey" disabled="" type="button"><small>04</small>Journey<span data-i18n="soon">Soon</span></button>
-<button aria-haspopup="dialog" data-action="contact" data-i18n-direct="contact" type="button"><small>05</small>Contact</button>
-</nav>
-<div class="site-menu__footer">
-<div data-i18n-direct="based"><i aria-hidden="true"></i> Based in Thailand</div>
-<div class="site-menu__clock"><span data-i18n="zone">UTC+7 / BANGKOK</span><time data-header-clock="">--:-- · --</time></div>
-</div>
-</dialog>
-<main>
-<!-- engineering scene -->
-<div class="engineering-track" id="home">
-<div class="engineering-stage">
-<!-- hero -->
-<section aria-label="Pavel Shumilov — introduction" class="hero" data-i18n-aria-label="heroaria">
-<!-- hero wordmark -->
-<div aria-hidden="true" class="hero__wordmark">
-<span>SHUMDEV</span>
-</div>
-<!-- hero portrait -->
-<div aria-hidden="true" class="hero__portrait">
-<img alt="" fetchpriority="high" height="928" src="site/img/hero/portrait.webp" width="1057"/>
-</div>
-<!-- hero text -->
-<div class="hero__intro">
-<p class="hero__eyebrow" data-i18n-direct="eyebrow">
-<span aria-hidden="true"></span>Creative Developer / IT Company
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+      name="viewport"
+    />
+    <meta
+      content="Pavel Shumilov — Software Engineer and co-founder of ShumDev."
+      name="description"
+    />
+    <meta content="#DADCE0" name="theme-color" />
+    <title>Pavel Shumilov | ShumDev</title>
+    <link href="site/img/hero/mark.svg" rel="icon" type="image/svg+xml" />
+    <link href="site/styles/style1.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- site header -->
+    <header class="site-header" id="site-header">
+      <a
+        aria-label="ShumDev — home"
+        class="brand"
+        data-i18n-aria-label="brandaria"
+        href="#home"
+      >
+        <img alt="" height="28" src="site/img/hero/mark.svg" width="36" />
+        <span>SHUMDEV</span>
+      </a>
+      <!-- primary navigation -->
+      <nav
+        aria-label="Primary navigation"
+        class="site-header__nav"
+        data-i18n-aria-label="navaria"
+      >
+        <a aria-current="location" data-i18n="home" href="#home">Home</a>
+        <a data-i18n="tech" href="#technologies">Technologies</a>
+        <a data-i18n="about" href="#about">About</a>
+        <button
+          data-i18n="journey"
+          data-i18n-title="coming"
+          disabled=""
+          title="Coming soon"
+          type="button"
+        >
+          Journey
+        </button>
+        <button
+          aria-haspopup="dialog"
+          data-action="contact"
+          data-i18n="contact"
+          type="button"
+        >
+          Contact
+        </button>
+      </nav>
+      <!-- header language and menu -->
+      <div class="site-header__actions">
+        <div
+          aria-label="Language"
+          class="language-switch language-switch--header"
+          data-i18n-aria-label="language"
+          hidden=""
+          role="group"
+        >
+          <button
+            aria-label="English"
+            aria-pressed="true"
+            data-language="en"
+            lang="en"
+            title="English"
+            type="button"
+          >
+            EN</button
+          ><button
+            aria-label="Русский"
+            aria-pressed="false"
+            data-language="ru"
+            lang="ru"
+            title="Русский"
+            type="button"
+          >
+            RU</button
+          ><button
+            aria-label="ภาษาไทย"
+            aria-pressed="false"
+            data-language="th"
+            lang="th"
+            title="ภาษาไทย"
+            type="button"
+          >
+            TH
+          </button>
+        </div>
+        <button
+          aria-controls="site-menu"
+          aria-expanded="false"
+          aria-haspopup="dialog"
+          aria-label="Menu"
+          class="site-header__toggle"
+          data-i18n-aria-label="menu"
+          type="button"
+        >
+          <span aria-hidden="true" class="site-header__menu-icon"
+            ><i></i><i></i></span
+          ><span class="language-menu-label" data-i18n="menu">Menu</span>
+        </button>
+      </div>
+    </header>
+    <!-- expanded navigation -->
+    <dialog aria-labelledby="site-menu-title" class="site-menu" id="site-menu">
+      <div class="site-menu__top">
+        <a
+          aria-label="ShumDev — home"
+          class="brand"
+          data-i18n-aria-label="brandaria"
+          href="#home"
+          ><img
+            alt=""
+            height="28"
+            src="site/img/hero/mark.svg"
+            width="36"
+          /><span>SHUMDEV</span></a
+        >
+        <button
+          autofocus=""
+          class="site-header__toggle site-menu__close"
+          type="button"
+        >
+          <span aria-hidden="true">×</span
+          ><span class="language-menu-label" data-i18n="close">Close</span>
+        </button>
+      </div>
+      <p class="site-menu__label" data-i18n="navigation" id="site-menu-title">
+        Navigation
+      </p>
+      <div
+        aria-label="Language"
+        class="language-switch language-switch--menu"
+        data-i18n-aria-label="language"
+        hidden=""
+        role="group"
+      >
+        <button
+          aria-label="English"
+          aria-pressed="true"
+          data-language="en"
+          lang="en"
+          title="English"
+          type="button"
+        >
+          EN</button
+        ><button
+          aria-label="Русский"
+          aria-pressed="false"
+          data-language="ru"
+          lang="ru"
+          title="Русский"
+          type="button"
+        >
+          RU</button
+        ><button
+          aria-label="ภาษาไทย"
+          aria-pressed="false"
+          data-language="th"
+          lang="th"
+          title="ภาษาไทย"
+          type="button"
+        >
+          TH
+        </button>
+      </div>
+      <nav
+        aria-label="Expanded navigation"
+        class="site-menu__nav"
+        data-i18n-aria-label="menunavaria"
+      >
+        <a aria-current="location" data-i18n-direct="home" href="#home"
+          ><small>01</small>Home</a
+        >
+        <a data-i18n-direct="tech" href="#technologies"
+          ><small>02</small>Technologies</a
+        >
+        <a data-i18n-direct="about" href="#about"><small>03</small>About</a>
+        <button data-i18n-direct="journey" disabled="" type="button">
+          <small>04</small>Journey<span data-i18n="soon">Soon</span>
+        </button>
+        <button
+          aria-haspopup="dialog"
+          data-action="contact"
+          data-i18n-direct="contact"
+          type="button"
+        >
+          <small>05</small>Contact
+        </button>
+      </nav>
+      <div class="site-menu__footer">
+        <div data-i18n-direct="based">
+          <i aria-hidden="true"></i> Based in Thailand
+        </div>
+        <div class="site-menu__clock">
+          <span data-i18n="zone">UTC+7 / BANGKOK</span
+          ><time data-header-clock="">--:-- · --</time>
+        </div>
+      </div>
+    </dialog>
+    <main>
+      <!-- engineering scene -->
+      <div class="engineering-track" id="home">
+        <div class="engineering-stage">
+          <!-- hero -->
+          <section
+            aria-label="Pavel Shumilov — introduction"
+            class="hero"
+            data-i18n-aria-label="heroaria"
+          >
+            <!-- hero wordmark -->
+            <div aria-hidden="true" class="hero__wordmark">
+              <span>SHUMDEV</span>
+            </div>
+            <!-- hero portrait -->
+            <div aria-hidden="true" class="hero__portrait">
+              <img
+                alt=""
+                fetchpriority="high"
+                height="928"
+                src="site/img/hero/portrait.webp"
+                width="1057"
+              />
+            </div>
+            <!-- hero text -->
+            <div class="hero__intro">
+              <p class="hero__eyebrow" data-i18n-direct="eyebrow">
+                <span aria-hidden="true"></span>Creative Developer / IT Company
               </p>
-<h1 class="hero__title">
-<span data-i18n="headline1">We build digital</span><span data-i18n="headline2">systems that</span><span data-i18n-direct="headline3">move <em data-i18n="headline4">business.</em></span>
-</h1>
-<p class="hero__tagline" data-i18n-direct="name">
-<span aria-hidden="true" class="hero__slashes"><i></i><i></i><i></i></span>Pavel Shumilov
+              <h1 class="hero__title">
+                <span data-i18n="headline1">We build digital</span
+                ><span data-i18n="headline2">systems that</span
+                ><span data-i18n-direct="headline3"
+                  >move <em data-i18n="headline4">business.</em></span
+                >
+              </h1>
+              <p class="hero__tagline" data-i18n-direct="name">
+                <span aria-hidden="true" class="hero__slashes"
+                  ><i></i><i></i><i></i></span
+                >Pavel Shumilov
               </p>
-<!-- hero buttons -->
-<div class="hero__actions">
-<button aria-haspopup="dialog" class="hero__button hero__button--primary" data-action="contact" data-i18n="talk" type="button">
+              <!-- hero buttons -->
+              <div class="hero__actions">
+                <button
+                  aria-haspopup="dialog"
+                  class="hero__button hero__button--primary"
+                  data-action="contact"
+                  data-i18n="talk"
+                  type="button"
+                >
                   Let’s Talk
                 </button>
-<a class="hero__button hero__button--secondary" data-i18n="explore" href="#technologies">Explore Tech</a>
-</div>
-</div>
-<!-- hero feature slider -->
-<aside aria-label="Engineering principles" aria-roledescription="carousel" class="feature" data-i18n-aria-label="featurearia" data-i18n-aria-roledescription="carousel">
-<div aria-hidden="true" class="feature__art" data-art="0">
-<div class="feature__layers"><i></i><i></i><i></i></div>
-</div>
-<div class="feature__body">
-<p aria-live="polite" class="feature__title">
-                  Systems to<br/>scale.
+                <a
+                  class="hero__button hero__button--secondary"
+                  data-i18n="explore"
+                  href="#technologies"
+                  >Explore Tech</a
+                >
+              </div>
+            </div>
+            <!-- hero feature slider -->
+            <aside
+              aria-label="Engineering principles"
+              aria-roledescription="carousel"
+              class="feature"
+              data-i18n-aria-label="featurearia"
+              data-i18n-aria-roledescription="carousel"
+            >
+              <div aria-hidden="true" class="feature__art" data-art="0">
+                <div class="feature__layers"><i></i><i></i><i></i></div>
+              </div>
+              <div class="feature__body">
+                <p aria-live="polite" class="feature__title">
+                  Systems to<br />scale.
                 </p>
-<div class="feature__footer">
-<div aria-label="Select a principle" class="feature__indicators" data-i18n-aria-label="choose">
-<button aria-label="Systems to scale" aria-pressed="true" data-i18n-aria-label="principle0" type="button"></button><button aria-label="Design with purpose" aria-pressed="false" data-i18n-aria-label="principle1" type="button"></button><button aria-label="Built to perform" aria-pressed="false" data-i18n-aria-label="principle2" type="button"></button>
-</div>
-<div class="feature__controls">
-<button aria-label="Previous principle" data-i18n-aria-label="prev" data-step="-1" type="button">
-<svg aria-hidden="true" fill="none" viewbox="0 0 24 24">
-<path d="m14 7-5 5 5 5"></path>
-</svg></button><button aria-label="Next principle" data-i18n-aria-label="next" data-step="1" type="button">
-<svg aria-hidden="true" fill="none" viewbox="0 0 24 24">
-<path d="m10 7 5 5-5 5"></path>
-</svg>
-</button>
-</div>
-</div>
-</div>
-</aside>
-<!-- hero info panel -->
-<div class="hero__info">
-<span data-i18n-direct="exp"><i aria-hidden="true" class="hero__dot hero__dot--accent"></i>3+ Years Exp</span><span data-i18n-direct="based"><i aria-hidden="true" class="hero__dot"></i>Based in
-                Thailand</span><span class="hero__scroll"><a data-i18n-direct="scroll" href="#technologies"><b aria-hidden="true">↓</b> Scroll Down</a></span>
-</div>
-</section>
-<!-- hero transition -->
-<div aria-hidden="true" class="engineering-shade"></div>
-<!-- technologies -->
-<section aria-labelledby="tech-title" class="technologies" id="technologies">
-<!-- technology background -->
-<div aria-hidden="true" class="tech-room">
-<div class="tech-room__wall"></div>
-<div class="tech-room__side tech-room__side--left"></div>
-<div class="tech-room__side tech-room__side--right"></div>
-<div class="tech-room__floor"></div>
-<div class="tech-room__glow"></div>
-</div>
-<!-- technology heading -->
-<header class="tech-heading">
-<p class="tech-kicker" data-i18n-direct="kicker"><i></i> SHUMDEV / ENGINEERING STACK</p>
-<h2 data-i18n-direct="tech" id="tech-title" tabindex="-1">Technologies<span>.</span></h2>
-<p class="tech-heading__sub" data-i18n="techsub">Full-stack development.</p>
-<a class="tech-skip" data-i18n="skip" href="#about">Skip gallery</a>
-</header>
-<!-- technology cards -->
-<ol aria-label="Technology stack" class="tech-cards" data-i18n-aria-label="stackaria" tabindex="0">
-<!-- html5 -->
-<li class="tech-card" data-tech-card="">
-<article class="tech-card__surface">
-<div class="tech-card__meta">
-<span data-i18n="cat0">Frontend</span><span>01 / 18</span>
-</div>
-<div aria-hidden="true" class="tech-card__art">
-<div class="tech-card__ring"></div>
-<svg fill="none" focusable="false" viewbox="0 0 152 152">
-<path d="M39 54 18 76l21 22m74-44 21 22-21 22M87 36l-22 80"></path></svg>
-<span>HTML</span>
-</div>
-<div class="tech-card__copy">
-<h3>HTML5</h3>
-<p class="tech-card__description" data-i18n="desc0">
+                <div class="feature__footer">
+                  <div
+                    aria-label="Select a principle"
+                    class="feature__indicators"
+                    data-i18n-aria-label="choose"
+                  >
+                    <button
+                      aria-label="Systems to scale"
+                      aria-pressed="true"
+                      data-i18n-aria-label="principle0"
+                      type="button"
+                    ></button
+                    ><button
+                      aria-label="Design with purpose"
+                      aria-pressed="false"
+                      data-i18n-aria-label="principle1"
+                      type="button"
+                    ></button
+                    ><button
+                      aria-label="Built to perform"
+                      aria-pressed="false"
+                      data-i18n-aria-label="principle2"
+                      type="button"
+                    ></button>
+                  </div>
+                  <div class="feature__controls">
+                    <button
+                      aria-label="Previous principle"
+                      data-i18n-aria-label="prev"
+                      data-step="-1"
+                      type="button"
+                    >
+                      <svg aria-hidden="true" fill="none" viewbox="0 0 24 24">
+                        <path d="m14 7-5 5 5 5"></path>
+                      </svg></button
+                    ><button
+                      aria-label="Next principle"
+                      data-i18n-aria-label="next"
+                      data-step="1"
+                      type="button"
+                    >
+                      <svg aria-hidden="true" fill="none" viewbox="0 0 24 24">
+                        <path d="m10 7 5 5-5 5"></path>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </aside>
+            <!-- hero info panel -->
+            <div class="hero__info">
+              <span data-i18n-direct="exp"
+                ><i aria-hidden="true" class="hero__dot hero__dot--accent"></i
+                >3+ Years Exp</span
+              ><span data-i18n-direct="based"
+                ><i aria-hidden="true" class="hero__dot"></i>Based in
+                Thailand</span
+              ><span class="hero__scroll"
+                ><a data-i18n-direct="scroll" href="#technologies"
+                  ><b aria-hidden="true">↓</b> Scroll Down</a
+                ></span
+              >
+            </div>
+          </section>
+          <!-- hero transition -->
+          <div aria-hidden="true" class="engineering-shade"></div>
+          <!-- technologies -->
+          <section
+            aria-labelledby="tech-title"
+            class="technologies"
+            id="technologies"
+          >
+            <!-- technology background -->
+            <div aria-hidden="true" class="tech-room">
+              <div class="tech-room__wall"></div>
+              <div class="tech-room__side tech-room__side--left"></div>
+              <div class="tech-room__side tech-room__side--right"></div>
+              <div class="tech-room__floor"></div>
+              <div class="tech-room__glow"></div>
+            </div>
+            <!-- technology heading -->
+            <header class="tech-heading">
+              <p class="tech-kicker" data-i18n-direct="kicker">
+                <i></i> SHUMDEV / ENGINEERING STACK
+              </p>
+              <h2 data-i18n-direct="tech" id="tech-title" tabindex="-1">
+                Technologies<span>.</span>
+              </h2>
+              <p class="tech-heading__sub" data-i18n="techsub">
+                Full-stack development.
+              </p>
+              <a class="tech-skip" data-i18n="skip" href="#about"
+                >Skip gallery</a
+              >
+            </header>
+            <!-- technology cards -->
+            <ol
+              aria-label="Technology stack"
+              class="tech-cards"
+              data-i18n-aria-label="stackaria"
+              tabindex="0"
+            >
+              <!-- html5 -->
+              <li class="tech-card" data-tech-card="">
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span data-i18n="cat0">Frontend</span><span>01 / 18</span>
+                  </div>
+                  <div aria-hidden="true" class="tech-card__art">
+                    <div class="tech-card__ring"></div>
+                    <svg fill="none" focusable="false" viewbox="0 0 152 152">
+                      <path
+                        d="M39 54 18 76l21 22m74-44 21 22-21 22M87 36l-22 80"
+                      ></path>
+                    </svg>
+                    <span>HTML</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>HTML5</h3>
+                    <p class="tech-card__description" data-i18n="desc0">
                       Semantic, accessible document structure.
                     </p>
-<p class="tech-card__tags" data-i18n="tags0">
+                    <p class="tech-card__tags" data-i18n="tags0">
                       HTML · Semantic markup · Accessibility
                     </p>
-</div>
-</article>
-</li>
-<!-- css3 -->
-<li class="tech-card" data-tech-card="">
-<article class="tech-card__surface">
-<div class="tech-card__meta">
-<span data-i18n="cat1">Frontend</span><span>02 / 18</span>
-</div>
-<div aria-hidden="true" class="tech-card__art">
-<div class="tech-card__ring"></div>
-<svg fill="none" focusable="false" viewbox="0 0 152 152">
-<path d="m76 22 58 34-58 34-58-34 58-34Zm-58 54 58 34 58-34m-116 20 58 34 58-34"></path></svg>
-<span>CSS</span>
-</div>
-<div class="tech-card__copy">
-<h3>CSS3</h3>
-<p class="tech-card__description" data-i18n="desc1">
+                  </div>
+                </article>
+              </li>
+              <!-- css3 -->
+              <li class="tech-card" data-tech-card="">
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span data-i18n="cat1">Frontend</span><span>02 / 18</span>
+                  </div>
+                  <div aria-hidden="true" class="tech-card__art">
+                    <div class="tech-card__ring"></div>
+                    <svg fill="none" focusable="false" viewbox="0 0 152 152">
+                      <path
+                        d="m76 22 58 34-58 34-58-34 58-34Zm-58 54 58 34 58-34m-116 20 58 34 58-34"
+                      ></path>
+                    </svg>
+                    <span>CSS</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>CSS3</h3>
+                    <p class="tech-card__description" data-i18n="desc1">
                       Responsive interfaces and visual systems.
                     </p>
-<p class="tech-card__tags" data-i18n="tags1">
+                    <p class="tech-card__tags" data-i18n="tags1">
                       Flexbox · Grid · Responsive design
                     </p>
-</div>
-</article>
-</li>
-<!-- sass / scss -->
-<li class="tech-card" data-tech-card="">
-<article class="tech-card__surface">
-<div class="tech-card__meta">
-<span data-i18n="cat2">Frontend</span><span>03 / 18</span>
-</div>
-<div aria-hidden="true" class="tech-card__art">
-<div class="tech-card__ring"></div>
-<svg fill="none" focusable="false" viewbox="0 0 152 152">
-<ellipse cx="76" cy="76" rx="61" ry="29" transform="rotate(-35 76 76)"></ellipse>
-<ellipse cx="76" cy="76" rx="61" ry="29" transform="rotate(35 76 76)"></ellipse>
-<circle cx="76" cy="76" r="11"></circle></svg>
-<span>SCSS</span>
-</div>
-<div class="tech-card__copy">
-<h3>Sass / SCSS</h3>
-<p class="tech-card__description" data-i18n="desc2">
+                  </div>
+                </article>
+              </li>
+              <!-- sass / scss -->
+              <li class="tech-card" data-tech-card="">
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span data-i18n="cat2">Frontend</span><span>03 / 18</span>
+                  </div>
+                  <div aria-hidden="true" class="tech-card__art">
+                    <div class="tech-card__ring"></div>
+                    <svg fill="none" focusable="false" viewbox="0 0 152 152">
+                      <ellipse
+                        cx="76"
+                        cy="76"
+                        rx="61"
+                        ry="29"
+                        transform="rotate(-35 76 76)"
+                      ></ellipse>
+                      <ellipse
+                        cx="76"
+                        cy="76"
+                        rx="61"
+                        ry="29"
+                        transform="rotate(35 76 76)"
+                      ></ellipse>
+                      <circle cx="76" cy="76" r="11"></circle>
+                    </svg>
+                    <span>SCSS</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>Sass / SCSS</h3>
+                    <p class="tech-card__description" data-i18n="desc2">
                       Modular styling and reusable design tokens.
                     </p>
-<p class="tech-card__tags" data-i18n="tags2">SCSS · BEM · Design systems</p>
-</div>
-</article>
-</li>
-<!-- javascript -->
-<li class="tech-card" data-tech-card="">
-<article class="tech-card__surface">
-<div class="tech-card__meta">
-<span data-i18n="cat3">Frontend</span><span>04 / 18</span>
-</div>
-<div aria-hidden="true" class="tech-card__art">
-<div class="tech-card__ring"></div>
-<svg fill="none" focusable="false" viewbox="0 0 152 152">
-<path d="M56 26H43q-12 0-12 14v20q0 16-14 16 14 0 14 16v20q0 14 12 14h13m40-100h13q12 0 12 14v20q0 16 14 16-14 0-14 16v20q0 14-12 14H96"></path></svg>
-<span>JS</span>
-</div>
-<div class="tech-card__copy">
-<h3>JavaScript</h3>
-<p class="tech-card__description" data-i18n="desc3">
+                    <p class="tech-card__tags" data-i18n="tags2">
+                      SCSS · BEM · Design systems
+                    </p>
+                  </div>
+                </article>
+              </li>
+              <!-- javascript -->
+              <li class="tech-card" data-tech-card="">
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span data-i18n="cat3">Frontend</span><span>04 / 18</span>
+                  </div>
+                  <div aria-hidden="true" class="tech-card__art">
+                    <div class="tech-card__ring"></div>
+                    <svg fill="none" focusable="false" viewbox="0 0 152 152">
+                      <path
+                        d="M56 26H43q-12 0-12 14v20q0 16-14 16 14 0 14 16v20q0 14 12 14h13m40-100h13q12 0 12 14v20q0 16 14 16-14 0-14 16v20q0 14-12 14H96"
+                      ></path>
+                    </svg>
+                    <span>JS</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>JavaScript</h3>
+                    <p class="tech-card__description" data-i18n="desc3">
                       Native browser logic and interactive experiences.
                     </p>
-<p class="tech-card__tags" data-i18n="tags3">ES modules · DOM · Fetch API</p>
-</div>
-</article>
-</li>
-<!-- gsap -->
-<li class="tech-card" data-tech-card="">
-<article class="tech-card__surface">
-<div class="tech-card__meta">
-<span data-i18n="cat4">Creative development</span><span>05 / 18</span>
-</div>
-<div aria-hidden="true" class="tech-card__art">
-<div class="tech-card__ring"></div>
-<svg fill="none" focusable="false" viewbox="0 0 152 152">
-<path d="M13 100 39 100 61 47 82 110 107 29 139 29"></path>
-<path d="M13 118H139"></path></svg>
-<span>GSAP</span>
-</div>
-<div class="tech-card__copy">
-<h3>GSAP</h3>
-<p class="tech-card__description" data-i18n="desc4">
+                    <p class="tech-card__tags" data-i18n="tags3">
+                      ES modules · DOM · Fetch API
+                    </p>
+                  </div>
+                </article>
+              </li>
+              <!-- gsap -->
+              <li class="tech-card" data-tech-card="">
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span data-i18n="cat4">Creative development</span
+                    ><span>05 / 18</span>
+                  </div>
+                  <div aria-hidden="true" class="tech-card__art">
+                    <div class="tech-card__ring"></div>
+                    <svg fill="none" focusable="false" viewbox="0 0 152 152">
+                      <path
+                        d="M13 100 39 100 61 47 82 110 107 29 139 29"
+                      ></path>
+                      <path d="M13 118H139"></path>
+                    </svg>
+                    <span>GSAP</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>GSAP</h3>
+                    <p class="tech-card__description" data-i18n="desc4">
                       Motion design driven by interaction and scroll.
                     </p>
-<p class="tech-card__tags" data-i18n="tags4">
+                    <p class="tech-card__tags" data-i18n="tags4">
                       Timeline · ScrollTrigger · CSS 3D
                     </p>
-</div>
-</article>
-</li>
-<!-- node.js -->
-<li class="tech-card" data-tech-card="">
-<article class="tech-card__surface">
-<div class="tech-card__meta">
-<span data-i18n="cat5">Backend</span><span>06 / 18</span>
-</div>
-<div aria-hidden="true" class="tech-card__art">
-<div class="tech-card__ring"></div>
-<svg fill="none" focusable="false" viewbox="0 0 152 152">
-<path d="m76 13 54 31v64l-54 31-54-31V44l54-31ZM76 13v63m54-32L76 76 22 44m54 32v63"></path></svg><span>NODE</span>
-</div>
-<div class="tech-card__copy">
-<h3>Node.js</h3>
-<p class="tech-card__description" data-i18n="desc5">
+                  </div>
+                </article>
+              </li>
+              <!-- node.js -->
+              <li class="tech-card" data-tech-card="">
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span data-i18n="cat5">Backend</span><span>06 / 18</span>
+                  </div>
+                  <div aria-hidden="true" class="tech-card__art">
+                    <div class="tech-card__ring"></div>
+                    <svg fill="none" focusable="false" viewbox="0 0 152 152">
+                      <path
+                        d="m76 13 54 31v64l-54 31-54-31V44l54-31ZM76 13v63m54-32L76 76 22 44m54 32v63"
+                      ></path></svg>
+                      <span>NODE</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>Node.js</h3>
+                    <p class="tech-card__description" data-i18n="desc5">
                       Server-side JavaScript and application services.
                     </p>
-<p class="tech-card__tags" data-i18n="tags5">Node.js · npm · Async I/O</p>
-</div>
-</article>
-</li>
-<!-- express.js -->
-<li class="tech-card" data-tech-card="">
-<article class="tech-card__surface">
-<div class="tech-card__meta">
-<span data-i18n="cat6">Backend</span><span>07 / 18</span>
-</div>
-<div aria-hidden="true" class="tech-card__art">
-<div class="tech-card__ring"></div>
-<svg fill="none" focusable="false" viewbox="0 0 152 152">
-<rect height="46" rx="6" width="36" x="12" y="53"></rect>
-<rect height="36" rx="6" width="36" x="104" y="21"></rect>
-<rect height="36" rx="6" width="36" x="104" y="95"></rect>
-<path d="M48 76h28V39h28M76 76v37h28"></path></svg>
-<span>EX</span>
-</div>
-<div class="tech-card__copy">
-<h3>Express.js</h3>
-<p class="tech-card__description" data-i18n="desc6">
+                    <p class="tech-card__tags" data-i18n="tags5">
+                      Node.js · npm · Async I/O
+                    </p>
+                  </div>
+                </article>
+              </li>
+              <!-- express.js -->
+              <li class="tech-card" data-tech-card="">
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span data-i18n="cat6">Backend</span><span>07 / 18</span>
+                  </div>
+                  <div aria-hidden="true" class="tech-card__art">
+                    <div class="tech-card__ring"></div>
+                    <svg fill="none" focusable="false" viewbox="0 0 152 152">
+                      <rect height="46" rx="6" width="36" x="12" y="53"></rect>
+                      <rect height="36" rx="6" width="36" x="104" y="21"></rect>
+                      <rect height="36" rx="6" width="36" x="104" y="95"></rect>
+                      <path d="M48 76h28V39h28M76 76v37h28"></path>
+                    </svg>
+                    <span>EX</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>Express.js</h3>
+                    <p class="tech-card__description" data-i18n="desc6">
                       Web services, routing and middleware.
                     </p>
-<p class="tech-card__tags" data-i18n="tags6">
+                    <p class="tech-card__tags" data-i18n="tags6">
                       Express · Zod · Nodemailer · Multer · Sharp
                     </p>
-</div>
-</article>
-</li>
-<!-- postgresql -->
-<li class="tech-card" data-tech-card="">
-<article class="tech-card__surface">
-<div class="tech-card__meta">
-<span data-i18n="cat7">Data engineering</span><span>08 / 18</span>
-</div>
-<div aria-hidden="true" class="tech-card__art">
-<div class="tech-card__ring"></div>
-<svg fill="none" focusable="false" viewbox="0 0 152 152">
-<ellipse cx="76" cy="34" rx="49" ry="21"></ellipse>
-<path d="M27 34v83c0 12 22 22 49 22s49-10 49-22V34M27 62c0 12 22 22 49 22s49-10 49-22M27 89c0 12 22 22 49 22s49-10 49-22"></path></svg><span>PG</span>
-</div>
-<div class="tech-card__copy">
-<h3>PostgreSQL</h3>
-<p class="tech-card__description" data-i18n="desc7">
+                  </div>
+                </article>
+              </li>
+              <!-- postgresql -->
+              <li class="tech-card" data-tech-card="">
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span data-i18n="cat7">Data engineering</span
+                    ><span>08 / 18</span>
+                  </div>
+                  <div aria-hidden="true" class="tech-card__art">
+                    <div class="tech-card__ring"></div>
+                    <svg fill="none" focusable="false" viewbox="0 0 152 152">
+                      <ellipse cx="76" cy="34" rx="49" ry="21"></ellipse>
+                      <path
+                        d="M27 34v83c0 12 22 22 49 22s49-10 49-22V34M27 62c0 12 22 22 49 22s49-10 49-22M27 89c0 12 22 22 49 22s49-10 49-22"
+                      ></path></svg>
+                      <span>PG</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>PostgreSQL</h3>
+                    <p class="tech-card__description" data-i18n="desc7">
                       Relational data models and transactional systems.
                     </p>
-<p class="tech-card__tags" data-i18n="tags7">
+                    <p class="tech-card__tags" data-i18n="tags7">
                       SQL · Transactions · Data integrity
                     </p>
-</div>
-</article>
-</li>
-<!-- sqlite -->
-<li class="tech-card" data-tech-card="">
-<article class="tech-card__surface">
-<div class="tech-card__meta">
-<span data-i18n="cat8">Data engineering</span><span>09 / 18</span>
-</div>
-<div aria-hidden="true" class="tech-card__art">
-<div class="tech-card__ring"></div>
-<svg fill="none" focusable="false" viewbox="0 0 152 152">
-<ellipse cx="76" cy="34" rx="49" ry="21"></ellipse>
-<path d="M27 34v83c0 12 22 22 49 22s49-10 49-22V34M27 62c0 12 22 22 49 22s49-10 49-22M27 89c0 12 22 22 49 22s49-10 49-22"></path></svg><span>SQL</span>
-</div>
-<div class="tech-card__copy">
-<h3>SQLite</h3>
-<p class="tech-card__description" data-i18n="desc8">
+                  </div>
+                </article>
+              </li>
+              <!-- sqlite -->
+              <li class="tech-card" data-tech-card="">
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span data-i18n="cat8">Data engineering</span
+                    ><span>09 / 18</span>
+                  </div>
+                  <div aria-hidden="true" class="tech-card__art">
+                    <div class="tech-card__ring"></div>
+                    <svg fill="none" focusable="false" viewbox="0 0 152 152">
+                      <ellipse cx="76" cy="34" rx="49" ry="21"></ellipse>
+                      <path
+                        d="M27 34v83c0 12 22 22 49 22s49-10 49-22V34M27 62c0 12 22 22 49 22s49-10 49-22M27 89c0 12 22 22 49 22s49-10 49-22">
+                      </path></svg>
+                      <span>SQL</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>SQLite</h3>
+                    <p class="tech-card__description" data-i18n="desc8">
                       Embedded relational storage for compact applications.
                     </p>
-<p class="tech-card__tags" data-i18n="tags8">
+                    <p class="tech-card__tags" data-i18n="tags8">
                       SQLite · SQL · Local storage engines
                     </p>
-</div>
-</article>
-</li>
-<!-- prisma orm -->
-<li class="tech-card" data-tech-card="">
-<article class="tech-card__surface">
-<div class="tech-card__meta">
-<span data-i18n="cat9">Data engineering</span><span>10 / 18</span>
-</div>
-<div aria-hidden="true" class="tech-card__art">
-<div class="tech-card__ring"></div>
-<svg fill="none" focusable="false" viewbox="0 0 152 152">
-<path d="M76 12 138 132 14 132 76 12Zm0 0 17 120M14 132 76 83l62 49"></path></svg><span>PRISMA</span>
-</div>
-<div class="tech-card__copy">
-<h3>Prisma ORM</h3>
-<p class="tech-card__description" data-i18n="desc9">
+                  </div>
+                </article>
+              </li>
+              <!-- prisma orm -->
+              <li class="tech-card" data-tech-card="">
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span data-i18n="cat9">Data engineering</span
+                    ><span>10 / 18</span>
+                  </div>
+                  <div aria-hidden="true" class="tech-card__art">
+                    <div class="tech-card__ring"></div>
+                    <svg fill="none" focusable="false" viewbox="0 0 152 152">
+                      <path
+                        d="M76 12 138 132 14 132 76 12Zm0 0 17 120M14 132 76 83l62 49"
+                      ></path></svg>
+                      <span>PRISMA</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>Prisma ORM</h3>
+                    <p class="tech-card__description" data-i18n="desc9">
                       Typed data access, schema models and migrations.
                     </p>
-<p class="tech-card__tags" data-i18n="tags9">
+                    <p class="tech-card__tags" data-i18n="tags9">
                       Prisma · Migrations · Relations
                     </p>
-</div>
-</article>
-</li>
-<!-- rest api -->
-<li class="tech-card" data-tech-card="">
-<article class="tech-card__surface">
-<div class="tech-card__meta">
-<span data-i18n="cat10">Backend</span><span>11 / 18</span>
-</div>
-<div aria-hidden="true" class="tech-card__art">
-<div class="tech-card__ring"></div>
-<svg fill="none" focusable="false" viewbox="0 0 152 152">
-<rect height="46" rx="6" width="36" x="12" y="53"></rect>
-<rect height="36" rx="6" width="36" x="104" y="21"></rect>
-<rect height="36" rx="6" width="36" x="104" y="95"></rect>
-<path d="M48 76h28V39h28M76 76v37h28"></path></svg>
-<span>API</span>
-</div>
-<div class="tech-card__copy">
-<h3>REST API</h3>
-<p class="tech-card__description" data-i18n="desc10">
+                  </div>
+                </article>
+              </li>
+              <!-- rest api -->
+              <li class="tech-card" data-tech-card="">
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span data-i18n="cat10">Backend</span><span>11 / 18</span>
+                  </div>
+                  <div aria-hidden="true" class="tech-card__art">
+                    <div class="tech-card__ring"></div>
+                    <svg fill="none" focusable="false" viewbox="0 0 152 152">
+                      <rect height="46" rx="6" width="36" x="12" y="53"></rect>
+                      <rect height="36" rx="6" width="36" x="104" y="21"></rect>
+                      <rect height="36" rx="6" width="36" x="104" y="95"></rect>
+                      <path d="M48 76h28V39h28M76 76v37h28"></path>
+                    </svg>
+                    <span>API</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>REST API</h3>
+                    <p class="tech-card__description" data-i18n="desc10">
                       Clear interfaces connecting frontend and backend.
                     </p>
-<p class="tech-card__tags" data-i18n="tags10">HTTP · JSON · Validation</p>
-</div>
-</article>
-</li>
-<!-- linux -->
-<li class="tech-card" data-tech-card="">
-<article class="tech-card__surface">
-<div class="tech-card__meta">
-<span data-i18n="cat11">Infrastructure</span><span>12 / 18</span>
-</div>
-<div aria-hidden="true" class="tech-card__art">
-<div class="tech-card__ring"></div>
-<svg fill="none" focusable="false" viewbox="0 0 152 152">
-<rect height="94" rx="8" width="128" x="12" y="29"></rect>
-<path d="m33 55 21 20-21 20m34 0h44"></path></svg>
-<span>LINUX</span>
-</div>
-<div class="tech-card__copy">
-<h3>Linux</h3>
-<p class="tech-card__description" data-i18n="desc11">
+                    <p class="tech-card__tags" data-i18n="tags10">
+                      HTTP · JSON · Validation
+                    </p>
+                  </div>
+                </article>
+              </li>
+              <!-- linux -->
+              <li class="tech-card" data-tech-card="">
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span data-i18n="cat11">Infrastructure</span
+                    ><span>12 / 18</span>
+                  </div>
+                  <div aria-hidden="true" class="tech-card__art">
+                    <div class="tech-card__ring"></div>
+                    <svg fill="none" focusable="false" viewbox="0 0 152 152">
+                      <rect height="94" rx="8" width="128" x="12" y="29"></rect>
+                      <path d="m33 55 21 20-21 20m34 0h44"></path>
+                    </svg>
+                    <span>LINUX</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>Linux</h3>
+                    <p class="tech-card__description" data-i18n="desc11">
                       Server administration and production environments.
                     </p>
-<p class="tech-card__tags" data-i18n="tags11">Linux · SSH · Shell</p>
-</div>
-</article>
-</li>
-<!-- nginx -->
-<li class="tech-card" data-tech-card="">
-<article class="tech-card__surface">
-<div class="tech-card__meta">
-<span data-i18n="cat12">Infrastructure</span><span>13 / 18</span>
-</div>
-<div aria-hidden="true" class="tech-card__art">
-<div class="tech-card__ring"></div>
-<svg fill="none" focusable="false" viewbox="0 0 152 152">
-<path d="m76 13 54 31v64l-54 31-54-31V44l54-31ZM76 13v63m54-32L76 76 22 44m54 32v63"></path></svg><span>NGINX</span>
-</div>
-<div class="tech-card__copy">
-<h3>Nginx</h3>
-<p class="tech-card__description" data-i18n="desc12">
+                    <p class="tech-card__tags" data-i18n="tags11">
+                      Linux · SSH · Shell
+                    </p>
+                  </div>
+                </article>
+              </li>
+              <!-- nginx -->
+              <li class="tech-card" data-tech-card="">
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span data-i18n="cat12">Infrastructure</span
+                    ><span>13 / 18</span>
+                  </div>
+                  <div aria-hidden="true" class="tech-card__art">
+                    <div class="tech-card__ring"></div>
+                    <svg fill="none" focusable="false" viewbox="0 0 152 152">
+                      <path
+                        d="m76 13 54 31v64l-54 31-54-31V44l54-31ZM76 13v63m54-32L76 76 22 44m54 32v63"
+                      ></path></svg>
+                      <span>NGINX</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>Nginx</h3>
+                    <p class="tech-card__description" data-i18n="desc12">
                       Web delivery, reverse proxy and secure transport.
                     </p>
-<p class="tech-card__tags" data-i18n="tags12">Nginx · HTTPS · TLS · DNS</p>
-</div>
-</article>
-</li>
-<!-- pm2 -->
-<li class="tech-card" data-tech-card="">
-<article class="tech-card__surface">
-<div class="tech-card__meta">
-<span data-i18n="cat13">Infrastructure</span><span>14 / 18</span>
-</div>
-<div aria-hidden="true" class="tech-card__art">
-<div class="tech-card__ring"></div>
-<svg fill="none" focusable="false" viewbox="0 0 152 152">
-<path d="M13 100 39 100 61 47 82 110 107 29 139 29"></path>
-<path d="M13 118H139"></path></svg>
-<span>PM2</span>
-</div>
-<div class="tech-card__copy">
-<h3>PM2</h3>
-<p class="tech-card__description" data-i18n="desc13">
+                    <p class="tech-card__tags" data-i18n="tags12">
+                      Nginx · HTTPS · TLS · DNS
+                    </p>
+                  </div>
+                </article>
+              </li>
+              <!-- pm2 -->
+              <li class="tech-card" data-tech-card="">
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span data-i18n="cat13">Infrastructure</span
+                    ><span>14 / 18</span>
+                  </div>
+                  <div aria-hidden="true" class="tech-card__art">
+                    <div class="tech-card__ring"></div>
+                    <svg fill="none" focusable="false" viewbox="0 0 152 152">
+                      <path
+                        d="M13 100 39 100 61 47 82 110 107 29 139 29"
+                      ></path>
+                      <path d="M13 118H139"></path>
+                    </svg>
+                    <span>PM2</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>PM2</h3>
+                    <p class="tech-card__description" data-i18n="desc13">
                       Application processes and production operations.
                     </p>
-<p class="tech-card__tags" data-i18n="tags13">
+                    <p class="tech-card__tags" data-i18n="tags13">
                       Process management · Logs · Restart
                     </p>
-</div>
-</article>
-</li>
-<!-- git / github -->
-<li class="tech-card" data-tech-card="">
-<article class="tech-card__surface">
-<div class="tech-card__meta">
-<span data-i18n="cat14">Infrastructure</span><span>15 / 18</span>
-</div>
-<div aria-hidden="true" class="tech-card__art">
-<div class="tech-card__ring"></div>
-<svg fill="none" focusable="false" viewbox="0 0 152 152">
-<circle cx="42" cy="32" r="10"></circle>
-<circle cx="42" cy="120" r="10"></circle>
-<circle cx="113" cy="44" r="10"></circle>
-<path d="M42 42v68m0-14c0-25 71 0 71-42"></path></svg><span>GIT</span>
-</div>
-<div class="tech-card__copy">
-<h3>Git / GitHub</h3>
-<p class="tech-card__description" data-i18n="desc14">
+                  </div>
+                </article>
+              </li>
+              <!-- git / github -->
+              <li class="tech-card" data-tech-card="">
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span data-i18n="cat14">Infrastructure</span
+                    ><span>15 / 18</span>
+                  </div>
+                  <div aria-hidden="true" class="tech-card__art">
+                    <div class="tech-card__ring"></div>
+                    <svg fill="none" focusable="false" viewbox="0 0 152 152">
+                      <circle cx="42" cy="32" r="10"></circle>
+                      <circle cx="42" cy="120" r="10"></circle>
+                      <circle cx="113" cy="44" r="10"></circle>
+                      <path d="M42 42v68m0-14c0-25 71 0 71-42"></path></svg>
+                      <span>GIT</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>Git / GitHub</h3>
+                    <p class="tech-card__description" data-i18n="desc14">
                       Version control and collaborative development.
                     </p>
-<p class="tech-card__tags" data-i18n="tags14">
+                    <p class="tech-card__tags" data-i18n="tags14">
                       Git · GitHub · Branches · Releases
                     </p>
-</div>
-</article>
-</li>
-<!-- security -->
-<li class="tech-card" data-tech-card="">
-<article class="tech-card__surface">
-<div class="tech-card__meta">
-<span data-i18n="cat15">Application security</span><span>16 / 18</span>
-</div>
-<div aria-hidden="true" class="tech-card__art">
-<div class="tech-card__ring"></div>
-<svg fill="none" focusable="false" viewbox="0 0 152 152">
-<path d="m76 15 54 21v35c0 33-23 53-54 67-31-14-54-34-54-67V36l54-21Z"></path>
-<path d="m51 76 16 16 34-35"></path></svg><span>SEC</span>
-</div>
-<div class="tech-card__copy">
-<h3 data-i18n="security">Security</h3>
-<p class="tech-card__description" data-i18n="desc15">
+                  </div>
+                </article>
+              </li>
+              <!-- security -->
+              <li class="tech-card" data-tech-card="">
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span data-i18n="cat15">Application security</span
+                    ><span>16 / 18</span>
+                  </div>
+                  <div aria-hidden="true" class="tech-card__art">
+                    <div class="tech-card__ring"></div>
+                    <svg fill="none" focusable="false" viewbox="0 0 152 152">
+                      <path
+                        d="m76 15 54 21v35c0 33-23 53-54 67-31-14-54-34-54-67V36l54-21Z"
+                      ></path>
+                      <path d="m51 76 16 16 34-35"></path></svg>
+                      <span>SEC</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3 data-i18n="security">Security</h3>
+                    <p class="tech-card__description" data-i18n="desc15">
                       Security-minded application architecture.
                     </p>
-<p class="tech-card__tags" data-i18n="tags15">
+                    <p class="tech-card__tags" data-i18n="tags15">
                       RBAC · CSRF · CSP · Rate limiting · Password hashing
                     </p>
-</div>
-</article>
-</li>
-<!-- pwa -->
-<li class="tech-card" data-tech-card="">
-<article class="tech-card__surface">
-<div class="tech-card__meta">
-<span data-i18n="cat16">Web applications</span><span>17 / 18</span>
-</div>
-<div aria-hidden="true" class="tech-card__art">
-<div class="tech-card__ring"></div>
-<svg fill="none" focusable="false" viewbox="0 0 152 152">
-<rect height="132" rx="12" width="68" x="42" y="10"></rect>
-<path d="M60 26h32m-32 99h32m-38-56 14 14 30-29"></path></svg><span>PWA</span>
-</div>
-<div class="tech-card__copy">
-<h3>PWA</h3>
-<p class="tech-card__description" data-i18n="desc16">
+                  </div>
+                </article>
+              </li>
+              <!-- pwa -->
+              <li class="tech-card" data-tech-card="">
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span data-i18n="cat16">Web applications</span
+                    ><span>17 / 18</span>
+                  </div>
+                  <div aria-hidden="true" class="tech-card__art">
+                    <div class="tech-card__ring"></div>
+                    <svg fill="none" focusable="false" viewbox="0 0 152 152">
+                      <rect
+                        height="132"
+                        rx="12"
+                        width="68"
+                        x="42"
+                        y="10"
+                      ></rect>
+                      <path
+                        d="M60 26h32m-32 99h32m-38-56 14 14 30-29"
+                      ></path></svg>
+                      <span>PWA</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3>PWA</h3>
+                    <p class="tech-card__description" data-i18n="desc16">
                       Installable web applications and notifications.
                     </p>
-<p class="tech-card__tags" data-i18n="tags16">
+                    <p class="tech-card__tags" data-i18n="tags16">
                       Service Workers · Manifest · Web Push · VAPID
                     </p>
-</div>
-</article>
-</li>
-<!-- artificial intelligence -->
-<li class="tech-card" data-tech-card="">
-<article class="tech-card__surface">
-<div class="tech-card__meta">
-<span data-i18n="cat17">AI-assisted engineering</span><span>18 / 18</span>
-</div>
-<div aria-hidden="true" class="tech-card__art">
-<div class="tech-card__ring"></div>
-<svg fill="none" focusable="false" viewbox="0 0 152 152">
-<ellipse cx="76" cy="76" rx="61" ry="29" transform="rotate(-35 76 76)"></ellipse>
-<ellipse cx="76" cy="76" rx="61" ry="29" transform="rotate(35 76 76)"></ellipse>
-<circle cx="76" cy="76" r="11"></circle></svg><span>AI</span>
-</div>
-<div class="tech-card__copy">
-<h3 data-i18n="ai">Artificial Intelligence</h3>
-<p class="tech-card__description" data-i18n="desc17">
+                  </div>
+                </article>
+              </li>
+              <!-- artificial intelligence -->
+              <li class="tech-card" data-tech-card="">
+                <article class="tech-card__surface">
+                  <div class="tech-card__meta">
+                    <span data-i18n="cat17">AI-assisted engineering</span
+                    ><span>18 / 18</span>
+                  </div>
+                  <div aria-hidden="true" class="tech-card__art">
+                    <div class="tech-card__ring"></div>
+                    <svg fill="none" focusable="false" viewbox="0 0 152 152">
+                      <ellipse
+                        cx="76"
+                        cy="76"
+                        rx="61"
+                        ry="29"
+                        transform="rotate(-35 76 76)"
+                      ></ellipse>
+                      <ellipse
+                        cx="76"
+                        cy="76"
+                        rx="61"
+                        ry="29"
+                        transform="rotate(35 76 76)"
+                      ></ellipse>
+                      <circle cx="76" cy="76" r="11"></circle></svg>
+                      <span>AI</span>
+                  </div>
+                  <div class="tech-card__copy">
+                    <h3 data-i18n="ai">Artificial Intelligence</h3>
+                    <p class="tech-card__description" data-i18n="desc17">
                       AI-assisted analysis, design and development.
                     </p>
-<p class="tech-card__tags" data-i18n="tags17">
+                    <p class="tech-card__tags" data-i18n="tags17">
                       ChatGPT · Generative AI · Prompt engineering
                     </p>
-</div>
-</article>
-</li>
-</ol>
-<!-- active technology caption -->
-<div aria-hidden="true" class="tech-caption">
-<p class="tech-caption__category"></p>
-<p class="tech-caption__name"></p>
-<p class="tech-caption__description"></p>
-<p class="tech-caption__tags"></p>
-</div>
-<!-- gallery progress -->
-<div aria-hidden="true" class="tech-progress">
-<div class="tech-progress__number">
-<span>01</span><span>/ 18</span>
-</div>
-<div class="tech-progress__track"><i></i></div>
-<p data-i18n="progress">SCROLL TO EXPLORE</p>
-</div>
-</section>
-</div>
-</div>
-<!-- about -->
-<section aria-labelledby="about-title" class="about" id="about">
-<!-- about wordmark -->
-<div aria-hidden="true" class="about__wordmark">SHUMDEV</div>
-<div class="about__inner">
-<!-- about portrait -->
-<div class="about__visual" data-about-reveal="">
-<div class="about__photo">
-<img alt="Pavel Shumilov" data-i18n-alt="name" decoding="async" height="928" loading="lazy" src="site/img/hero/portrait.webp" width="1057"/>
-</div>
-<div class="about__founder">
-<span aria-hidden="true" class="about__founder-icon">
-<svg fill="none" viewbox="0 0 48 48"><path d="m17 14-10 10 10 10m14-20 10 10-10 10M28 10 20 38"></path></svg>
-</span>
-<span data-i18n-direct="cofounder">Co-founder of<strong>ShumDev</strong></span>
-</div>
-</div>
-<!-- about content -->
-<div class="about__content">
-<div class="about__identity" data-about-reveal="">
-<p class="about__eyebrow" data-i18n-direct="aboutme"><i aria-hidden="true"></i>About Me</p>
-<h2 data-i18n="name" id="about-title">Pavel Shumilov</h2>
-<p class="about__role" data-i18n="role">Software Engineer &amp; Co-founder of ShumDev</p>
-</div>
-<!-- about philosophy -->
-<div class="about__philosophy" data-about-reveal="">
-<p class="about__headline" data-i18n-direct="philosophy">Built on engineering.<br/><em data-i18n="vision">Driven by vision.</em></p>
-<div class="about__bio">
-<span aria-hidden="true" class="hero__slashes"><i></i><i></i><i></i></span>
-<div class="about__bio-copy">
-<p data-i18n="bio1">Software engineer, entrepreneur and co-founder of ShumDev, focused on building reliable, scalable and thoughtfully designed digital products.</p>
-<p data-i18n="bio2">I specialize in frontend development while maintaining strong backend engineering skills, allowing me to approach projects from a full-stack perspective. I value clean architecture, structured development processes, attention to detail and clear communication.</p>
-<p data-i18n="bio3">My approach combines engineering discipline, creative thinking and product vision. I take responsibility for the solutions I build, approach complex challenges systematically and strive to create systems that solve real problems, deliver meaningful value and move businesses forward.</p>
-</div>
-</div>
-</div>
-<!-- about facts -->
-<ul aria-label="Professional highlights" class="about__facts" data-about-reveal="" data-i18n-aria-label="factsaria">
-<li class="about__fact">
-<span aria-hidden="true" class="about__fact-icon"><svg fill="none" viewbox="0 0 48 48"><path d="m24 6 19 10-19 10L5 16 24 6Zm-19 18 19 10 19-10M5 32l19 10 19-10"></path></svg></span>
-<span data-i18n-lines="fact1">3+ years<br/>experience</span>
-</li>
-<li class="about__fact">
-<span aria-hidden="true" class="about__fact-icon"><svg fill="none" viewbox="0 0 48 48"><path d="m4 18 20-10 20 10-20 10L4 18Zm8 5v10c8 7 16 7 24 0V23m7-5v16"></path></svg></span>
-<span data-i18n-lines="fact2">SFU 2025</span>
-</li>
-<li class="about__fact">
-<span aria-hidden="true" class="about__fact-icon"><svg fill="none" viewbox="0 0 48 48"><circle cx="24" cy="19" r="12"></circle><path d="m16 29-5 14 9-5 4 5 4-5 9 5-5-14m-13-10 4 4 7-8"></path></svg></span>
-<span data-i18n-lines="fact3">Graduated<br/>with honors</span>
-</li>
-<li class="about__fact">
-<span aria-hidden="true" class="about__fact-icon about__fact-icon--brand"><img alt="" height="28" src="site/img/hero/mark.svg" width="36"/></span>
-<span data-i18n-lines="fact4">Co-founder of<br/>ShumDev</span>
-</li>
-</ul>
-</div>
-</div>
-</section>
-</main>
-<!-- site footer -->
-<footer class="site-footer" id="site-footer">
-<div class="site-footer__identity">
-<a aria-label="ShumDev — home" class="brand" data-i18n-aria-label="brandaria" href="#home">
-<img alt="" height="28" src="site/img/hero/mark.svg" width="36"/>
-<span>SHUMDEV</span>
-</a>
-<span class="site-footer__name" data-i18n="footername">Pavel Shumilov · Co-founder</span>
-</div>
-<!-- footer contacts -->
-<div aria-label="Contact information" class="site-footer__contacts" data-i18n-aria-label="contactsaria">
-<a class="site-footer__contact" href="https://github.com/PabloAlligator" rel="noopener noreferrer" target="_blank">
-<span>GitHub</span>
-<strong>PabloAlligator</strong>
-</a>
-<a class="site-footer__contact" href="https://t.me/WinnerInYourselfWar" rel="noopener noreferrer" target="_blank">
-<span>Telegram</span>
-<strong>@WinnerInYourselfWar</strong>
-</a>
-<a class="site-footer__contact" href="tel:+79233906649">
-<span data-i18n="phone">Phone</span>
-<strong>+7 (923) 390-66-49</strong>
-</a>
-</div>
-<!-- footer information -->
-<div class="site-footer__meta">
-<a class="site-footer__top" data-i18n="top" href="#home">Back to top</a>
-<span>© 2026 SHUMDEV</span>
-</div>
-</footer>
-<!-- hero dialog -->
-<dialog aria-labelledby="hero-dialog-title" class="hero-dialog" id="hero-dialog">
-<div class="hero-dialog__inner">
-<button aria-label="Close dialog" class="hero-dialog__close" data-i18n-aria-label="closedialog" type="button">
-<svg aria-hidden="true" fill="none" viewbox="0 0 24 24">
-<path d="m6 6 12 12M18 6 6 18"></path>
-</svg>
-</button>
-<p class="hero-dialog__label" data-i18n="dialoglabel">SHUMDEV / PERSONAL WEBSITE</p>
-<h2 id="hero-dialog-title"></h2>
-<div class="hero-dialog__content"></div>
-</div>
-</dialog>
-<!-- hero contact content -->
-<template id="hero-contact-content">
-<p data-i18n="contacttext">Get in touch via Telegram, phone or GitHub.</p>
-<a class="hero__button hero__button--primary" href="https://t.me/WinnerInYourselfWar" rel="noopener noreferrer" target="_blank">Telegram</a>
-<a class="hero__button hero__button--secondary" href="tel:+79233906649">+7 (923) 390-66-49</a>
-<a class="hero__button hero__button--secondary" href="https://github.com/PabloAlligator" rel="noopener noreferrer" target="_blank">GitHub</a>
-</template>
-<!-- scripts -->
-<script defer="" src="site/vendor/gsap.min.js"></script>
-<script defer="" src="site/JavaScript/languages.js"></script><script defer="" src="site/JavaScript/js.js"></script>
-<script defer="" src="site/JavaScript/header.js"></script>
-<script defer="" src="site/JavaScript/technologies.js"></script>
-<script defer="" src="site/JavaScript/about.js"></script>
-</body>
+                  </div>
+                </article>
+              </li>
+            </ol>
+            <!-- active technology caption -->
+            <div aria-hidden="true" class="tech-caption">
+              <p class="tech-caption__category"></p>
+              <p class="tech-caption__name"></p>
+              <p class="tech-caption__description"></p>
+              <p class="tech-caption__tags"></p>
+            </div>
+            <!-- gallery progress -->
+            <div aria-hidden="true" class="tech-progress">
+              <div class="tech-progress__number">
+                <span>01</span><span>/ 18</span>
+              </div>
+              <div class="tech-progress__track"><i></i></div>
+              <p data-i18n="progress">SCROLL TO EXPLORE</p>
+            </div>
+          </section>
+        </div>
+      </div>
+      <!-- about -->
+      <section aria-labelledby="about-title" class="about" id="about">
+        <!-- about wordmark -->
+        <div aria-hidden="true" class="about__wordmark">SHUMDEV</div>
+        <div class="about__inner">
+          <!-- about portrait -->
+          <div class="about__visual" data-about-reveal="">
+            <div class="about__photo">
+              <img
+                alt="Pavel Shumilov"
+                data-i18n-alt="name"
+                decoding="async"
+                height="928"
+                loading="lazy"
+                src="site/img/hero/portrait.webp"
+                width="1057"
+              />
+            </div>
+            <div class="about__founder">
+              <span aria-hidden="true" class="about__founder-icon">
+                <svg fill="none" viewbox="0 0 48 48">
+                  <path
+                    d="m17 14-10 10 10 10m14-20 10 10-10 10M28 10 20 38"
+                  ></path>
+                </svg>
+              </span>
+              <span data-i18n-direct="cofounder"
+                >Co-founder of<strong>ShumDev</strong></span
+              >
+            </div>
+          </div>
+          <!-- about content -->
+          <div class="about__content">
+            <div class="about__identity" data-about-reveal="">
+              <p class="about__eyebrow" data-i18n-direct="aboutme">
+                <i aria-hidden="true"></i>About Me
+              </p>
+              <h2 data-i18n="name" id="about-title">Pavel Shumilov</h2>
+              <p class="about__role" data-i18n="role">
+                Software Engineer &amp; Co-founder of ShumDev
+              </p>
+            </div>
+            <!-- about philosophy -->
+            <div class="about__philosophy" data-about-reveal="">
+              <p class="about__headline" data-i18n-direct="philosophy">
+                Built on engineering.<br /><em data-i18n="vision"
+                  >Driven by vision.</em
+                >
+              </p>
+              <div class="about__bio">
+                <span aria-hidden="true" class="hero__slashes"
+                  ><i></i><i></i><i></i
+                ></span>
+                <div class="about__bio-copy">
+                  <p data-i18n="bio1">
+                    Software engineer, entrepreneur and co-founder of ShumDev,
+                    focused on building reliable, scalable and thoughtfully
+                    designed digital products.
+                  </p>
+                  <p data-i18n="bio2">
+                    I specialize in frontend development while maintaining
+                    strong backend engineering skills, allowing me to approach
+                    projects from a full-stack perspective. I value clean
+                    architecture, structured development processes, attention to
+                    detail and clear communication.
+                  </p>
+                  <p data-i18n="bio3">
+                    My approach combines engineering discipline, creative
+                    thinking and product vision. I take responsibility for the
+                    solutions I build, approach complex challenges
+                    systematically and strive to create systems that solve real
+                    problems, deliver meaningful value and move businesses
+                    forward.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- about facts -->
+            <ul
+              aria-label="Professional highlights"
+              class="about__facts"
+              data-about-reveal=""
+              data-i18n-aria-label="factsaria"
+            >
+              <li class="about__fact">
+                <span aria-hidden="true" class="about__fact-icon"
+                  ><svg fill="none" viewbox="0 0 48 48">
+                    <path
+                      d="m24 6 19 10-19 10L5 16 24 6Zm-19 18 19 10 19-10M5 32l19 10 19-10"
+                    ></path></svg>
+                  </span>
+                <span data-i18n-lines="fact1">3+ years<br />experience</span>
+              </li>
+              <li class="about__fact">
+                <span aria-hidden="true" class="about__fact-icon"
+                  ><svg fill="none" viewbox="0 0 48 48">
+                    <path
+                      d="m4 18 20-10 20 10-20 10L4 18Zm8 5v10c8 7 16 7 24 0V23m7-5v16"
+                    ></path></svg>
+                  </span>
+                <span data-i18n-lines="fact2">SFU 2025</span>
+              </li>
+              <li class="about__fact">
+                <span aria-hidden="true" class="about__fact-icon"
+                  ><svg fill="none" viewbox="0 0 48 48">
+                    <circle cx="24" cy="19" r="12"></circle>
+                    <path
+                      d="m16 29-5 14 9-5 4 5 4-5 9 5-5-14m-13-10 4 4 7-8"
+                    ></path></svg>
+                  </span>
+                <span data-i18n-lines="fact3">Graduated<br />with honors</span>
+              </li>
+              <li class="about__fact">
+                <span
+                  aria-hidden="true"
+                  class="about__fact-icon about__fact-icon--brand"
+                  ><img
+                    alt=""
+                    height="28"
+                    src="site/img/hero/mark.svg"
+                    width="36"
+                /></span>
+                <span data-i18n-lines="fact4">Co-founder of<br />ShumDev</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- site footer -->
+    <footer class="site-footer" id="site-footer">
+      <div class="site-footer__identity">
+        <a
+          aria-label="ShumDev — home"
+          class="brand"
+          data-i18n-aria-label="brandaria"
+          href="#home"
+        >
+          <img alt="" height="28" src="site/img/hero/mark.svg" width="36" />
+          <span>SHUMDEV</span>
+        </a>
+        <span class="site-footer__name" data-i18n="footername"
+          >Pavel Shumilov · Co-founder</span
+        >
+      </div>
+      <!-- footer contacts -->
+      <div
+        aria-label="Contact information"
+        class="site-footer__contacts"
+        data-i18n-aria-label="contactsaria"
+      >
+        <a
+          class="site-footer__contact"
+          href="https://github.com/PabloAlligator"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          <span>GitHub</span>
+          <strong>PabloAlligator</strong>
+        </a>
+        <a
+          class="site-footer__contact"
+          href="https://t.me/WinnerInYourselfWar"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          <span>Telegram</span>
+          <strong>@WinnerInYourselfWar</strong>
+        </a>
+        <a class="site-footer__contact" href="tel:+79233906649">
+          <span data-i18n="phone">Phone</span>
+          <strong>+7 (923) 390-66-49</strong>
+        </a>
+      </div>
+      <!-- footer information -->
+      <div class="site-footer__meta">
+        <a class="site-footer__top" data-i18n="top" href="#home">Back to top</a>
+        <span>© 2026 SHUMDEV</span>
+      </div>
+    </footer>
+    <!-- hero dialog -->
+    <dialog
+      aria-labelledby="hero-dialog-title"
+      class="hero-dialog"
+      id="hero-dialog"
+    >
+      <div class="hero-dialog__inner">
+        <button
+          aria-label="Close dialog"
+          class="hero-dialog__close"
+          data-i18n-aria-label="closedialog"
+          type="button"
+        >
+          <svg aria-hidden="true" fill="none" viewbox="0 0 24 24">
+            <path d="m6 6 12 12M18 6 6 18"></path>
+          </svg>
+        </button>
+        <p class="hero-dialog__label" data-i18n="dialoglabel">
+          SHUMDEV / PERSONAL WEBSITE
+        </p>
+        <h2 id="hero-dialog-title"></h2>
+        <div class="hero-dialog__content"></div>
+      </div>
+    </dialog>
+    <!-- hero contact content -->
+    <template id="hero-contact-content">
+      <p data-i18n="contacttext">Get in touch via Telegram, phone or GitHub.</p>
+      <a
+        class="hero__button hero__button--primary"
+        href="https://t.me/WinnerInYourselfWar"
+        rel="noopener noreferrer"
+        target="_blank"
+        >Telegram</a
+      >
+      <a class="hero__button hero__button--secondary" href="tel:+79233906649"
+        >+7 (923) 390-66-49</a
+      >
+      <a
+        class="hero__button hero__button--secondary"
+        href="https://github.com/PabloAlligator"
+        rel="noopener noreferrer"
+        target="_blank"
+        >GitHub</a
+      >
+    </template>
+    <!-- scripts -->
+    <script defer="" src="site/vendor/gsap.min.js"></script>
+    <script defer="" src="site/JavaScript/languages.js"></script>
+    <script defer="" src="site/JavaScript/js.js"></script>
+    <script defer="" src="site/JavaScript/header.js"></script>
+    <script defer="" src="site/JavaScript/technologies.js"></script>
+    <script defer="" src="site/JavaScript/about.js"></script>
+  </body>
 </html>

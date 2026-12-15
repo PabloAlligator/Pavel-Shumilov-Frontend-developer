@@ -82,8 +82,18 @@
     // shirt zoom target
     const bounds = stage.getBoundingClientRect();
     const parent = portrait.parentElement.getBoundingClientRect();
-    targetX = w * 0.5 - (parent.left - bounds.left + portrait.offsetLeft + portrait.offsetWidth * shirtFocus.x);
-    targetY = h * 0.5 - (parent.top - bounds.top + portrait.offsetTop + portrait.offsetHeight * shirtFocus.y);
+    targetX =
+      w * 0.5 -
+      (parent.left -
+        bounds.left +
+        portrait.offsetLeft +
+        portrait.offsetWidth * shirtFocus.x);
+    targetY =
+      h * 0.5 -
+      (parent.top -
+        bounds.top +
+        portrait.offsetTop +
+        portrait.offsetHeight * shirtFocus.y);
     schedule();
   }
   // scroll animation
@@ -107,7 +117,9 @@
     // gallery reveal and exit
     const gallery = clamp((y - enter) / travel);
     const cursor = -leading + gallery * span;
-    const out = smooth((cursor - (cards.length - 1) - 0.95) / (trailing - 0.95));
+    const out = smooth(
+      (cursor - (cards.length - 1) - 0.95) / (trailing - 0.95),
+    );
     const reveal = smooth((p - 0.89) / 0.11) * (1 - out);
     tech.style.opacity = String(reveal);
     tech.style.visibility = reveal > 0.001 ? 'visible' : 'hidden';

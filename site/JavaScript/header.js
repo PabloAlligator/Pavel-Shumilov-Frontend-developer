@@ -17,13 +17,23 @@
   // local date and time
   const timeZone = 'Asia/Bangkok';
   const timeFormat = new Intl.DateTimeFormat('en-GB', {
-    timeZone, hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+    timeZone,
+    hour: '2-digit',
+    minute: '2-digit',
+    hourCycle: 'h23',
   });
   function updateClock() {
     const now = new Date();
-    const locale = { en: 'en-GB', ru: 'ru-RU', th: 'th-TH' }[document.documentElement.lang] || 'en-GB';
+    const locale =
+      { en: 'en-GB', ru: 'ru-RU', th: 'th-TH' }[
+        document.documentElement.lang
+      ] || 'en-GB';
     const dateFormat = new Intl.DateTimeFormat(locale, {
-      timeZone, day: '2-digit', month: 'short', year: 'numeric', calendar: 'gregory',
+      timeZone,
+      day: '2-digit',
+      month: 'short',
+      year: 'numeric',
+      calendar: 'gregory',
     });
     const label = `${timeFormat.format(now)} · ${dateFormat.format(now)}`;
     clocks.forEach((clock) => {
@@ -44,15 +54,22 @@
     const line = Math.max(header.offsetHeight + 20, innerHeight * 0.26);
     let next = '#home';
     if (about && about.getBoundingClientRect().top <= line) next = '#about';
-    else if (tech && (track?.classList.contains('is-spatial')
-      ? hero?.classList.contains('is-immersing')
-      : tech.getBoundingClientRect().top <= line)) next = '#technologies';
+    else if (
+      tech &&
+      (track?.classList.contains('is-spatial')
+        ? hero?.classList.contains('is-immersing')
+        : tech.getBoundingClientRect().top <= line)
+    )
+      next = '#technologies';
     if (next === current) return;
     current = next;
-    document.querySelectorAll('.site-header__nav a, .site-menu__nav a').forEach((link) => {
-      if (link.hash === current) link.setAttribute('aria-current', 'location');
-      else link.removeAttribute('aria-current');
-    });
+    document
+      .querySelectorAll('.site-header__nav a, .site-menu__nav a')
+      .forEach((link) => {
+        if (link.hash === current)
+          link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
   }
 
   // header scroll direction
@@ -75,7 +92,8 @@
       direction = next;
       distance += Math.abs(delta);
     }
-    if (y <= 12 || menu.open || header.contains(document.activeElement)) showHeader(true);
+    if (y <= 12 || menu.open || header.contains(document.activeElement))
+      showHeader(true);
     else if (direction > 0 && distance > 16 && y > 55) showHeader(false);
     else if (direction < 0 && distance > 12) showHeader(true);
     updateActive();
@@ -115,14 +133,30 @@
   menu.addEventListener('click', (event) => {
     if (event.target === menu) {
       const rect = menu.getBoundingClientRect();
-      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) closeMenu();
+      if (
+        event.clientX < rect.left ||
+        event.clientX > rect.right ||
+        event.clientY < rect.top ||
+        event.clientY > rect.bottom
+      )
+        closeMenu();
     }
   });
 
   // section navigation
   document.addEventListener('click', (event) => {
-    const link = event.target.closest('.site-header a[href^="#"], .site-menu a[href^="#"]');
-    if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const link = event.target.closest(
+      '.site-header a[href^="#"], .site-menu a[href^="#"]',
+    );
+    if (
+      !link ||
+      event.button !== 0 ||
+      event.metaKey ||
+      event.ctrlKey ||
+      event.shiftKey ||
+      event.altKey
+    )
+      return;
     if (menu.open) {
       closeMenu();
       releaseMenu();

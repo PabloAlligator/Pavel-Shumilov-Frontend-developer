@@ -3,612 +3,384 @@
 
   // translations
   const messages = {
-  "home": [
-    "Home",
-    "Главная",
-    "หน้าหลัก"
-  ],
-  "tech": [
-    "Technologies",
-    "Технологии",
-    "เทคโนโลยี"
-  ],
-  "about": [
-    "About",
-    "Обо мне",
-    "เกี่ยวกับผม"
-  ],
-  "journey": [
-    "Journey",
-    "Мой путь",
-    "เส้นทางอาชีพ"
-  ],
-  "contact": [
-    "Contact",
-    "Контакты",
-    "ติดต่อ"
-  ],
-  "soon": [
-    "Soon",
-    "Скоро",
-    "เร็ว ๆ นี้"
-  ],
-  "location": [
-    "Bangkok, Thailand · UTC+7",
-    "Бангкок, Таиланд · UTC+7",
-    "กรุงเทพฯ ประเทศไทย · UTC+7"
-  ],
-  "zone": [
-    "UTC+7 / BANGKOK",
-    "UTC+7 / БАНГКОК",
-    "UTC+7 / กรุงเทพฯ"
-  ],
-  "menu": [
-    "Menu",
-    "Меню",
-    "เมนู"
-  ],
-  "close": [
-    "Close",
-    "Закрыть",
-    "ปิด"
-  ],
-  "navigation": [
-    "Navigation",
-    "Навигация",
-    "เมนูนำทาง"
-  ],
-  "based": [
-    "Based in Thailand",
-    "Живу в Таиланде",
-    "พำนักอยู่ในประเทศไทย"
-  ],
-  "eyebrow": [
-    "Creative Developer / IT Company",
-    "Креативный разработчик / IT-компания",
-    "นักพัฒนาเชิงสร้างสรรค์ / บริษัทไอที"
-  ],
-  "headline1": [
-    "We build digital",
-    "Создаём цифровые",
-    "เราสร้างระบบ"
-  ],
-  "headline2": [
-    "systems that",
-    "системы для",
-    "ดิจิทัลเพื่อ"
-  ],
-  "headline3": [
-    "move ",
-    "роста ",
-    "ขับเคลื่อน"
-  ],
-  "headline4": [
-    "business.",
-    "бизнеса.",
-    "ธุรกิจ"
-  ],
-  "name": [
-    "Pavel Shumilov",
-    "Павел Шумилов",
-    "พาเวล ชูมิลอฟ"
-  ],
-  "talk": [
-    "Let’s Talk",
-    "Обсудим",
-    "มาคุยกัน"
-  ],
-  "explore": [
-    "Explore Tech",
-    "Технологии",
-    "ดูเทคโนโลยี"
-  ],
-  "exp": [
-    "3+ Years Exp",
-    "3+ года опыта",
-    "ประสบการณ์ 3+ ปี"
-  ],
-  "scroll": [
-    "Scroll Down",
-    "Листайте вниз",
-    "เลื่อนลง"
-  ],
-  "principle0": [
-    "Systems to scale.",
-    "Системы для роста.",
-    "ระบบที่ขยายได้"
-  ],
-  "principle1": [
-    "Design with purpose.",
-    "Осмысленный дизайн.",
-    "ดีไซน์ที่มีเป้าหมาย"
-  ],
-  "principle2": [
-    "Built to perform.",
-    "Создано для результата.",
-    "สร้างเพื่อประสิทธิภาพ"
-  ],
-  "kicker": [
-    "SHUMDEV / ENGINEERING STACK",
-    "SHUMDEV / СТЕК ТЕХНОЛОГИЙ",
-    "SHUMDEV / ชุดเทคโนโลยี"
-  ],
-  "techsub": [
-    "Full-stack development.",
-    "Full-stack разработка.",
-    "การพัฒนาแบบฟูลสแตก"
-  ],
-  "skip": [
-    "Skip gallery",
-    "Пропустить",
-    "ข้ามแกลเลอรี"
-  ],
-  "progress": [
-    "SCROLL TO EXPLORE",
-    "ЛИСТАЙТЕ ДЛЯ ПРОСМОТРА",
-    "เลื่อนเพื่อสำรวจ"
-  ],
-  "cat0": [
-    "Frontend",
-    "Фронтенд",
-    "ฟรอนต์เอนด์"
-  ],
-  "desc0": [
-    "Semantic, accessible document structure.",
-    "Семантическая и доступная структура документов.",
-    "โครงสร้างเอกสารที่มีความหมายและเข้าถึงได้"
-  ],
-  "tags0": [
-    "HTML · Semantic markup · Accessibility",
-    "HTML · Семантическая разметка · Доступность",
-    "HTML · มาร์กอัปเชิงความหมาย · การเข้าถึง"
-  ],
-  "cat1": [
-    "Frontend",
-    "Фронтенд",
-    "ฟรอนต์เอนด์"
-  ],
-  "desc1": [
-    "Responsive interfaces and visual systems.",
-    "Адаптивные интерфейсы и визуальные системы.",
-    "อินเทอร์เฟซแบบตอบสนองและระบบการออกแบบ"
-  ],
-  "tags1": [
-    "Flexbox · Grid · Responsive design",
-    "Flexbox · Grid · Адаптивный дизайн",
-    "Flexbox · Grid · ดีไซน์แบบตอบสนอง"
-  ],
-  "cat2": [
-    "Frontend",
-    "Фронтенд",
-    "ฟรอนต์เอนด์"
-  ],
-  "desc2": [
-    "Modular styling and reusable design tokens.",
-    "Модульные стили и переиспользуемые дизайн-токены.",
-    "สไตล์แบบโมดูลและโทเค็นการออกแบบที่ใช้ซ้ำได้"
-  ],
-  "tags2": [
-    "SCSS · BEM · Design systems",
-    "SCSS · БЭМ · Дизайн-системы",
-    "SCSS · BEM · ระบบการออกแบบ"
-  ],
-  "cat3": [
-    "Frontend",
-    "Фронтенд",
-    "ฟรอนต์เอนด์"
-  ],
-  "desc3": [
-    "Native browser logic and interactive experiences.",
-    "Нативная логика браузера и интерактивные интерфейсы.",
-    "ลอจิกบนเบราว์เซอร์และประสบการณ์แบบโต้ตอบ"
-  ],
-  "tags3": [
-    "ES modules · DOM · Fetch API",
-    "ES-модули · DOM · Fetch API",
-    "ES modules · DOM · Fetch API"
-  ],
-  "cat4": [
-    "Creative development",
-    "Креативная разработка",
-    "การพัฒนาเชิงสร้างสรรค์"
-  ],
-  "desc4": [
-    "Motion design driven by interaction and scroll.",
-    "Анимации, управляемые взаимодействием и прокруткой.",
-    "โมชั่นดีไซน์ที่ควบคุมด้วยการโต้ตอบและการเลื่อน"
-  ],
-  "tags4": [
-    "Timeline · ScrollTrigger · CSS 3D",
-    "Timeline · ScrollTrigger · CSS 3D",
-    "Timeline · ScrollTrigger · CSS 3D"
-  ],
-  "cat5": [
-    "Backend",
-    "Бэкенд",
-    "แบ็กเอนด์"
-  ],
-  "desc5": [
-    "Server-side JavaScript and application services.",
-    "Серверный JavaScript и сервисы приложений.",
-    "JavaScript ฝั่งเซิร์ฟเวอร์และบริการแอปพลิเคชัน"
-  ],
-  "tags5": [
-    "Node.js · npm · Async I/O",
-    "Node.js · npm · Асинхронный ввод-вывод",
-    "Node.js · npm · I/O แบบอะซิงโครนัส"
-  ],
-  "cat6": [
-    "Backend",
-    "Бэкенд",
-    "แบ็กเอนด์"
-  ],
-  "desc6": [
-    "Web services, routing and middleware.",
-    "Веб-сервисы, маршрутизация и промежуточное ПО.",
-    "เว็บเซอร์วิส การกำหนดเส้นทาง และมิดเดิลแวร์"
-  ],
-  "tags6": [
-    "Express · Zod · Nodemailer · Multer · Sharp",
-    "Express · Zod · Nodemailer · Multer · Sharp",
-    "Express · Zod · Nodemailer · Multer · Sharp"
-  ],
-  "cat7": [
-    "Data engineering",
-    "Инженерия данных",
-    "วิศวกรรมข้อมูล"
-  ],
-  "desc7": [
-    "Relational data models and transactional systems.",
-    "Реляционные модели данных и транзакционные системы.",
-    "โมเดลข้อมูลเชิงสัมพันธ์และระบบธุรกรรม"
-  ],
-  "tags7": [
-    "SQL · Transactions · Data integrity",
-    "SQL · Транзакции · Целостность данных",
-    "SQL · ธุรกรรม · ความถูกต้องของข้อมูล"
-  ],
-  "cat8": [
-    "Data engineering",
-    "Инженерия данных",
-    "วิศวกรรมข้อมูล"
-  ],
-  "desc8": [
-    "Embedded relational storage for compact applications.",
-    "Встраиваемая реляционная база для компактных приложений.",
-    "ฐานข้อมูลเชิงสัมพันธ์แบบฝังตัวสำหรับแอปขนาดกะทัดรัด"
-  ],
-  "tags8": [
-    "SQLite · SQL · Local storage engines",
-    "SQLite · SQL · Локальные хранилища",
-    "SQLite · SQL · ระบบจัดเก็บข้อมูลในเครื่อง"
-  ],
-  "cat9": [
-    "Data engineering",
-    "Инженерия данных",
-    "วิศวกรรมข้อมูล"
-  ],
-  "desc9": [
-    "Typed data access, schema models and migrations.",
-    "Типизированный доступ к данным, схемы и миграции.",
-    "การเข้าถึงข้อมูลแบบมีชนิดข้อมูล สคีมา และการย้ายข้อมูล"
-  ],
-  "tags9": [
-    "Prisma · Migrations · Relations",
-    "Prisma · Миграции · Связи",
-    "Prisma · การย้ายข้อมูล · ความสัมพันธ์"
-  ],
-  "cat10": [
-    "Backend",
-    "Бэкенд",
-    "แบ็กเอนด์"
-  ],
-  "desc10": [
-    "Clear interfaces connecting frontend and backend.",
-    "Понятные интерфейсы между фронтендом и бэкендом.",
-    "อินเทอร์เฟซที่เชื่อมฟรอนต์เอนด์และแบ็กเอนด์"
-  ],
-  "tags10": [
-    "HTTP · JSON · Validation",
-    "HTTP · JSON · Валидация",
-    "HTTP · JSON · การตรวจสอบข้อมูล"
-  ],
-  "cat11": [
-    "Infrastructure",
-    "Инфраструктура",
-    "โครงสร้างพื้นฐาน"
-  ],
-  "desc11": [
-    "Server administration and production environments.",
-    "Администрирование серверов и production-окружений.",
-    "การดูแลเซิร์ฟเวอร์และสภาพแวดล้อมใช้งานจริง"
-  ],
-  "tags11": [
-    "Linux · SSH · Shell",
-    "Linux · SSH · Shell",
-    "Linux · SSH · Shell"
-  ],
-  "cat12": [
-    "Infrastructure",
-    "Инфраструктура",
-    "โครงสร้างพื้นฐาน"
-  ],
-  "desc12": [
-    "Web delivery, reverse proxy and secure transport.",
-    "Раздача веб-ресурсов, обратное проксирование и защищённая передача.",
-    "การให้บริการเว็บ รีเวิร์สพร็อกซี และการรับส่งข้อมูลที่ปลอดภัย"
-  ],
-  "tags12": [
-    "Nginx · HTTPS · TLS · DNS",
-    "Nginx · HTTPS · TLS · DNS",
-    "Nginx · HTTPS · TLS · DNS"
-  ],
-  "cat13": [
-    "Infrastructure",
-    "Инфраструктура",
-    "โครงสร้างพื้นฐาน"
-  ],
-  "desc13": [
-    "Application processes and production operations.",
-    "Управление процессами приложений в production.",
-    "การจัดการโปรเซสแอปพลิเคชันในระบบใช้งานจริง"
-  ],
-  "tags13": [
-    "Process management · Logs · Restart",
-    "Процессы · Логи · Перезапуск",
-    "จัดการโปรเซส · บันทึกเหตุการณ์ · เริ่มใหม่"
-  ],
-  "cat14": [
-    "Infrastructure",
-    "Инфраструктура",
-    "โครงสร้างพื้นฐาน"
-  ],
-  "desc14": [
-    "Version control and collaborative development.",
-    "Контроль версий и совместная разработка.",
-    "การควบคุมเวอร์ชันและการพัฒนาร่วมกัน"
-  ],
-  "tags14": [
-    "Git · GitHub · Branches · Releases",
-    "Git · GitHub · Ветки · Релизы",
-    "Git · GitHub · สาขา · รุ่นเผยแพร่"
-  ],
-  "cat15": [
-    "Application security",
-    "Безопасность приложений",
-    "ความปลอดภัยของแอปพลิเคชัน"
-  ],
-  "desc15": [
-    "Security-minded application architecture.",
-    "Архитектура приложений с учётом безопасности.",
-    "สถาปัตยกรรมแอปพลิเคชันที่คำนึงถึงความปลอดภัย"
-  ],
-  "tags15": [
-    "RBAC · CSRF · CSP · Rate limiting · Password hashing",
-    "RBAC · CSRF · CSP · Лимиты запросов · Хеширование паролей",
-    "RBAC · CSRF · CSP · จำกัดคำขอ · แฮชรหัสผ่าน"
-  ],
-  "security": [
-    "Security",
-    "Безопасность",
-    "ความปลอดภัย"
-  ],
-  "cat16": [
-    "Web applications",
-    "Веб-приложения",
-    "เว็บแอปพลิเคชัน"
-  ],
-  "desc16": [
-    "Installable web applications and notifications.",
-    "Устанавливаемые веб-приложения и уведомления.",
-    "เว็บแอปที่ติดตั้งได้และการแจ้งเตือน"
-  ],
-  "tags16": [
-    "Service Workers · Manifest · Web Push · VAPID",
-    "Service Workers · Manifest · Web Push · VAPID",
-    "Service Workers · Manifest · Web Push · VAPID"
-  ],
-  "cat17": [
-    "AI-assisted engineering",
-    "Разработка с AI",
-    "วิศวกรรมที่ใช้ AI"
-  ],
-  "desc17": [
-    "AI-assisted analysis, design and development.",
-    "Анализ, проектирование и разработка с помощью AI.",
-    "การวิเคราะห์ ออกแบบ และพัฒนาด้วยความช่วยเหลือของ AI"
-  ],
-  "tags17": [
-    "ChatGPT · Generative AI · Prompt engineering",
-    "ChatGPT · Генеративный AI · Промпт-инжиниринг",
-    "ChatGPT · Generative AI · Prompt engineering"
-  ],
-  "ai": [
-    "Artificial Intelligence",
-    "Искусственный интеллект",
-    "ปัญญาประดิษฐ์"
-  ],
-  "cofounder": [
-    "Co-founder of ",
-    "Сооснователь ",
-    "ผู้ร่วมก่อตั้ง "
-  ],
-  "aboutme": [
-    "About Me",
-    "Обо мне",
-    "เกี่ยวกับผม"
-  ],
-  "role": [
-    "Software Engineer & Co-founder of ShumDev",
-    "Инженер-программист и сооснователь ShumDev",
-    "วิศวกรซอฟต์แวร์และผู้ร่วมก่อตั้ง ShumDev"
-  ],
-  "philosophy": [
-    "Built on engineering.",
-    "Основа — инженерия.",
-    "รากฐานคือวิศวกรรม"
-  ],
-  "vision": [
-    "Driven by vision.",
-    "Движет видение.",
-    "ขับเคลื่อนด้วยวิสัยทัศน์"
-  ],
-  "bio1": [
-    "Software engineer, entrepreneur and co-founder of ShumDev, focused on building reliable, scalable and thoughtfully designed digital products.",
-    "Инженер-программист, предприниматель и сооснователь ShumDev, специализирующийся на создании надёжных, масштабируемых и продуманных цифровых продуктов.",
-    "ผมเป็นวิศวกรซอฟต์แวร์ ผู้ประกอบการ และผู้ร่วมก่อตั้ง ShumDev มุ่งเน้นการสร้างผลิตภัณฑ์ดิจิทัลที่เชื่อถือได้ รองรับการขยายตัว และได้รับการออกแบบอย่างรอบคอบ"
-  ],
-  "bio2": [
-    "I specialize in frontend development while maintaining strong backend engineering skills, allowing me to approach projects from a full-stack perspective. I value clean architecture, structured development processes, attention to detail and clear communication.",
-    "Моя основная специализация — frontend-разработка, при этом я уверенно владею backend-разработкой, что позволяет мне комплексно подходить к проектам. Я ценю чистую архитектуру, структурированные процессы разработки, внимание к деталям и ясную коммуникацию.",
-    "ผมเชี่ยวชาญด้านการพัฒนาฟรอนต์เอนด์และมีทักษะด้านแบ็กเอนด์ที่แข็งแกร่ง จึงสามารถมองโครงการในมุมมองแบบฟูลสแตกได้ ผมให้ความสำคัญกับสถาปัตยกรรมที่ชัดเจน กระบวนการพัฒนาที่เป็นระบบ ความใส่ใจในรายละเอียด และการสื่อสารที่ชัดเจน"
-  ],
-  "bio3": [
-    "My approach combines engineering discipline, creative thinking and product vision. I take responsibility for the solutions I build, approach complex challenges systematically and strive to create systems that solve real problems, deliver meaningful value and move businesses forward.",
-    "Мой подход объединяет инженерную дисциплину, творческое мышление и продуктовое видение. Я ответственно отношусь к создаваемым решениям, системно подхожу к сложным задачам и стремлюсь разрабатывать системы, которые решают реальные проблемы, приносят практическую пользу и способствуют развитию бизнеса.",
-    "แนวทางของผมผสานวินัยทางวิศวกรรม ความคิดสร้างสรรค์ และวิสัยทัศน์ด้านผลิตภัณฑ์ ผมรับผิดชอบต่อโซลูชันที่สร้างขึ้น รับมือกับความท้าทายอย่างเป็นระบบ และมุ่งพัฒนาระบบที่แก้ปัญหาจริง สร้างคุณค่าที่จับต้องได้ และช่วยให้ธุรกิจเติบโต"
-  ],
-  "fact1": [
-    "3+ years\nexperience",
-    "3+ года\nопыта",
-    "ประสบการณ์\n3+ ปี"
-  ],
-  "fact2": [
-    "SFU 2025",
-    "СФУ 2025",
-    "SFU 2025"
-  ],
-  "fact3": [
-    "Graduated\nwith honors",
-    "Диплом\nс отличием",
-    "สำเร็จการศึกษา\nด้วยเกียรตินิยม"
-  ],
-  "fact4": [
-    "Co-founder of\nShumDev",
-    "Сооснователь\nShumDev",
-    "ผู้ร่วมก่อตั้ง\nShumDev"
-  ],
-  "footername": [
-    "Pavel Shumilov · Co-founder",
-    "Павел Шумилов · Сооснователь",
-    "พาเวล ชูมิลอฟ · ผู้ร่วมก่อตั้ง"
-  ],
-  "phone": [
-    "Phone",
-    "Телефон",
-    "โทรศัพท์"
-  ],
-  "top": [
-    "Back to top",
-    "Наверх",
-    "กลับด้านบน"
-  ],
-  "dialoglabel": [
-    "SHUMDEV / PERSONAL WEBSITE",
-    "SHUMDEV / ПЕРСОНАЛЬНЫЙ САЙТ",
-    "SHUMDEV / เว็บไซต์ส่วนตัว"
-  ],
-  "contacttext": [
-    "Get in touch via Telegram, phone or GitHub.",
-    "Свяжитесь со мной в Telegram, по телефону или через GitHub.",
-    "ติดต่อผมทาง Telegram โทรศัพท์ หรือ GitHub"
-  ],
-  "dialogtitle": [
-    "Let’s talk.",
-    "Давайте обсудим.",
-    "มาคุยกัน"
-  ],
-  "meta": [
-    "Pavel Shumilov — Software Engineer and co-founder of ShumDev.",
-    "Павел Шумилов — инженер-программист и сооснователь ShumDev.",
-    "พาเวล ชูมิลอฟ — วิศวกรซอฟต์แวร์และผู้ร่วมก่อตั้ง ShumDev"
-  ],
-  "pagetitle": [
-    "Pavel Shumilov | ShumDev",
-    "Павел Шумилов | ShumDev",
-    "พาเวล ชูมิลอฟ | ShumDev"
-  ],
-  "brandaria": [
-    "ShumDev — home",
-    "ShumDev — главная",
-    "ShumDev — หน้าหลัก"
-  ],
-  "navaria": [
-    "Primary navigation",
-    "Основная навигация",
-    "เมนูหลัก"
-  ],
-  "menunavaria": [
-    "Expanded navigation",
-    "Расширенная навигация",
-    "เมนูเพิ่มเติม"
-  ],
-  "clockaria": [
-    "Local time in Bangkok, Thailand",
-    "Местное время в Бангкоке, Таиланде",
-    "เวลาท้องถิ่นในกรุงเทพฯ ประเทศไทย"
-  ],
-  "coming": [
-    "Coming soon",
-    "Скоро",
-    "เร็ว ๆ นี้"
-  ],
-  "heroaria": [
-    "Pavel Shumilov — introduction",
-    "Павел Шумилов — вступление",
-    "พาเวล ชูมิลอฟ — แนะนำตัว"
-  ],
-  "featurearia": [
-    "Engineering principles",
-    "Инженерные принципы",
-    "หลักการทางวิศวกรรม"
-  ],
-  "carousel": [
-    "carousel",
-    "Карусель",
-    "แกลเลอรีแบบหมุน"
-  ],
-  "choose": [
-    "Select a principle",
-    "Выбрать принцип",
-    "เลือกหลักการ"
-  ],
-  "prev": [
-    "Previous principle",
-    "Предыдущий принцип",
-    "หลักการก่อนหน้า"
-  ],
-  "next": [
-    "Next principle",
-    "Следующий принцип",
-    "หลักการถัดไป"
-  ],
-  "stackaria": [
-    "Technology stack",
-    "Стек технологий",
-    "ชุดเทคโนโลยี"
-  ],
-  "factsaria": [
-    "Professional highlights",
-    "Профессиональные достижения",
-    "ข้อมูลทางวิชาชีพ"
-  ],
-  "contactsaria": [
-    "Contact information",
-    "Контактная информация",
-    "ข้อมูลติดต่อ"
-  ],
-  "closedialog": [
-    "Close dialog",
-    "Закрыть окно",
-    "ปิดหน้าต่าง"
-  ],
-  "language": [
-    "Language",
-    "Язык",
-    "ภาษา"
-  ]
-};
+    home: ['Home', 'Главная', 'หน้าหลัก'],
+    tech: ['Technologies', 'Технологии', 'เทคโนโลยี'],
+    about: ['About', 'Обо мне', 'เกี่ยวกับผม'],
+    journey: ['Journey', 'Мой путь', 'เส้นทางอาชีพ'],
+    contact: ['Contact', 'Контакты', 'ติดต่อ'],
+    soon: ['Soon', 'Скоро', 'เร็ว ๆ นี้'],
+    location: [
+      'Bangkok, Thailand · UTC+7',
+      'Бангкок, Таиланд · UTC+7',
+      'กรุงเทพฯ ประเทศไทย · UTC+7',
+    ],
+    zone: ['UTC+7 / BANGKOK', 'UTC+7 / БАНГКОК', 'UTC+7 / กรุงเทพฯ'],
+    menu: ['Menu', 'Меню', 'เมนู'],
+    close: ['Close', 'Закрыть', 'ปิด'],
+    navigation: ['Navigation', 'Навигация', 'เมนูนำทาง'],
+    based: ['Based in Thailand', 'Живу в Таиланде', 'พำนักอยู่ในประเทศไทย'],
+    eyebrow: [
+      'Creative Developer / IT Company',
+      'Креативный разработчик / IT-компания',
+      'นักพัฒนาเชิงสร้างสรรค์ / บริษัทไอที',
+    ],
+    headline1: ['We build digital', 'Создаём цифровые', 'เราสร้างระบบ'],
+    headline2: ['systems that', 'системы для', 'ดิจิทัลเพื่อ'],
+    headline3: ['move ', 'роста ', 'ขับเคลื่อน'],
+    headline4: ['business.', 'бизнеса.', 'ธุรกิจ'],
+    name: ['Pavel Shumilov', 'Павел Шумилов', 'พาเวล ชูมิลอฟ'],
+    talk: ['Let’s Talk', 'Обсудим', 'มาคุยกัน'],
+    explore: ['Explore Tech', 'Технологии', 'ดูเทคโนโลยี'],
+    exp: ['3+ Years Exp', '3+ года опыта', 'ประสบการณ์ 3+ ปี'],
+    scroll: ['Scroll Down', 'Листайте вниз', 'เลื่อนลง'],
+    principle0: ['Systems to scale.', 'Системы для роста.', 'ระบบที่ขยายได้'],
+    principle1: [
+      'Design with purpose.',
+      'Осмысленный дизайн.',
+      'ดีไซน์ที่มีเป้าหมาย',
+    ],
+    principle2: [
+      'Built to perform.',
+      'Создано для результата.',
+      'สร้างเพื่อประสิทธิภาพ',
+    ],
+    kicker: [
+      'SHUMDEV / ENGINEERING STACK',
+      'SHUMDEV / СТЕК ТЕХНОЛОГИЙ',
+      'SHUMDEV / ชุดเทคโนโลยี',
+    ],
+    techsub: [
+      'Full-stack development.',
+      'Full-stack разработка.',
+      'การพัฒนาแบบฟูลสแตก',
+    ],
+    skip: ['Skip gallery', 'Пропустить', 'ข้ามแกลเลอรี'],
+    progress: [
+      'SCROLL TO EXPLORE',
+      'ЛИСТАЙТЕ ДЛЯ ПРОСМОТРА',
+      'เลื่อนเพื่อสำรวจ',
+    ],
+    cat0: ['Frontend', 'Фронтенд', 'ฟรอนต์เอนด์'],
+    desc0: [
+      'Semantic, accessible document structure.',
+      'Семантическая и доступная структура документов.',
+      'โครงสร้างเอกสารที่มีความหมายและเข้าถึงได้',
+    ],
+    tags0: [
+      'HTML · Semantic markup · Accessibility',
+      'HTML · Семантическая разметка · Доступность',
+      'HTML · มาร์กอัปเชิงความหมาย · การเข้าถึง',
+    ],
+    cat1: ['Frontend', 'Фронтенд', 'ฟรอนต์เอนด์'],
+    desc1: [
+      'Responsive interfaces and visual systems.',
+      'Адаптивные интерфейсы и визуальные системы.',
+      'อินเทอร์เฟซแบบตอบสนองและระบบการออกแบบ',
+    ],
+    tags1: [
+      'Flexbox · Grid · Responsive design',
+      'Flexbox · Grid · Адаптивный дизайн',
+      'Flexbox · Grid · ดีไซน์แบบตอบสนอง',
+    ],
+    cat2: ['Frontend', 'Фронтенд', 'ฟรอนต์เอนด์'],
+    desc2: [
+      'Modular styling and reusable design tokens.',
+      'Модульные стили и переиспользуемые дизайн-токены.',
+      'สไตล์แบบโมดูลและโทเค็นการออกแบบที่ใช้ซ้ำได้',
+    ],
+    tags2: [
+      'SCSS · BEM · Design systems',
+      'SCSS · БЭМ · Дизайн-системы',
+      'SCSS · BEM · ระบบการออกแบบ',
+    ],
+    cat3: ['Frontend', 'Фронтенд', 'ฟรอนต์เอนด์'],
+    desc3: [
+      'Native browser logic and interactive experiences.',
+      'Нативная логика браузера и интерактивные интерфейсы.',
+      'ลอจิกบนเบราว์เซอร์และประสบการณ์แบบโต้ตอบ',
+    ],
+    tags3: [
+      'ES modules · DOM · Fetch API',
+      'ES-модули · DOM · Fetch API',
+      'ES modules · DOM · Fetch API',
+    ],
+    cat4: [
+      'Creative development',
+      'Креативная разработка',
+      'การพัฒนาเชิงสร้างสรรค์',
+    ],
+    desc4: [
+      'Motion design driven by interaction and scroll.',
+      'Анимации, управляемые взаимодействием и прокруткой.',
+      'โมชั่นดีไซน์ที่ควบคุมด้วยการโต้ตอบและการเลื่อน',
+    ],
+    tags4: [
+      'Timeline · ScrollTrigger · CSS 3D',
+      'Timeline · ScrollTrigger · CSS 3D',
+      'Timeline · ScrollTrigger · CSS 3D',
+    ],
+    cat5: ['Backend', 'Бэкенд', 'แบ็กเอนด์'],
+    desc5: [
+      'Server-side JavaScript and application services.',
+      'Серверный JavaScript и сервисы приложений.',
+      'JavaScript ฝั่งเซิร์ฟเวอร์และบริการแอปพลิเคชัน',
+    ],
+    tags5: [
+      'Node.js · npm · Async I/O',
+      'Node.js · npm · Асинхронный ввод-вывод',
+      'Node.js · npm · I/O แบบอะซิงโครนัส',
+    ],
+    cat6: ['Backend', 'Бэкенд', 'แบ็กเอนด์'],
+    desc6: [
+      'Web services, routing and middleware.',
+      'Веб-сервисы, маршрутизация и промежуточное ПО.',
+      'เว็บเซอร์วิส การกำหนดเส้นทาง และมิดเดิลแวร์',
+    ],
+    tags6: [
+      'Express · Zod · Nodemailer · Multer · Sharp',
+      'Express · Zod · Nodemailer · Multer · Sharp',
+      'Express · Zod · Nodemailer · Multer · Sharp',
+    ],
+    cat7: ['Data engineering', 'Инженерия данных', 'วิศวกรรมข้อมูล'],
+    desc7: [
+      'Relational data models and transactional systems.',
+      'Реляционные модели данных и транзакционные системы.',
+      'โมเดลข้อมูลเชิงสัมพันธ์และระบบธุรกรรม',
+    ],
+    tags7: [
+      'SQL · Transactions · Data integrity',
+      'SQL · Транзакции · Целостность данных',
+      'SQL · ธุรกรรม · ความถูกต้องของข้อมูล',
+    ],
+    cat8: ['Data engineering', 'Инженерия данных', 'วิศวกรรมข้อมูล'],
+    desc8: [
+      'Embedded relational storage for compact applications.',
+      'Встраиваемая реляционная база для компактных приложений.',
+      'ฐานข้อมูลเชิงสัมพันธ์แบบฝังตัวสำหรับแอปขนาดกะทัดรัด',
+    ],
+    tags8: [
+      'SQLite · SQL · Local storage engines',
+      'SQLite · SQL · Локальные хранилища',
+      'SQLite · SQL · ระบบจัดเก็บข้อมูลในเครื่อง',
+    ],
+    cat9: ['Data engineering', 'Инженерия данных', 'วิศวกรรมข้อมูล'],
+    desc9: [
+      'Typed data access, schema models and migrations.',
+      'Типизированный доступ к данным, схемы и миграции.',
+      'การเข้าถึงข้อมูลแบบมีชนิดข้อมูล สคีมา และการย้ายข้อมูล',
+    ],
+    tags9: [
+      'Prisma · Migrations · Relations',
+      'Prisma · Миграции · Связи',
+      'Prisma · การย้ายข้อมูล · ความสัมพันธ์',
+    ],
+    cat10: ['Backend', 'Бэкенд', 'แบ็กเอนด์'],
+    desc10: [
+      'Clear interfaces connecting frontend and backend.',
+      'Понятные интерфейсы между фронтендом и бэкендом.',
+      'อินเทอร์เฟซที่เชื่อมฟรอนต์เอนด์และแบ็กเอนด์',
+    ],
+    tags10: [
+      'HTTP · JSON · Validation',
+      'HTTP · JSON · Валидация',
+      'HTTP · JSON · การตรวจสอบข้อมูล',
+    ],
+    cat11: ['Infrastructure', 'Инфраструктура', 'โครงสร้างพื้นฐาน'],
+    desc11: [
+      'Server administration and production environments.',
+      'Администрирование серверов и production-окружений.',
+      'การดูแลเซิร์ฟเวอร์และสภาพแวดล้อมใช้งานจริง',
+    ],
+    tags11: [
+      'Linux · SSH · Shell',
+      'Linux · SSH · Shell',
+      'Linux · SSH · Shell',
+    ],
+    cat12: ['Infrastructure', 'Инфраструктура', 'โครงสร้างพื้นฐาน'],
+    desc12: [
+      'Web delivery, reverse proxy and secure transport.',
+      'Раздача веб-ресурсов, обратное проксирование и защищённая передача.',
+      'การให้บริการเว็บ รีเวิร์สพร็อกซี และการรับส่งข้อมูลที่ปลอดภัย',
+    ],
+    tags12: [
+      'Nginx · HTTPS · TLS · DNS',
+      'Nginx · HTTPS · TLS · DNS',
+      'Nginx · HTTPS · TLS · DNS',
+    ],
+    cat13: ['Infrastructure', 'Инфраструктура', 'โครงสร้างพื้นฐาน'],
+    desc13: [
+      'Application processes and production operations.',
+      'Управление процессами приложений в production.',
+      'การจัดการโปรเซสแอปพลิเคชันในระบบใช้งานจริง',
+    ],
+    tags13: [
+      'Process management · Logs · Restart',
+      'Процессы · Логи · Перезапуск',
+      'จัดการโปรเซส · บันทึกเหตุการณ์ · เริ่มใหม่',
+    ],
+    cat14: ['Infrastructure', 'Инфраструктура', 'โครงสร้างพื้นฐาน'],
+    desc14: [
+      'Version control and collaborative development.',
+      'Контроль версий и совместная разработка.',
+      'การควบคุมเวอร์ชันและการพัฒนาร่วมกัน',
+    ],
+    tags14: [
+      'Git · GitHub · Branches · Releases',
+      'Git · GitHub · Ветки · Релизы',
+      'Git · GitHub · สาขา · รุ่นเผยแพร่',
+    ],
+    cat15: [
+      'Application security',
+      'Безопасность приложений',
+      'ความปลอดภัยของแอปพลิเคชัน',
+    ],
+    desc15: [
+      'Security-minded application architecture.',
+      'Архитектура приложений с учётом безопасности.',
+      'สถาปัตยกรรมแอปพลิเคชันที่คำนึงถึงความปลอดภัย',
+    ],
+    tags15: [
+      'RBAC · CSRF · CSP · Rate limiting · Password hashing',
+      'RBAC · CSRF · CSP · Лимиты запросов · Хеширование паролей',
+      'RBAC · CSRF · CSP · จำกัดคำขอ · แฮชรหัสผ่าน',
+    ],
+    security: ['Security', 'Безопасность', 'ความปลอดภัย'],
+    cat16: ['Web applications', 'Веб-приложения', 'เว็บแอปพลิเคชัน'],
+    desc16: [
+      'Installable web applications and notifications.',
+      'Устанавливаемые веб-приложения и уведомления.',
+      'เว็บแอปที่ติดตั้งได้และการแจ้งเตือน',
+    ],
+    tags16: [
+      'Service Workers · Manifest · Web Push · VAPID',
+      'Service Workers · Manifest · Web Push · VAPID',
+      'Service Workers · Manifest · Web Push · VAPID',
+    ],
+    cat17: ['AI-assisted engineering', 'Разработка с AI', 'วิศวกรรมที่ใช้ AI'],
+    desc17: [
+      'AI-assisted analysis, design and development.',
+      'Анализ, проектирование и разработка с помощью AI.',
+      'การวิเคราะห์ ออกแบบ และพัฒนาด้วยความช่วยเหลือของ AI',
+    ],
+    tags17: [
+      'ChatGPT · Generative AI · Prompt engineering',
+      'ChatGPT · Генеративный AI · Промпт-инжиниринг',
+      'ChatGPT · Generative AI · Prompt engineering',
+    ],
+    ai: ['Artificial Intelligence', 'Искусственный интеллект', 'ปัญญาประดิษฐ์'],
+    cofounder: ['Co-founder of ', 'Сооснователь ', 'ผู้ร่วมก่อตั้ง '],
+    aboutme: ['About Me', 'Обо мне', 'เกี่ยวกับผม'],
+    role: [
+      'Software Engineer & Co-founder of ShumDev',
+      'Инженер-программист и сооснователь ShumDev',
+      'วิศวกรซอฟต์แวร์และผู้ร่วมก่อตั้ง ShumDev',
+    ],
+    philosophy: [
+      'Built on engineering.',
+      'Основа — инженерия.',
+      'รากฐานคือวิศวกรรม',
+    ],
+    vision: [
+      'Driven by vision.',
+      'Движет видение.',
+      'ขับเคลื่อนด้วยวิสัยทัศน์',
+    ],
+    bio1: [
+      'Software engineer, entrepreneur and co-founder of ShumDev, focused on building reliable, scalable and thoughtfully designed digital products.',
+      'Инженер-программист, предприниматель и сооснователь ShumDev, специализирующийся на создании надёжных, масштабируемых и продуманных цифровых продуктов.',
+      'ผมเป็นวิศวกรซอฟต์แวร์ ผู้ประกอบการ และผู้ร่วมก่อตั้ง ShumDev มุ่งเน้นการสร้างผลิตภัณฑ์ดิจิทัลที่เชื่อถือได้ รองรับการขยายตัว และได้รับการออกแบบอย่างรอบคอบ',
+    ],
+    bio2: [
+      'I specialize in frontend development while maintaining strong backend engineering skills, allowing me to approach projects from a full-stack perspective. I value clean architecture, structured development processes, attention to detail and clear communication.',
+      'Моя основная специализация — frontend-разработка, при этом я уверенно владею backend-разработкой, что позволяет мне комплексно подходить к проектам. Я ценю чистую архитектуру, структурированные процессы разработки, внимание к деталям и ясную коммуникацию.',
+      'ผมเชี่ยวชาญด้านการพัฒนาฟรอนต์เอนด์และมีทักษะด้านแบ็กเอนด์ที่แข็งแกร่ง จึงสามารถมองโครงการในมุมมองแบบฟูลสแตกได้ ผมให้ความสำคัญกับสถาปัตยกรรมที่ชัดเจน กระบวนการพัฒนาที่เป็นระบบ ความใส่ใจในรายละเอียด และการสื่อสารที่ชัดเจน',
+    ],
+    bio3: [
+      'My approach combines engineering discipline, creative thinking and product vision. I take responsibility for the solutions I build, approach complex challenges systematically and strive to create systems that solve real problems, deliver meaningful value and move businesses forward.',
+      'Мой подход объединяет инженерную дисциплину, творческое мышление и продуктовое видение. Я ответственно отношусь к создаваемым решениям, системно подхожу к сложным задачам и стремлюсь разрабатывать системы, которые решают реальные проблемы, приносят практическую пользу и способствуют развитию бизнеса.',
+      'แนวทางของผมผสานวินัยทางวิศวกรรม ความคิดสร้างสรรค์ และวิสัยทัศน์ด้านผลิตภัณฑ์ ผมรับผิดชอบต่อโซลูชันที่สร้างขึ้น รับมือกับความท้าทายอย่างเป็นระบบ และมุ่งพัฒนาระบบที่แก้ปัญหาจริง สร้างคุณค่าที่จับต้องได้ และช่วยให้ธุรกิจเติบโต',
+    ],
+    fact1: ['3+ years\nexperience', '3+ года\nопыта', 'ประสบการณ์\n3+ ปี'],
+    fact2: ['SFU 2025', 'СФУ 2025', 'SFU 2025'],
+    fact3: [
+      'Graduated\nwith honors',
+      'Диплом\nс отличием',
+      'สำเร็จการศึกษา\nด้วยเกียรตินิยม',
+    ],
+    fact4: [
+      'Co-founder of\nShumDev',
+      'Сооснователь\nShumDev',
+      'ผู้ร่วมก่อตั้ง\nShumDev',
+    ],
+    footername: [
+      'Pavel Shumilov · Co-founder',
+      'Павел Шумилов · Сооснователь',
+      'พาเวล ชูมิลอฟ · ผู้ร่วมก่อตั้ง',
+    ],
+    phone: ['Phone', 'Телефон', 'โทรศัพท์'],
+    top: ['Back to top', 'Наверх', 'กลับด้านบน'],
+    dialoglabel: [
+      'SHUMDEV / PERSONAL WEBSITE',
+      'SHUMDEV / ПЕРСОНАЛЬНЫЙ САЙТ',
+      'SHUMDEV / เว็บไซต์ส่วนตัว',
+    ],
+    contacttext: [
+      'Get in touch via Telegram, phone or GitHub.',
+      'Свяжитесь со мной в Telegram, по телефону или через GitHub.',
+      'ติดต่อผมทาง Telegram โทรศัพท์ หรือ GitHub',
+    ],
+    dialogtitle: ['Let’s talk.', 'Давайте обсудим.', 'มาคุยกัน'],
+    meta: [
+      'Pavel Shumilov — Software Engineer and co-founder of ShumDev.',
+      'Павел Шумилов — инженер-программист и сооснователь ShumDev.',
+      'พาเวล ชูมิลอฟ — วิศวกรซอฟต์แวร์และผู้ร่วมก่อตั้ง ShumDev',
+    ],
+    pagetitle: [
+      'Pavel Shumilov | ShumDev',
+      'Павел Шумилов | ShumDev',
+      'พาเวล ชูมิลอฟ | ShumDev',
+    ],
+    brandaria: ['ShumDev — home', 'ShumDev — главная', 'ShumDev — หน้าหลัก'],
+    navaria: ['Primary navigation', 'Основная навигация', 'เมนูหลัก'],
+    menunavaria: [
+      'Expanded navigation',
+      'Расширенная навигация',
+      'เมนูเพิ่มเติม',
+    ],
+    clockaria: [
+      'Local time in Bangkok, Thailand',
+      'Местное время в Бангкоке, Таиланде',
+      'เวลาท้องถิ่นในกรุงเทพฯ ประเทศไทย',
+    ],
+    coming: ['Coming soon', 'Скоро', 'เร็ว ๆ นี้'],
+    heroaria: [
+      'Pavel Shumilov — introduction',
+      'Павел Шумилов — вступление',
+      'พาเวล ชูมิลอฟ — แนะนำตัว',
+    ],
+    featurearia: [
+      'Engineering principles',
+      'Инженерные принципы',
+      'หลักการทางวิศวกรรม',
+    ],
+    carousel: ['carousel', 'Карусель', 'แกลเลอรีแบบหมุน'],
+    choose: ['Select a principle', 'Выбрать принцип', 'เลือกหลักการ'],
+    prev: ['Previous principle', 'Предыдущий принцип', 'หลักการก่อนหน้า'],
+    next: ['Next principle', 'Следующий принцип', 'หลักการถัดไป'],
+    stackaria: ['Technology stack', 'Стек технологий', 'ชุดเทคโนโลยี'],
+    factsaria: [
+      'Professional highlights',
+      'Профессиональные достижения',
+      'ข้อมูลทางวิชาชีพ',
+    ],
+    contactsaria: [
+      'Contact information',
+      'Контактная информация',
+      'ข้อมูลติดต่อ',
+    ],
+    closedialog: ['Close dialog', 'Закрыть окно', 'ปิดหน้าต่าง'],
+    language: ['Language', 'Язык', 'ภาษา'],
+  };
   const supported = ['en', 'ru', 'th'];
   let language = 'en';
   const key = 'shumdev-language';
@@ -616,19 +388,35 @@
 
   // translate text without removing icons or nested elements
   function translate(root) {
-    root.querySelectorAll('[data-i18n]').forEach((el) => { el.textContent = text(el.dataset.i18n); });
+    root.querySelectorAll('[data-i18n]').forEach((el) => {
+      el.textContent = text(el.dataset.i18n);
+    });
     root.querySelectorAll('[data-i18n-direct]').forEach((el) => {
-      const nodes = [...el.childNodes].filter((n) => n.nodeType === Node.TEXT_NODE && n.textContent.trim());
+      const nodes = [...el.childNodes].filter(
+        (n) => n.nodeType === Node.TEXT_NODE && n.textContent.trim(),
+      );
       if (nodes.length) {
         nodes[0].textContent = text(el.dataset.i18nDirect);
         nodes.slice(1).forEach((n) => n.remove());
       }
     });
     root.querySelectorAll('[data-i18n-lines]').forEach((el) => {
-      el.replaceChildren(...text(el.dataset.i18nLines).split('\n').flatMap((line, i) => i ? [document.createElement('br'), document.createTextNode(line)] : [document.createTextNode(line)]));
+      el.replaceChildren(
+        ...text(el.dataset.i18nLines)
+          .split('\n')
+          .flatMap((line, i) =>
+            i
+              ? [document.createElement('br'), document.createTextNode(line)]
+              : [document.createTextNode(line)],
+          ),
+      );
     });
     for (const attr of ['aria-label', 'aria-roledescription', 'title', 'alt']) {
-      root.querySelectorAll(`[data-i18n-${attr}]`).forEach((el) => el.setAttribute(attr, text(el.getAttribute(`data-i18n-${attr}`))));
+      root
+        .querySelectorAll(`[data-i18n-${attr}]`)
+        .forEach((el) =>
+          el.setAttribute(attr, text(el.getAttribute(`data-i18n-${attr}`))),
+        );
     }
   }
 
@@ -638,19 +426,46 @@
     language = next;
     document.documentElement.lang = next;
     translate(document);
-    document.querySelectorAll('template').forEach((template) => translate(template.content));
+    document
+      .querySelectorAll('template')
+      .forEach((template) => translate(template.content));
     const dialog = document.querySelector('#hero-dialog');
-    if (dialog?.open) dialog.querySelector('#hero-dialog-title').textContent = text('dialogtitle');
+    if (dialog?.open)
+      dialog.querySelector('#hero-dialog-title').textContent =
+        text('dialogtitle');
     document.title = text('pagetitle');
     document.querySelector('meta[name="description"]').content = text('meta');
-    document.querySelectorAll('[data-language]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.language === next)));
-    document.querySelectorAll('.language-switch').forEach((el) => { el.hidden = false; });
-    if (persist) { try { localStorage.setItem(key, next); } catch {} }
-    document.dispatchEvent(new CustomEvent('shumdev:languagechange', { detail: { language: next } }));
+    document
+      .querySelectorAll('[data-language]')
+      .forEach((b) =>
+        b.setAttribute('aria-pressed', String(b.dataset.language === next)),
+      );
+    document.querySelectorAll('.language-switch').forEach((el) => {
+      el.hidden = false;
+    });
+    if (persist) {
+      try {
+        localStorage.setItem(key, next);
+      } catch {}
+    }
+    document.dispatchEvent(
+      new CustomEvent('shumdev:languagechange', { detail: { language: next } }),
+    );
   }
-  window.shumdevLanguage = { get current() { return language; }, text };
-  document.querySelectorAll('[data-language]').forEach((b) => b.addEventListener('click', () => select(b.dataset.language)));
+  window.shumdevLanguage = {
+    get current() {
+      return language;
+    },
+    text,
+  };
+  document
+    .querySelectorAll('[data-language]')
+    .forEach((b) =>
+      b.addEventListener('click', () => select(b.dataset.language)),
+    );
   let saved;
-  try { saved = localStorage.getItem(key); } catch {}
+  try {
+    saved = localStorage.getItem(key);
+  } catch {}
   select(supported.includes(saved) ? saved : 'en', false);
 })();
