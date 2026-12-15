@@ -19,11 +19,12 @@
   const timeFormat = new Intl.DateTimeFormat('en-GB', {
     timeZone, hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
   });
-  const dateFormat = new Intl.DateTimeFormat('en-GB', {
-    timeZone, day: '2-digit', month: 'short', year: 'numeric',
-  });
   function updateClock() {
     const now = new Date();
+    const locale = { en: 'en-GB', ru: 'ru-RU', th: 'th-TH' }[document.documentElement.lang] || 'en-GB';
+    const dateFormat = new Intl.DateTimeFormat(locale, {
+      timeZone, day: '2-digit', month: 'short', year: 'numeric', calendar: 'gregory',
+    });
     const label = `${timeFormat.format(now)} · ${dateFormat.format(now)}`;
     clocks.forEach((clock) => {
       clock.textContent = label;
@@ -31,6 +32,7 @@
     });
   }
   updateClock();
+  document.addEventListener('shumdev:languagechange', updateClock);
   setInterval(updateClock, 1000);
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden) updateClock();

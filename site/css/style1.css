@@ -2310,21 +2310,21 @@ a:focus-visible {
   gap: clamp(12px, 1.6vw, 26px);
 }
 
-.site-header__clock, .site-menu__clock {
+.site-menu__clock {
   display: grid;
   gap: 5px;
   text-align: right;
   white-space: nowrap;
 }
 
-.site-header__clock span, .site-menu__clock span {
+.site-menu__clock span {
   font-size: 9px;
   font-weight: 600;
   letter-spacing: 0.045em;
   color: #55585d;
 }
 
-.site-header__clock time, .site-menu__clock time {
+.site-menu__clock time {
   font-size: 12px;
   line-height: 1.2;
   font-weight: 800;
@@ -2562,9 +2562,6 @@ html.site-menu-open {
   .site-header__actions {
     gap: 8px;
   }
-  .site-header__clock {
-    display: none;
-  }
   .site-header__toggle {
     min-height: 40px;
     padding-inline: 13px;
@@ -2783,4 +2780,173 @@ html.site-menu-open {
   .site-footer__top:hover, .site-footer__top:active {
     transform: none;
   }
+}
+.language-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  flex-shrink: 0;
+  border: 1px solid rgba(255, 255, 255, 0.86);
+  background: rgba(255, 255, 255, 0.32);
+  border-radius: 12px;
+}
+
+.language-switch[hidden] {
+  display: none;
+}
+
+.language-switch button {
+  display: grid;
+  place-items: center;
+  min-width: 29px;
+  min-height: 34px;
+  padding: 0 5px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #242424;
+  font-size: 11px;
+  font-weight: 800;
+  transition: background 0.45s cubic-bezier(0.22, 1, 0.36, 1), color 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.language-switch button[aria-pressed=true] {
+  background: #242424;
+  color: #fff;
+  box-shadow: 0 3px 8px rgba(8, 8, 8, 0.12);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .language-switch button:not([aria-pressed=true]):hover {
+    background: rgba(255, 255, 255, 0.8);
+  }
+}
+.language-switch button:active {
+  transform: scale(0.96);
+}
+
+.language-switch--menu {
+  align-self: flex-start;
+  width: fit-content;
+  margin-bottom: 12px;
+}
+
+.language-switch--menu button {
+  min-width: 46px;
+  min-height: 40px;
+}
+
+.site-menu__close .language-menu-label {
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.site-header__actions {
+  gap: clamp(8px, 1vw, 16px);
+}
+
+.site-header__nav {
+  gap: clamp(12px, 1.4vw, 25px);
+}
+
+@media (max-width: 768px) {
+  .site-header__actions {
+    gap: 6px;
+  }
+  .site-header .site-header__toggle {
+    padding-inline: 10px;
+  }
+  .site-header .language-menu-label {
+    display: none;
+  }
+  .language-switch button {
+    min-width: 27px;
+    min-height: 32px;
+  }
+}
+@media (max-width: 360px) {
+  .site-header .brand {
+    font-size: 17px;
+  }
+  .site-header .brand img {
+    width: 23px;
+  }
+  .site-header .language-switch {
+    padding: 2px;
+    gap: 0;
+  }
+}
+html[lang=ru] {
+  font-family: Manrope, "Segoe UI", Arial, sans-serif;
+}
+
+html[lang=th] {
+  font-family: Manrope, "Noto Sans Thai", "Leelawadee UI", Tahoma, sans-serif;
+}
+
+html:not([lang=en]) .hero__title {
+  font-size: clamp(26px, 3.8vw, 68px);
+}
+
+html:not([lang=en]) .hero__eyebrow {
+  white-space: normal;
+}
+
+html[lang=th] .hero__title, html[lang=th] .about__headline {
+  line-height: 1.35;
+  letter-spacing: 0;
+}
+
+html:not([lang=en]) .feature__title {
+  font-size: clamp(16px, 1.65vw, 27px);
+  overflow-wrap: anywhere;
+}
+
+html:not([lang=en]) .tech-caption__name {
+  overflow-wrap: anywhere;
+}
+
+html[lang=th] .tech-caption, html[lang=th] .about__bio {
+  line-height: 1.65;
+}
+
+html:not([lang=en]) .about__headline {
+  overflow-wrap: anywhere;
+}
+
+html:not([lang=en]) .site-menu__footer {
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  html:not([lang=en]) .hero__title {
+    font-size: clamp(25px, 7.1vw, 49px);
+  }
+  html:not([lang=en]) .hero__info {
+    font-size: clamp(10px, 2.85vw, 12px);
+  }
+  html:not([lang=en]) .hero__info > span {
+    white-space: normal;
+  }
+  html:not([lang=en]) .tech-heading h2 {
+    font-size: clamp(24px, 8vw, 45px);
+  }
+  html[lang=th] .site-menu__nav a, html[lang=th] .site-menu__nav button {
+    font-size: clamp(26px, 8vw, 43px);
+    line-height: 1.4;
+    letter-spacing: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .language-switch button {
+    transition: none;
+  }
+  .language-switch button:active {
+    transform: none;
+  }
+}
+.hero__info, .hero__info > span, .hero__info .hero__scroll a {
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(8, 8, 8, 0.7);
 }

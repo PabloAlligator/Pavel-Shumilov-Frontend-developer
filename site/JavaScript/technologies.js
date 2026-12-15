@@ -238,6 +238,15 @@
     if (location.hash !== hash) history.pushState(null, '', hash);
     if (hero.contains(document.activeElement)) document.activeElement.blur();
   });
+  // localized technology caption
+  document.addEventListener('shumdev:languagechange', () => {
+    if (active >= 0) {
+      const current = active;
+      active = -1;
+      updateCaption(current);
+    }
+    if (enabled) measure();
+  });
   // scroll and resize events
   window.addEventListener('popstate', () => navigate(location.hash, false));
   window.addEventListener('scroll', schedule, { passive: true });

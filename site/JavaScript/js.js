@@ -55,7 +55,7 @@
       opener = menu?.contains(button) ? document.querySelector('.site-header__toggle') : button;
       if (menu?.open) menu.close();
       dialog.querySelector('#hero-dialog-title').textContent =
-        action === 'contact' ? 'Let’s talk.' : 'Explore tech.';
+        action === 'contact' ? (window.shumdevLanguage?.text('dialogtitle') || 'Let’s talk.') : (window.shumdevLanguage?.text('explore') || 'Explore tech.');
       dialog
         .querySelector('.hero-dialog__content')
         .replaceChildren(
@@ -102,6 +102,9 @@
       document.createElement('br'),
       document.createTextNode(slides[index][1]),
     );
+    if (window.shumdevLanguage?.current !== 'en' && window.shumdevLanguage) {
+      title.textContent = window.shumdevLanguage.text(`principle${index}`);
+    }
     art.dataset.art = String(index);
     indicators.forEach((button, i) =>
       button.setAttribute('aria-pressed', String(i === index)),
@@ -132,6 +135,9 @@
     event.preventDefault();
     select(index + (event.key === 'ArrowLeft' ? -1 : 1));
   });
+  // localized feature slider
+  document.addEventListener('shumdev:languagechange', () => select(index));
+  if (window.shumdevLanguage?.current !== 'en') select(index);
   // hero animations
   const gsap = window.gsap;
   if (!gsap) return;
