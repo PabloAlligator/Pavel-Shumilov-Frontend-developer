@@ -20,7 +20,7 @@
     navigation: ['Navigation', 'Навигация', 'เมนูนำทาง'],
     based: ['Based in Thailand', 'Живу в Таиланде', 'พำนักอยู่ในประเทศไทย'],
     eyebrow: [
-      'Creative Developer / IT Company',
+      'Creative Developer / IT Company', 
       'Креативный разработчик / IT-компания',
       'นักพัฒนาเชิงสร้างสรรค์ / บริษัทไอที',
     ],

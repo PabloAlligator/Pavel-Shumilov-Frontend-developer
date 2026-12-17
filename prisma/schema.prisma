@@ -1,0 +1,43 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model DemoSession {
+  id           String        @id
+  tokenHash    String        @unique
+  createdAt    DateTime      @default(now())
+  expiresAt    DateTime
+  firstDate    String
+  reservations Reservation[]
+
+  @@index([expiresAt])
+}
+
+model RestaurantTable {
+  id           Int           @id
+  capacity     Int
+  reservations Reservation[]
+}
+
+model Reservation {
+  id          String          @id
+  sessionId   String
+  session     DemoSession     @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  tableId     Int
+  table       RestaurantTable @relation(fields: [tableId], references: [id])
+  guestName   String
+  guestCount  Int
+  date        String
+  slot        String
+  status      String          @default("pending")
+  requestKey  String
+  seeded      Boolean         @default(false)
+  createdAt   DateTime        @default(now())
+
+  @@unique([sessionId, requestKey])
+  @@index([sessionId, date, slot])
+}

@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+data/
+generated/
+playwright-report/
+test-results/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.log

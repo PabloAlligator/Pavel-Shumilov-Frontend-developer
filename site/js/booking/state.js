@@ -1,0 +1,18 @@
+export const state = {
+  ready: false,
+  mode: "guest",
+  date: "",
+  slot: "",
+  selected: null,
+  tables: [],
+  reservations: [],
+  dates: [],
+  slots: [],
+  busy: false,
+  checking: false,
+  notice: "loading",
+  error: false,
+  latest: null,
+  pendingKey: null,
+  lastPayload: null,
+};

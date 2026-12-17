@@ -1,0 +1,98 @@
+@use "../tokens" as *;
+
+// The footer keeps Pavel's existing silver glass, gutters and brand.
+@mixin styles {
+  .site-footer {
+    display: block;
+  }
+  .site-footer__main {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 300px);
+    align-items: center;
+    gap: clamp(24px, 4vw, 64px);
+    padding: clamp(12px, 2vw, 24px) 0 clamp(24px, 3vw, 40px);
+  }
+  .site-footer__intro {
+    min-width: 0;
+    h2 {
+      margin: 0;
+      font-size: clamp(37px, 5vw, 84px);
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -.06em;
+      color: #080808;
+      overflow-wrap: anywhere;
+    }
+    > p { margin: 15px 0 25px; color: $muted; font-size: clamp(16px, 1.5vw, 23px); line-height: 1.45; }
+  }
+  .site-footer__lower {
+    border-top: 1px solid #08080818;
+    padding-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .site-footer__nav {
+    display: flex; flex-wrap: wrap; gap: 12px 22px;
+    color: $muted; font-size: 13px;
+  }
+  .site-footer__meta { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; }
+  .footer-share {
+    display: grid; justify-items: center; justify-self: end; gap: 14px;
+    width: min(100%, 204px);
+  }
+  .footer-share__open {
+    display: grid; justify-items: center; gap: 8px; width: 100%;
+    padding: 10px 12px 14px; border: 1px solid #fff; border-radius: 22px;
+    background: linear-gradient(145deg, #fff, #e9ebee);
+    box-shadow: inset 0 1px 2px #fff, 0 10px 28px #08080816, 0 2px 6px #0808080d;
+    color: $accent; font: inherit; text-align: center;
+    transition: transform .35s $ease, box-shadow .35s $ease, border-color .35s $ease;
+    img { display: block; width: 174px; max-width: 100%; height: auto; aspect-ratio: 1; background: #fff; border-radius: 10px; }
+    strong { font-size: 15px; line-height: 1.3; overflow-wrap: anywhere; }
+  }
+  .footer-share__contacts {
+    display: grid; grid-template-columns: repeat(3,minmax(0,52px)); gap: 10px; justify-content: center; width: 100%;
+  }
+  .footer-share__contact {
+    aspect-ratio: 1; display: grid; place-items: center;
+    color: #242424; border: 1px solid #ffffffcf; border-radius: 15px;
+    background: linear-gradient(145deg, #fff, #dfe1e4);
+    box-shadow: inset 0 1px 2px #fff, 0 6px 16px #08080815;
+    svg { width: 23px; height: 23px; }
+  }
+  @media (hover: hover) {
+    .footer-share__contact:hover, .footer-share__open:hover {
+      transform: translateY(-2px); color: $accent; border-color: #ff790066;
+      box-shadow: inset 0 1px 2px #fff, 0 10px 24px #a74b001b;
+    }
+  }
+  .footer-share__contact:active, .footer-share__open:active { transform: scale(.96); }
+  .footer-qr-dialog {
+    position: fixed; inset: 0; margin: auto;
+    width: min(440px, calc(100% - 32px)); max-height: calc(100% - 32px);
+    overflow: auto; padding: 0; border: 1px solid #fff; border-radius: 24px;
+    background: #f5f5f5; color: #242424; box-shadow: 0 24px 80px #08080840;
+    &::backdrop { background: #08080888; backdrop-filter: blur(6px); }
+  }
+  .footer-qr-dialog__inner {
+    position: relative; display: grid; justify-items: center; gap: 12px; padding: 38px 20px 20px; text-align: center;
+    h2 { font-size: 24px; margin: 0; color: $accent; }
+    p { margin: 0; color: $muted; font-size: 13px; }
+    img { display: block; width: min(320px,100%); height: auto; }
+    a { color: $accent; overflow-wrap: anywhere; }
+  }
+  .footer-qr-dialog__close { position: absolute; top: 8px; right: 12px; width: 40px; height: 40px; border: 0; background: transparent; color: $accent; font-size: 26px; }
+  .footer-qr-dialog__copy { border: 0; border-radius: 12px; padding: 12px 22px; background: $accent; color: #fff; }
+  @media (max-width: 768px) {
+    .site-footer__main { grid-template-columns: 1fr; }
+    .footer-share { justify-self: center; }
+    .site-footer__lower { align-items: flex-start; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .footer-share__open, .footer-share__contact { transition: none; }
+    .footer-share__open:hover, .footer-share__contact:hover, .footer-share__open:active, .footer-share__contact:active { transform: none; }
+  }
+}
