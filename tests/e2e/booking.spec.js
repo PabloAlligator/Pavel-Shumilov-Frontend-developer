@@ -229,3 +229,20 @@ test("Two independent browser profiles never see each other's request", async ({
     await context.close();
   }
 });
+
+test("A failed refresh blocks stale actions until the retry returns fresh data", async ({ page }) => {
+  await page.goto("/#booking");
+  await expect(page.locator('[data-table-id="4"]')).toBeEnabled();
+  await page.route(/\/api\/booking$/, route => route.abort("internetdisconnected"));
+  await page.locator('[data-mode="owner"]').click();
+  await expect(page.locator("#booking-notice")).toContainText("Could not connect");
+  await expect(page.locator("#booking-reset")).toBeDisabled();
+  await expect(page.locator('[data-table-id="4"]')).toBeDisabled();
+  await page.unroute(/\/api\/booking$/);
+  await page.locator("#booking-retry").click();
+  await expect(page.locator("#booking-retry")).toBeHidden();
+  await expect(page.locator("#booking-reset")).toBeEnabled();
+  await expect(page.locator("#booking-total")).toHaveText("2");
+  await page.locator('[data-mode="guest"]').click();
+  await expect(page.locator('[data-table-id="4"]')).toBeEnabled();
+});

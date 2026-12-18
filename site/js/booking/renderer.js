@@ -1,9 +1,10 @@
-import { t, formatDate, translate } from "./i18n.js";
+import { t, formatDate, translate } from "./i18n.js?v=ps4";
 import { syncBookingSelects } from "./select.js";
 
 export function render(root, state) {
   const get = (id) => root.querySelector("#booking-" + id);
   const owner = state.mode === "owner";
+  const blocked = state.busy || state.refreshing || state.stale;
   const hasOwnReservation = state.reservations.some((r) => !r.seeded);
   translate(root);
   root.querySelectorAll("[data-mode]").forEach((button) => {
@@ -17,14 +18,15 @@ export function render(root, state) {
   get("guest").hidden = owner;
   get("owner").hidden = !owner;
   get("submit").hidden = owner;
-  get("reset").disabled = state.busy;
+  get("reset").disabled = blocked || state.checking;
   get("notice").textContent = state.notice ? t(state.notice) : "";
   get("notice").classList.toggle("is-error", state.error);
+  root.classList.toggle("is-stale", state.stale);
   get("retry").hidden = !state.error;
-  get("retry").disabled = state.busy;
+  get("retry").disabled = state.busy || state.refreshing;
   ["name", "guests", "date", "time"].forEach((key) => {
     get(key).disabled =
-      state.busy || (hasOwnReservation && ["name", "guests"].includes(key));
+      blocked || (hasOwnReservation && ["name", "guests"].includes(key));
   });
 
   if (!state.ready) return;
@@ -49,6 +51,8 @@ export function render(root, state) {
 
   const count = Number(get("guests").value);
   const tables = get("tables");
+  tables.setAttribute("aria-busy", String(state.checking));
+  get("availability-status").textContent = t(state.checking ? "planLoading" : "duration");
   const focusedTable = document.activeElement?.dataset.tableId;
   // Build dynamic records as text nodes, not HTML, so a guest name cannot inject markup.
   tables.replaceChildren(
@@ -69,7 +73,7 @@ export function render(root, state) {
         hasOwnReservation ||
         !table.available ||
         ineligible ||
-        state.busy ||
+        blocked ||
         state.checking;
       button.setAttribute("aria-pressed", String(selected));
       const status = !table.available
@@ -106,7 +110,7 @@ export function render(root, state) {
 
   get("submit").disabled =
     hasOwnReservation ||
-    state.busy ||
+    blocked ||
     state.checking ||
     !state.selected ||
     !state.tables.some(
@@ -184,7 +188,7 @@ export function render(root, state) {
             btn.dataset.reservationId = r.id;
             btn.dataset.status = value;
             btn.textContent = t(key);
-            btn.disabled = state.busy;
+            btn.disabled = blocked || state.checking;
             actions.append(btn);
           }
           card.append(actions);

@@ -13,6 +13,7 @@
   const about = document.getElementById('about');
   const booking = document.getElementById('booking');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const touchLayout = matchMedia('(max-width:768px), (pointer:coarse), (hover:none)');
   const clocks = document.querySelectorAll('[data-header-clock]');
 
   // local date and time
@@ -94,7 +95,7 @@
       direction = next;
       distance += Math.abs(delta);
     }
-    if (y <= 12 || menu.open || header.contains(document.activeElement))
+    if (touchLayout.matches || y <= 12 || menu.open || header.contains(document.activeElement))
       showHeader(true);
     else if (direction > 0 && distance > 16 && y > 55) showHeader(false);
     else if (direction < 0 && distance > 12) showHeader(true);
@@ -105,6 +106,11 @@
   }
   window.addEventListener('scroll', schedule, { passive: true });
   window.addEventListener('resize', schedule, { passive: true });
+  touchLayout.addEventListener('change', () => {
+    previous = Math.max(0, scrollY);
+    direction = distance = 0;
+    schedule();
+  });
   header.addEventListener('focusin', () => showHeader(true));
   header.addEventListener('focusout', schedule);
   showHeader(true);
@@ -167,7 +173,7 @@
     // home and technologies are handled by the spatial scroll controller
     if (link.hash === '#about' && about) {
       event.preventDefault();
-      about.scrollIntoView({ behavior: reduced.matches ? 'auto' : 'smooth' });
+      about.scrollIntoView({ behavior: reduced.matches || touchLayout.matches ? 'auto' : 'smooth' });
       if (location.hash !== link.hash) history.pushState(null, '', link.hash);
     }
   });

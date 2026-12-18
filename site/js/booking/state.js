@@ -10,6 +10,8 @@ export const state = {
   slots: [],
   busy: false,
   checking: false,
+  refreshing: false,
+  stale: true,
   notice: "loading",
   error: false,
   latest: null,

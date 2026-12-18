@@ -16,6 +16,10 @@
     "pwa.later": ["Later", "Позже", "ภายหลัง"],
     "pwa.close": ["Close", "Закрыть", "ปิด"],
 
+    profileintro: ["Engineering, architecture and business — building reliable digital systems.", "Инженерия, архитектура и бизнес — создаём надёжные цифровые системы.", "วิศวกรรม สถาปัตยกรรม และธุรกิจ — สร้างระบบดิจิทัลที่เชื่อถือได้"],
+    profileexperience: ["Years of development experience", "Года опыта разработки", "ปีของประสบการณ์พัฒนา"],
+    profileeducation: ["Graduated with honors", "Диплом с отличием", "สำเร็จการศึกษาด้วยเกียรตินิยม"],
+    profileaward: ["Performer of the Year 2025", "Исполнитель года 2025", "ผู้ให้บริการยอดเยี่ยมแห่งปี 2025"],
     profileheading: ["Professional profile", "Профессиональный профиль", "ข้อมูลวิชาชีพ"],
     profileq1: ["Who is Pavel Shumilov?", "Кто такой Павел Шумилов?", "พาเวล ชูมิลอฟ คือใคร"],
     profilea1: ["Pavel Shumilov is a full-stack software engineer and co-founder of ShumDev with over three years of development experience. He graduated with honors from Siberian Federal University (SFU) in 2025.", "Павел Шумилов — full-stack инженер-программист и сооснователь ShumDev с опытом разработки более трёх лет. В 2025 году окончил Сибирский федеральный университет (СФУ) с отличием.", "พาเวล ชูมิลอฟ เป็นวิศวกรซอฟต์แวร์ฟูลสแตกและผู้ร่วมก่อตั้ง ShumDev มีประสบการณ์พัฒนาซอฟต์แวร์มากกว่าสามปี สำเร็จการศึกษาด้วยเกียรตินิยมจากมหาวิทยาลัยสหพันธ์ไซบีเรีย (SFU) ในปี 2025"],
@@ -79,6 +83,7 @@
       'Full-stack разработка.',
       'การพัฒนาแบบฟูลสแตก',
     ],
+    techswipe: ['Swipe to explore technologies', 'Листайте карточки вбок', 'ปัดด้านข้างเพื่อดูเทคโนโลยี'],
     skip: ['Skip gallery', 'Пропустить', 'ข้ามแกลเลอรี'],
     progress: [
       'SCROLL TO EXPLORE',

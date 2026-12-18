@@ -5,6 +5,11 @@ const dict = {
     technicalDetail:
       "The form sends a real API request. Reservations persist in SQLite, and the database prevents duplicate reservations for the same table and time. Each demo session is isolated and expires automatically.",
     title: "SMART BOOKING.",
+    titleLead: "SMART",
+    titleAccent: "BOOKING.",
+    workflow: "Real workflow",
+    workflowDetail: "Guest / Business Owner",
+    backend: "Real backend",
     intro:
       "From a guest's request to business management. Experience both sides of a real reservation system.",
     mode: "Demonstration mode",
@@ -80,6 +85,11 @@ const dict = {
     technicalDetail:
       "Форма отправляет настоящий API-запрос. Бронирования сохраняются в SQLite, а база данных предотвращает повторную бронь одного столика на то же время. Каждая демо-сессия изолирована и автоматически истекает.",
     title: "SMART BOOKING.",
+    titleLead: "SMART",
+    titleAccent: "BOOKING.",
+    workflow: "Реальный процесс",
+    workflowDetail: "Гость / Владелец",
+    backend: "Настоящий бэкенд",
     intro:
       "От заявки гостя до управления бизнесом. Попробуйте обе стороны настоящей системы бронирования.",
     mode: "Режим демонстрации",
@@ -155,6 +165,11 @@ const dict = {
     technicalDetail:
       "แบบฟอร์มส่งคำขอ API จริง รายการจองถูกบันทึกใน SQLite ฐานข้อมูลป้องกันการจองโต๊ะซ้ำในช่วงเวลาเดียวกัน แต่ละเซสชันสาธิตแยกจากกันและหมดอายุโดยอัตโนมัติ",
     title: "ระบบจองโต๊ะ",
+    titleLead: "ระบบจอง",
+    titleAccent: "โต๊ะ",
+    workflow: "ขั้นตอนการจองจริง",
+    workflowDetail: "ลูกค้า / เจ้าของธุรกิจ",
+    backend: "แบ็กเอนด์จริง",
     intro: "จากคำขอของลูกค้าไปจนถึงการจัดการธุรกิจ ทดลองใช้งานระบบจองโต๊ะจริงทั้งสองมุมมอง",
     mode: "โหมดสาธิต",
     guest: "ลูกค้า",

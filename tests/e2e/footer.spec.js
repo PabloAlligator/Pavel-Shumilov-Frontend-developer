@@ -54,31 +54,43 @@ test("Existing home, technologies and about plus new engineering section render"
   expect(errors).toEqual([]);
 });
 
-test("Personal PS mark stays consistent across navigation and app icons", async ({
+test("Orange ShumDev mark stays consistent across navigation and app icons", async ({
   page,
   request,
 }) => {
-  await page.goto("/");
-  for (const brand of await page.locator(".brand").all()) {
-    await expect(brand.locator("strong")).toHaveText("PS.");
-    await expect(brand.locator("small")).toHaveText("SHUMDEV");
-  }
-  await expect(page.locator(".about__personal-mark")).toHaveText("PS.");
-  await expect(page.locator(".booking__brand")).toHaveText("PS.");
+  const logo = "/site/img/pwa/shumdev-mark.svg?v=ps2";
   const manifest = await (await request.get("/manifest.webmanifest")).json();
-  const icon = manifest.icons[0].src;
-  await expect(page.locator('link[rel="icon"]')).toHaveAttribute("href", icon);
-  await expect(page.locator('link[rel="apple-touch-icon"]')).toHaveAttribute(
-    "href",
-    icon,
-  );
-  await expect(page.locator("#pwa-install img")).toHaveAttribute("src", icon);
+  expect(manifest.id).toBe("/pavel-portfolio");
+  expect(manifest.icons.filter((icon) => icon.purpose === "maskable")).toHaveLength(2);
+  for (const route of ["/", "/ru/", "/th/"]) {
+    await page.goto(route);
+    await expect(page.locator(".brand .brand__symbol")).toHaveCount(3);
+    for (const brand of await page.locator(".brand").all()) {
+      await expect(brand.locator("strong")).toHaveText("SHUMDEV");
+      await expect(brand.locator("img")).toHaveAttribute("src", logo);
+    }
+    await expect(page.locator(".about__personal-mark")).toHaveAttribute("src", logo);
+    await expect(page.locator(".booking__brand")).toHaveAttribute("src", logo);
+    await expect(page.locator('link[rel="icon"][type="image/svg+xml"]')).toHaveAttribute("href", "/site/img/pwa/pavel-favicon.svg?v=ps2");
+    await expect(page.locator('link[rel="apple-touch-icon"]')).toHaveAttribute("href", "/site/img/pwa/pavel-180.png?v=ps2");
+    await expect(page.locator("#pwa-install img")).toHaveAttribute("src", manifest.icons[0].src);
+  }
   for (const entry of manifest.icons) {
-    expect((await request.get(entry.src)).ok()).toBe(true);
+    const response = await request.get(entry.src);
+    expect(response.ok()).toBe(true);
+    const png = await response.body();
+    const size = Number(entry.sizes.split("x")[0]);
+    expect(png.readUInt32BE(16)).toBe(size);
+    expect(png.readUInt32BE(20)).toBe(size);
+  }
+  for (const size of [32, 64, 180]) {
+    const resp = await request.get("/site/img/pwa/pavel-" + size + ".png");
+    expect(resp.ok()).toBe(true);
+    const png = await resp.body();
+    expect(png.readUInt32BE(16)).toBe(size);
+    expect(png.readUInt32BE(20)).toBe(size);
   }
   await page.setViewportSize({ width: 320, height: 640 });
   await expect(page.locator(".site-header .brand")).toBeVisible();
-  expect(
-    await page.evaluate(() => document.documentElement.scrollWidth),
-  ).toBeLessThanOrEqual(320);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
 });

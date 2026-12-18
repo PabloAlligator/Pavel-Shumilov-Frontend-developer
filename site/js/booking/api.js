@@ -1,24 +1,39 @@
 export async function api(path, { method = "GET", body, signal } = {}) {
-  let res;
+  const controller = new AbortController();
+  const cancel = () => controller.abort();
+  if (signal?.aborted) cancel();
+  signal?.addEventListener("abort", cancel, { once: true });
+  const timeout = setTimeout(cancel, 12000);
   try {
-    res = await fetch("/api" + path, {
-      method,
-      signal,
-      credentials: "same-origin",
-      cache: "no-store",
-      headers: {
-        "X-Demo-Request": "1",
-        ...(body ? { "Content-Type": "application/json" } : {}),
-      },
-      ...(body ? { body: JSON.stringify(body) } : {}),
-    });
-  } catch (error) {
-    if (error.name === "AbortError") throw error;
-    throw new Error("network");
+    let res;
+    let data;
+    try {
+      res = await fetch("/api" + path, {
+        method,
+        signal: controller.signal,
+        credentials: "same-origin",
+        cache: "no-store",
+        headers: {
+          "X-Demo-Request": "1",
+          ...(body ? { "Content-Type": "application/json" } : {}),
+        },
+        ...(body ? { body: JSON.stringify(body) } : {}),
+      });
+      data = await res.json().catch((error) => {
+        if (error.name === "AbortError") throw error;
+        return null;
+      });
+    } catch (error) {
+      // A newer date or slot cancels the previous request intentionally.
+      if (signal?.aborted) throw error;
+      throw new Error("network");
+    }
+    if (!res.ok || !data) throw new Error(data?.error || "server_error");
+    return data;
+  } finally {
+    clearTimeout(timeout);
+    signal?.removeEventListener("abort", cancel);
   }
-  const data = await res.json().catch(() => null);
-  if (!res.ok || !data) throw new Error(data?.error || "server_error");
-  return data;
 }
 
 export function requestId() {

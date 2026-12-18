@@ -24,7 +24,7 @@
   const bar = tech.querySelector('.tech-progress__track i');
   // viewport and motion preferences
   const mode = matchMedia('(prefers-reduced-motion:no-preference)');
-  const compact = matchMedia('(max-width:768px), (pointer:coarse)');
+  const compact = matchMedia('(max-width:768px), (pointer:coarse), (hover:none)');
   const viewportProbe = document.createElement('div');
   viewportProbe.className = 'engineering-viewport-measure';
   viewportProbe.setAttribute('aria-hidden', 'true');
@@ -177,7 +177,7 @@
   }
   // animation frame
   function schedule() {
-    if (!frame) frame = requestAnimationFrame(render);
+    if (enabled && !frame) frame = requestAnimationFrame(render);
   }
   // static fallback
   function reset() {
@@ -207,12 +207,15 @@
       ].forEach((prop) => card.style.removeProperty(prop)),
     );
     caption.style.removeProperty('opacity');
+    bar.style.removeProperty('transform');
+    room.style.removeProperty('--light-x');
+    room.style.removeProperty('--light-y');
     list.tabIndex = 0;
     active = -1;
   }
   // scene initialization
   function configure() {
-    if (!mode.matches || !CSS.supports('position', 'sticky')) {
+    if (compact.matches || !mode.matches || !CSS.supports('position', 'sticky')) {
       reset();
       return;
     }
@@ -269,16 +272,8 @@
     },
     { passive: true },
   );
-  window.visualViewport?.addEventListener(
-    'resize',
-    () => {
-      if (enabled) measure();
-    },
-    { passive: true },
-  );
-  compact.addEventListener('change', () => {
-    if (enabled) measure();
-  });
+  // Mobile browser chrome must never trigger spatial layout recalculation.
+  compact.addEventListener('change', configure);
   mode.addEventListener('change', configure);
   portrait.addEventListener('load', measure);
   document.fonts?.ready.then(() => {

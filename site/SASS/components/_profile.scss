@@ -1,0 +1,83 @@
+@use "../tokens" as *;
+
+// A readable editorial profile, with the original indexed answers in the document.
+.profile-info {
+  color: $text;
+  margin: 0 $section-frame-inset clamp(18px, 2.6vw, 48px);
+  padding: clamp(24px, 3vw, 55px);
+  border: 1px solid #ffffffaf;
+  border-radius: $section-frame-radius;
+  background: linear-gradient(145deg, #f7f8f9ac, #e4e7ebbb);
+  box-shadow: 0 18px 40px #30343b0c, inset 0 1px 1px #fff;
+
+  &__inner {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    gap: clamp(28px, 4vw, 72px);
+    align-items: start;
+  }
+  &__editorial, &__answers { min-width: 0; }
+  &__index { margin: 0 0 24px; color: $muted; font-size: 13px; font-weight: 600; letter-spacing: .075em; text-transform: uppercase; }
+  &__index > span:first-child { color: $accent; }
+  h2 {
+    margin: 0; color: $text; text-transform: uppercase;
+    font-size: clamp(36px, 4.2vw, 76px);
+    letter-spacing: -.055em; font-weight: 800; line-height: 1.03;
+    overflow-wrap: anywhere; text-shadow: 0 1px 0 #ffffff90;
+  }
+  &__intro { font-size: clamp(16px, 1.4vw, 22px); line-height: 1.5; color: $muted; margin: 17px 0 25px; max-width: 38ch; }
+  &__credentials {
+    list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px;
+    li {
+      display: flex; flex-direction: column; justify-content: center; gap: 6px;
+      min-width: 0; min-height: 100px; border: 1px solid #fff;
+      border-radius: 17px; padding: 16px;
+      background: linear-gradient(150deg,#ffffffda,#edf0f3);
+      box-shadow: 0 6px 16px #30343b0e, inset 0 1px 1px #fff;
+    }
+    strong { display: block; font-weight: 800; font-size: clamp(25px, 2.3vw, 38px); line-height: 1.1; letter-spacing: -.045em; overflow-wrap: anywhere; }
+    strong small { font-size: .5em; color: $muted; letter-spacing: 0; }
+    span { color: $muted; font-size: 13px; line-height: 1.4; overflow-wrap: anywhere; }
+    li:first-child strong { color: $accent; }
+    .profile-info__award { grid-column: 1 / -1; flex-direction: row; align-items: center; justify-content: flex-start; gap: 15px; }
+  }
+  &__award-icon { flex: 0 0 54px; height: 54px; display: grid; place-items: center; background: #e6e9ed; border: 1px solid #fff; border-radius: 14px; }
+  &__award-icon svg { width: 27px; height: 27px; stroke: $accent; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
+  &__award div { min-width: 0; display: grid; gap: 6px; }
+  &__grid { display: grid; gap: 0; }
+  &__grid article { padding: 19px 0; border-bottom: 1px solid #b9bec780; min-width: 0; }
+  &__grid article:first-child { padding-top: 0; }
+  h3 { margin: 0 0 7px; color: $text; font-size: clamp(17px, 1.45vw, 23px); line-height: 1.35; letter-spacing: -.02em; }
+  &__grid p { margin: 0; font-size: clamp(14px, 1.05vw, 17px); line-height: 1.7; color: $muted; overflow-wrap: anywhere; }
+  &__links { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px; }
+  &__links a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 15px; border: 1px solid #fff; border-radius: 12px; background: #f5f6f7; color: $text; font-size: 13px; font-weight: 700; text-decoration: none; box-shadow: 0 3px 8px #30343b0c; transition: background .25s $ease, color .25s $ease, transform .2s $ease, box-shadow .25s $ease; }
+  &__links a:focus-visible { outline: 2px solid $accent; outline-offset: 3px; }
+  &__links a:active { transform: scale(.98); }
+}
+@media (hover: hover) and (pointer: fine) {
+  .profile-info__links a:hover { color: $accent; background: #fff; transform: translateY(-2px); box-shadow: 0 6px 14px #30343b18; }
+}
+@media (max-width: 900px) {
+  .profile-info { margin-inline: 20px; padding: 23px 20px; }
+  .profile-info__inner { grid-template-columns: 1fr; gap: 30px; }
+  .profile-info h2 { font-size: clamp(32px, 6.7vw, 58px); }
+  .profile-info__index { margin-bottom: 16px; }
+}
+@media (max-width: 360px) {
+  .profile-info { margin-inline: 14px; padding: 18px 12px; }
+  .profile-info__credentials li { padding: 12px; }
+}
+html[lang="th"] .profile-info h2 { letter-spacing: 0; line-height: 1.35; }
+@media (prefers-reduced-motion: reduce) { .profile-info__links a { transition: none; transform: none; } }
+
+// The longer Cyrillic title needs a local scale, not a split inside the word.
+html[lang="ru"] .profile-info__editorial { container-type: inline-size; }
+html[lang="ru"] .profile-info h2 {
+  font-size: clamp(17px, 8.15cqi, 54px);
+  letter-spacing: -.045em;
+  overflow-wrap: normal;
+}
+@supports not (font-size: 1cqi) {
+  html[lang="ru"] .profile-info h2 { font-size: clamp(22px, 2.85vw, 45px); overflow-wrap: anywhere; }
+  @media (max-width: 900px) { html[lang="ru"] .profile-info h2 { font-size: clamp(18px, 5.3vw, 46px); } }
+}

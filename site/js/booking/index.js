@@ -1,6 +1,6 @@
-import { api, requestId } from "./api.js";
-import { state } from "./state.js";
-import { render } from "./renderer.js";
+import { api, requestId } from "./api.js?v=ps4";
+import { state } from "./state.js?v=ps4";
+import { render } from "./renderer.js?v=ps4";
 
 const root = document.getElementById("booking");
 if (root) {
@@ -22,6 +22,7 @@ if (root) {
   function showError(error) {
     state.notice = error.message || "server_error";
     state.error = true;
+    if (["network", "server_error", "session_expired", "demo_busy", "rate_limit", "forbidden"].includes(state.notice)) state.stale = true;
     if (state.notice === "session_expired") state.ready = false;
   }
 
@@ -53,6 +54,7 @@ if (root) {
     } catch (error) {
       if (error.name === "AbortError" || availabilityController !== controller)
         return;
+      state.stale = true;
       state.tables = [];
       state.selected = null;
       showError(error);
@@ -74,6 +76,7 @@ if (root) {
       try {
         applySnapshot(await api("/demo/session", { method: "POST" }));
         state.ready = true;
+        state.stale = false;
         state.notice = "";
         await loadAvailability();
       } catch (error) {
@@ -90,26 +93,31 @@ if (root) {
   async function refresh() {
     if (!state.ready || state.busy || refreshPromise) return refreshPromise;
     refreshPromise = (async () => {
+      // Keep stale reservations visible for context, but never let a visitor act on them.
+      state.refreshing = true;
+      paint();
       try {
         applySnapshot(await api("/booking"));
-        if (state.error) {
+        state.stale = false;
+        await loadAvailability();
+        if (!state.stale && state.error) {
           state.error = false;
           state.notice = "";
         }
-        paint();
-        await loadAvailability();
       } catch (error) {
+        state.stale = true;
         showError(error);
-        paint();
       } finally {
+        state.refreshing = false;
         refreshPromise = null;
+        paint();
       }
     })();
     return refreshPromise;
   }
 
   async function mutate(notice, action) {
-    if (!state.ready || state.busy) return;
+    if (!state.ready || state.busy || state.stale || state.refreshing || state.checking) return;
     state.busy = true;
     state.error = false;
     state.notice = notice;
@@ -124,6 +132,7 @@ if (root) {
           applySnapshot(await api("/booking"));
           await loadAvailability();
         } catch {
+          state.stale = true;
           /* The original error stays visible. */
         }
       }
@@ -145,6 +154,7 @@ if (root) {
 
   for (const field of ["date", "time"])
     get(field).addEventListener("change", () => {
+      if (state.stale || state.refreshing) return;
       state[field === "date" ? "date" : "slot"] = get(field).value;
       state.selected = null;
       state.notice = "";
@@ -236,9 +246,6 @@ if (root) {
     }),
   );
   get("retry").addEventListener("click", () => {
-    state.error = false;
-    state.notice = "";
-    paint();
     if (state.ready) refresh();
     else initialize();
   });

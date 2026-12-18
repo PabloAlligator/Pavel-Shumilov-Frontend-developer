@@ -4,7 +4,7 @@
   // about reveal
   const about = document.querySelector('.about');
   if (!about || !('IntersectionObserver' in window)) return;
-  const motion = matchMedia('(prefers-reduced-motion: no-preference)');
+  const motion = matchMedia('(min-width:769px) and (hover:hover) and (pointer:fine) and (prefers-reduced-motion: no-preference)');
   const elements = [...about.querySelectorAll('[data-about-reveal]')];
   let observer;
 

@@ -1,4 +1,5 @@
 @use "components/booking";
+@use "components/profile";
 @use "components/pwa";
 @use "components/footer-share";
 
@@ -123,40 +124,32 @@ a:focus-visible {
   --gutter: #{$gutter-desktop};
 }
 
-// The personal mark follows the same two-line layout as Dmitry's portfolio.
+// A single ShumDev mark for navigation, in Pavel's warm orange palette.
 .brand {
   display: inline-flex;
-  flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
   justify-self: start;
-  gap: 3px;
+  flex: 0 0 auto;
+  gap: 7px;
+  max-width: 100%;
   color: $graphite;
   border-radius: 6px;
-  line-height: 1;
   white-space: nowrap;
-  transition: color $transition-base, transform $transition-base;
+  transition: filter $transition-base, transform $transition-base;
+}
+.brand__symbol {
+  display: block;
+  width: clamp(29px, 2.8vw, 43px);
+  height: auto;
+  flex: 0 0 auto;
 }
 .brand strong {
-  font-size: clamp(26px, 2.4vw, 36px);
-  font-weight: 800;
-  letter-spacing: -0.075em;
-  line-height: 0.9;
+  font: 800 clamp(14px, 1.35vw, 21px)/1 Arial, sans-serif;
+  letter-spacing: -0.045em;
 }
-.brand strong span,
-.about__personal-mark span {
-  color: $tech-accent-text;
-}
-.brand small {
-  font-size: 8px;
-  font-weight: 700;
-  letter-spacing: 0.19em;
-}
-.brand:hover {
-  color: $black;
-}
-.brand:active {
-  transform: scale(0.97);
-}
+.brand:hover { filter: drop-shadow(0 3px 8px #c65a0026); }
+.brand:active { transform: scale(0.97); }
+.brand:focus-visible { outline: 2px solid $tech-accent-text; outline-offset: 5px; }
 
 // hero wordmark
 .hero__wordmark {
@@ -1379,13 +1372,13 @@ a:focus-visible {
 }
 .engineering-track.is-spatial {
   height: calc(100vh + var(--scroll-distance, 0px));
-  height: calc(100dvh + var(--scroll-distance, 0px));
+  height: calc(100svh + var(--scroll-distance, 0px));
 }
 .is-spatial .engineering-stage {
   position: sticky;
   top: 0;
   height: 100vh;
-  height: 100dvh;
+  height: 100svh;
   overflow: hidden;
   isolation: isolate;
   background: $gray;
@@ -2163,11 +2156,9 @@ a:focus-visible {
   background: #ffffffa6;
 }
 .about__personal-mark {
-  color: $tech-accent-text;
-  font-size: clamp(18px, 2vw, 29px);
-  font-weight: 800;
-  letter-spacing: -0.075em;
-  line-height: 1;
+  display: block;
+  width: 65%;
+  height: auto;
 }
 @media (hover: hover) and (pointer: fine) {
   .about__fact:hover {
@@ -2297,7 +2288,7 @@ a:focus-visible {
 .engineering-track.is-spatial + .about {
   z-index: 1;
   margin-top: -38vh;
-  margin-top: -38dvh;
+  margin-top: -38svh;
 }
 
 // about reveal
@@ -2525,9 +2516,6 @@ html.site-menu-open {
   justify-content: space-between;
   gap: 12px;
 }
-.site-menu__top .brand strong {
-  font-size: 30px;
-}
 .site-menu__close span {
   font-size: 24px;
   font-weight: 400;
@@ -2636,9 +2624,6 @@ html.site-menu-open {
     padding: calc(10px + env(safe-area-inset-top)) 12px 10px;
     border-radius: 0 0 19px 19px;
     gap: 8px;
-  }
-  .site-header .brand strong {
-    font-size: 26px;
   }
   .site-header__actions {
     gap: 8px;
@@ -2837,9 +2822,6 @@ html.site-menu-open {
     border-radius: 19px 19px 0 0;
     padding-inline: 12px;
   }
-  .site-footer .brand strong {
-    font-size: 28px;
-  }
   .site-footer__contacts {
     gap: 12px;
     flex-wrap: wrap;
@@ -2952,9 +2934,6 @@ html.site-menu-open {
   }
 }
 @media (max-width: 360px) {
-  .site-header .brand strong {
-    font-size: 24px;
-  }
   .site-header .language-switch {
     padding: 2px;
     gap: 0;
@@ -3031,3 +3010,69 @@ html:not([lang='en']) .site-menu__footer {
 
 // Integrate the share controls after the original footer styles.
 @include footer-share.styles;
+
+
+// Retain the full wordmark where space allows; keep navigation unobstructed.
+@media (min-width: 1151px) and (max-width: 1290px), (max-width: 390px) {
+  .site-header .brand strong { display: none; }
+}
+
+
+// Touch-first reading: the page never pins the vertical scroll. The gallery
+// uses the browser's own horizontal overflow, not a JS scroll controller.
+.tech-mobile-hint { display: none; }
+@media (max-width: 768px), (pointer: coarse), (hover: none) {
+  .site-header {
+    background: #f0f1f3;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    box-shadow: 0 3px 12px #08080813;
+    transition: none;
+  }
+  .site-header--hidden { transform: none; pointer-events: auto; }
+  .hero__info, .about__founder, .site-footer {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .hero__info { background: #d7d9deed; }
+  .hero__info, .hero__info > span, .hero__info .hero__scroll a {
+    color: #242529;
+    text-shadow: none;
+  }
+  .site-footer { background: #f0f1f3; }
+  .tech-mobile-hint {
+    display: block;
+    margin: 12px 0 0;
+    font-size: 13px;
+    color: $tech-muted;
+  }
+  .engineering-track:not(.is-spatial) .tech-cards {
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-columns: none;
+    grid-auto-columns: min(84%, 315px);
+    gap: 12px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x proximity;
+    overscroll-behavior-x: contain;
+    padding: 3px 3px 18px;
+    scrollbar-width: thin;
+    scrollbar-color: #a74b00 #e0e2e5;
+  }
+  .engineering-track:not(.is-spatial) .tech-card { scroll-snap-align: start; }
+  .engineering-track:not(.is-spatial) .tech-card__surface {
+    min-height: 270px;
+    box-shadow: inset 0 1px 0 #fff, 0 5px 15px #34394416;
+  }
+  .engineering-track:not(.is-spatial) .tech-card__art { min-height: 115px; }
+  .tech-card__art svg { filter: none; }
+  .tech-room { perspective: none; }
+  .technologies, .about, #booking, #profile, #contact, #site-footer {
+    scroll-margin-top: calc(84px + env(safe-area-inset-top));
+  }
+  .about [data-about-reveal].about__reveal-pending {
+    opacity: 1;
+    transform: none;
+  }
+}

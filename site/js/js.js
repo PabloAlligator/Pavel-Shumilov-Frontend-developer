@@ -34,7 +34,13 @@
   }
   if ('ResizeObserver' in window)
     new ResizeObserver(requestFit).observe(wordmarkBox);
-  window.addEventListener('resize', requestFit, { passive: true });
+  // A height-only browser-toolbar resize does not change the wordmark width.
+  let lastWidth = window.innerWidth;
+  window.addEventListener('resize', () => {
+    if (window.innerWidth === lastWidth) return;
+    lastWidth = window.innerWidth;
+    requestFit();
+  }, { passive: true });
   document.fonts?.ready.then(requestFit);
   requestFit();
 
@@ -147,7 +153,7 @@
   if (!gsap) return;
   const mm = gsap.matchMedia();
   // hero intro animation
-  mm.add('(prefers-reduced-motion: no-preference)', () => {
+  mm.add('(min-width:769px) and (hover:hover) and (pointer:fine) and (prefers-reduced-motion: no-preference)', () => {
     const intro = gsap.timeline({
       defaults: { duration: 0.8, ease: 'power3.out' },
     });
@@ -162,7 +168,7 @@
         { opacity: 0, y: 14, stagger: 0.1 },
         '-=.58',
       )
-      .from('.hero__portrait', { opacity: 0, y: 15 }, '-=.75')
+      .from('.hero__portrait', { opacity: 0 }, '-=.75')
       .from(
         '.feature,.hero__info',
         { opacity: 0, y: 12, stagger: 0.09 },
@@ -173,16 +179,8 @@
   mm.add(
     '(min-width: 1101px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)',
     () => {
-      const portrait = hero.querySelector('.hero__portrait');
+      // Keep the portrait anchor stable; the scroll scene owns its movement.
       const wordmark = hero.querySelector('.hero__wordmark span');
-      const moveX = gsap.quickTo(portrait, 'x', {
-        duration: 0.8,
-        ease: 'power3.out',
-      });
-      const moveY = gsap.quickTo(portrait, 'y', {
-        duration: 0.8,
-        ease: 'power3.out',
-      });
       const wordX = gsap.quickTo(wordmark, 'x', {
         duration: 1,
         ease: 'power3.out',
@@ -190,14 +188,9 @@
       const move = (event) => {
         const rect = hero.getBoundingClientRect();
         const x = (event.clientX - rect.left) / rect.width - 0.5;
-        const y = (event.clientY - rect.top) / rect.height - 0.5;
-        moveX(x * 12);
-        moveY(Math.min(0, y * 8));
         wordX(-x * 8);
       };
       const reset = () => {
-        moveX(0);
-        moveY(0);
         wordX(0);
       };
       hero.addEventListener('pointermove', move);

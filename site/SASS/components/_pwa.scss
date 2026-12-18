@@ -1,6 +1,6 @@
 @use "../tokens" as *;
 
-// The install offer follows the portfolio palette and does not block the page.
+// The install offer uses the dark ShumDev app palette and does not block the page.
 .pwa-install {
   position: fixed;
   z-index: 1100;
@@ -11,13 +11,13 @@
   max-height: calc(100dvh - 32px - env(safe-area-inset-top, 0px));
   overflow-y: auto;
   padding: 20px;
-  border: 1px solid #a74b0033;
+  border: 1px solid #ffffff24;
   border-radius: 22px;
-  background: linear-gradient(145deg, #ffffff, #e9ebee);
-  color: $text;
+  background: linear-gradient(145deg, #262626, #121212);
+  color: #f7f7f7;
   box-shadow:
-    0 18px 50px #30343b30,
-    inset 0 1px 2px #fff;
+    0 18px 50px #0006,
+    inset 0 1px 1px #ffffff18;
   animation: pwa-enter 0.65s $ease both;
 
   &[hidden],
@@ -32,13 +32,13 @@
   }
   h2 {
     margin: 0;
-    color: $accent;
+    color: #f7f7f7;
     font-size: 22px;
     letter-spacing: -0.035em;
   }
   &__intro {
     margin: 5px 0 15px;
-    color: $muted;
+    color: #c4c4c4;
     font-size: 14px;
     line-height: 1.4;
   }
@@ -48,7 +48,7 @@
     align-items: center;
     gap: 10px;
     padding: 12px 0;
-    border-top: 1px solid #a74b0019;
+    border-top: 1px solid #ffffff20;
     img {
       width: 44px;
       height: 44px;
@@ -64,7 +64,7 @@
     }
     small {
       margin-top: 4px;
-      color: $muted;
+      color: #c4c4c4;
       font-size: 12px;
     }
   }
@@ -78,7 +78,7 @@
   }
   button:focus-visible,
   a:focus-visible {
-    outline: 2px solid $accent;
+    outline: 2px solid #ff7900;
     outline-offset: 3px;
   }
   &__action,
@@ -88,16 +88,16 @@
     align-items: center;
     justify-content: center;
     min-height: 44px;
-    border: 1px solid #a74b0030;
+    border: 1px solid #ffffff24;
     border-radius: 11px;
   }
   &__action {
     padding: 8px 13px;
     font-size: 13px;
     font-weight: 600;
-    background: linear-gradient(145deg, #bd5c0b, $accent);
+    background: linear-gradient(145deg, #bd5c0b, #a74b00);
     color: #fff;
-    box-shadow: 0 3px 9px #a74b0022;
+    box-shadow: 0 3px 12px #a74b0055;
     text-align: center;
     &:not(:disabled):hover {
       background: #743200;
@@ -111,25 +111,25 @@
   &__close {
     flex: 0 0 44px;
     background: transparent;
-    color: $accent;
+    color: #f7f7f7;
     font-size: 24px;
   }
   &__later {
     width: 100%;
     margin-top: 4px;
-    background: #f7f8fa;
-    color: $accent;
+    background: #ffffff0b;
+    color: #f7f7f7;
     font-size: 13px;
   }
   &__close:hover,
   &__later:hover {
-    background: #a74b0010;
+    background: #ffffff15;
   }
   &__help {
     padding: 0 0 12px;
     font-size: 13px;
     line-height: 1.45;
-    color: $muted;
+    color: #c4c4c4;
   }
 }
 
