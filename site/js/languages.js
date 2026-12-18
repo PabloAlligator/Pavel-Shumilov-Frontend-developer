@@ -16,6 +16,18 @@
     "pwa.later": ["Later", "Позже", "ภายหลัง"],
     "pwa.close": ["Close", "Закрыть", "ปิด"],
 
+    profileheading: ["Professional profile", "Профессиональный профиль", "ข้อมูลวิชาชีพ"],
+    profileq1: ["Who is Pavel Shumilov?", "Кто такой Павел Шумилов?", "พาเวล ชูมิลอฟ คือใคร"],
+    profilea1: ["Pavel Shumilov is a full-stack software engineer and co-founder of ShumDev with over three years of development experience. He graduated with honors from Siberian Federal University (SFU) in 2025.", "Павел Шумилов — full-stack инженер-программист и сооснователь ShumDev с опытом разработки более трёх лет. В 2025 году окончил Сибирский федеральный университет (СФУ) с отличием.", "พาเวล ชูมิลอฟ เป็นวิศวกรซอฟต์แวร์ฟูลสแตกและผู้ร่วมก่อตั้ง ShumDev มีประสบการณ์พัฒนาซอฟต์แวร์มากกว่าสามปี สำเร็จการศึกษาด้วยเกียรตินิยมจากมหาวิทยาลัยสหพันธ์ไซบีเรีย (SFU) ในปี 2025"],
+    profileq2: ["What does ShumDev build?", "Что разрабатывает ShumDev?", "ShumDev พัฒนาอะไร"],
+    profilea2: ["ShumDev develops websites, web applications and business systems. Pavel combines frontend development with backend engineering, including Node.js, Express, REST APIs, Prisma, PostgreSQL and SQLite.", "ShumDev разрабатывает сайты, веб-приложения и системы для бизнеса. Павел совмещает фронтенд и бэкенд-разработку с использованием Node.js, Express, REST API, Prisma, PostgreSQL и SQLite.", "ShumDev พัฒนาเว็บไซต์ เว็บแอปพลิเคชัน และระบบสำหรับธุรกิจ พาเวลผสานการพัฒนาฟรอนต์เอนด์และแบ็กเอนด์ด้วย Node.js, Express, REST API, Prisma, PostgreSQL และ SQLite"],
+    profileq3: ["What does the booking demo show?", "Что демонстрирует система бронирования?", "ระบบจองสาธิตแสดงอะไร"],
+    profilea3: ["The interactive restaurant demo shows how a guest submits a reservation, how the server stores it in SQLite, and how an owner confirms or declines it. It is an isolated demonstration, not a real restaurant booking service.", "Интерактивная демосистема показывает, как гость отправляет заявку, как сервер сохраняет её в SQLite и как владелец подтверждает или отклоняет её. Это изолированная демонстрация, а не сервис реального бронирования.", "ระบบจองร้านอาหารสาธิตแสดงการส่งคำขอของลูกค้า การบันทึกใน SQLite และการยืนยันหรือปฏิเสธโดยเจ้าของร้าน เป็นระบบสาธิตแบบแยกเซสชัน ไม่ใช่บริการจองร้านอาหารจริง"],
+    profileq4: ["Where is Pavel based and how can I contact him?", "Где находится Павел и как с ним связаться?", "พาเวลอยู่ที่ไหนและติดต่ออย่างไร"],
+    profilea4: ["Pavel is based in Thailand. Contact him via Telegram or explore his GitHub profile using the links below. The portfolio is available in English, Russian and Thai.", "Павел базируется в Таиланде. Для связи используйте Telegram, а для знакомства с разработками — GitHub по ссылкам ниже. Визитка доступна на английском, русском и тайском языках.", "พาเวลพำนักอยู่ในประเทศไทย ติดต่อผ่าน Telegram หรือดูผลงานบน GitHub จากลิงก์ด้านล่าง เว็บไซต์นี้มีภาษาอังกฤษ รัสเซีย และไทย"],
+    profilelinks: ["Contact links", "Контакты", "ช่องทางติดต่อ"],
+    bookingnoscript: ["Enable JavaScript to try the booking demo.", "Включите JavaScript, чтобы попробовать систему бронирования.", "เปิดใช้ JavaScript เพื่อทดลองระบบจอง"],
+    qralt: ["QR code for ps.shumdev.ru", "QR-код визитки ps.shumdev.ru", "คิวอาร์โค้ดสำหรับ ps.shumdev.ru"],
     home: ['Home', 'Главная', 'หน้าหลัก'],
     tech: ['Technologies', 'Технологии', 'เทคโนโลยี'],
     about: ['About', 'Обо мне', 'เกี่ยวกับผม'],
@@ -343,16 +355,8 @@
       'ติดต่อผมทาง Telegram โทรศัพท์ หรือ GitHub',
     ],
     dialogtitle: ['Let’s talk.', 'Давайте обсудим.', 'มาคุยกัน'],
-    meta: [
-      'Pavel Shumilov — Full-Stack Software Engineer and co-founder of ShumDev.',
-      'Павел Шумилов — Full-Stack инженер-программист и сооснователь ShumDev.',
-      'พาเวล ชูมิลอฟ — วิศวกรซอฟต์แวร์ฟูลสแตกและผู้ร่วมก่อตั้ง ShumDev',
-    ],
-    pagetitle: [
-      'Pavel Shumilov | ShumDev',
-      'Павел Шумилов | ShumDev',
-      'พาเวล ชูมิลอฟ | ShumDev',
-    ],
+    meta: ["Pavel Shumilov — full-stack software engineer and ShumDev co-founder. Web development, frontend, backend, REST APIs and database architecture. Based in Thailand.", "Павел Шумилов — full-stack разработчик и сооснователь ShumDev. Разработка сайтов, фронтенд, бэкенд, REST API и архитектура баз данных. Таиланд.", "พาเวล ชูมิลอฟ — วิศวกรซอฟต์แวร์ฟูลสแตกและผู้ร่วมก่อตั้ง ShumDev พัฒนาเว็บไซต์ ฟรอนต์เอนด์ แบ็กเอนด์ REST API และฐานข้อมูล พำนักในประเทศไทย"],
+    pagetitle: ["Pavel Shumilov — Full-Stack Engineer | ShumDev", "Павел Шумилов — Full-Stack разработчик | ShumDev", "พาเวล ชูมิลอฟ — นักพัฒนาฟูลสแตก | ShumDev"],
     brandaria: ['Pavel Shumilov — home', 'Павел Шумилов — главная', 'Pavel Shumilov — หน้าหลัก'],
     navaria: ['Primary navigation', 'Основная навигация', 'เมนูหลัก'],
     menunavaria: [
@@ -396,7 +400,6 @@
   };
   const supported = ['en', 'ru', 'th'];
   let language = 'en';
-  const key = 'shumdev-language';
   const text = (id) => messages[id]?.[supported.indexOf(language)] ?? id;
 
   // translate text without removing icons or nested elements
@@ -434,10 +437,14 @@
   }
 
   // language selection
-  function select(next, persist = true) {
+  function select(next) {
     if (!supported.includes(next)) return;
     language = next;
     document.documentElement.lang = next;
+    document.querySelectorAll('[data-language]').forEach((link) => {
+      if (link.dataset.language === next) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    });
     translate(document);
     document
       .querySelectorAll('template')
@@ -448,19 +455,6 @@
         text('dialogtitle');
     document.title = text('pagetitle');
     document.querySelector('meta[name="description"]').content = text('meta');
-    document
-      .querySelectorAll('[data-language]')
-      .forEach((b) =>
-        b.setAttribute('aria-pressed', String(b.dataset.language === next)),
-      );
-    document.querySelectorAll('.language-switch').forEach((el) => {
-      el.hidden = false;
-    });
-    if (persist) {
-      try {
-        localStorage.setItem(key, next);
-      } catch {}
-    }
     document.dispatchEvent(
       new CustomEvent('shumdev:languagechange', { detail: { language: next } }),
     );
@@ -471,14 +465,29 @@
     },
     text,
   };
-  document
-    .querySelectorAll('[data-language]')
-    .forEach((b) =>
-      b.addEventListener('click', () => select(b.dataset.language)),
-    );
-  let saved;
-  try {
-    saved = localStorage.getItem(key);
-  } catch {}
-  select(supported.includes(saved) ? saved : 'en', false);
+  // The URL and server-rendered HTML determine the language, not cookies.
+  // Normal links also work for visitors and crawlers without JavaScript.
+  const routes = { en: '/', ru: '/ru/', th: '/th/' };
+  const seo = {"en": ["<link data-seo=\"\" href=\"https://ps.shumdev.ru/\" rel=\"canonical\"/>", "<link data-seo=\"\" href=\"https://ps.shumdev.ru/\" hreflang=\"en\" rel=\"alternate\"/>", "<link data-seo=\"\" href=\"https://ps.shumdev.ru/ru/\" hreflang=\"ru\" rel=\"alternate\"/>", "<link data-seo=\"\" href=\"https://ps.shumdev.ru/th/\" hreflang=\"th\" rel=\"alternate\"/>", "<link data-seo=\"\" href=\"https://ps.shumdev.ru/\" hreflang=\"x-default\" rel=\"alternate\"/>", "<meta content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" data-seo=\"\" name=\"robots\"/>", "<meta content=\"Pavel Shumilov\" data-seo=\"\" name=\"author\"/>", "<meta content=\"profile\" data-seo=\"\" property=\"og:type\"/>", "<meta content=\"Pavel Shumilov — Full-Stack Engineer | ShumDev\" data-seo=\"\" property=\"og:title\"/>", "<meta content=\"Pavel Shumilov — full-stack software engineer and ShumDev co-founder. Web development, frontend, backend, REST APIs and database architecture. Based in Thailand.\" data-seo=\"\" property=\"og:description\"/>", "<meta content=\"https://ps.shumdev.ru/\" data-seo=\"\" property=\"og:url\"/>", "<meta content=\"ShumDev\" data-seo=\"\" property=\"og:site_name\"/>", "<meta content=\"en_US\" data-seo=\"\" property=\"og:locale\"/>", "<meta content=\"https://ps.shumdev.ru/site/img/hero/portrait.webp\" data-seo=\"\" property=\"og:image\"/>", "<meta content=\"1057\" data-seo=\"\" property=\"og:image:width\"/>", "<meta content=\"928\" data-seo=\"\" property=\"og:image:height\"/>", "<meta content=\"Pavel Shumilov\" data-seo=\"\" property=\"og:image:alt\"/>", "<meta content=\"image/webp\" data-seo=\"\" property=\"og:image:type\"/>", "<meta content=\"ru_RU\" data-seo=\"\" property=\"og:locale:alternate\"/>", "<meta content=\"th_TH\" data-seo=\"\" property=\"og:locale:alternate\"/>", "<meta content=\"summary_large_image\" data-seo=\"\" name=\"twitter:card\"/>", "<meta content=\"Pavel Shumilov — Full-Stack Engineer | ShumDev\" data-seo=\"\" name=\"twitter:title\"/>", "<meta content=\"Pavel Shumilov — full-stack software engineer and ShumDev co-founder. Web development, frontend, backend, REST APIs and database architecture. Based in Thailand.\" data-seo=\"\" name=\"twitter:description\"/>", "<meta content=\"https://ps.shumdev.ru/site/img/hero/portrait.webp\" data-seo=\"\" name=\"twitter:image\"/>", "<meta content=\"Pavel Shumilov\" data-seo=\"\" name=\"twitter:image:alt\"/>", "<script data-seo=\"\" type=\"application/ld+json\">{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://ps.shumdev.ru/#profile-page\",\n      \"url\": \"https://ps.shumdev.ru/\",\n      \"name\": \"Pavel Shumilov — Full-Stack Engineer | ShumDev\",\n      \"description\": \"Pavel Shumilov — full-stack software engineer and ShumDev co-founder. Web development, frontend, backend, REST APIs and database architecture. Based in Thailand.\",\n      \"inLanguage\": \"en\",\n      \"mainEntity\": {\n        \"@id\": \"https://ps.shumdev.ru/#person\"\n      },\n      \"isPartOf\": {\n        \"@id\": \"https://ps.shumdev.ru/#website\"\n      }\n    },\n    {\n      \"@type\": \"Person\",\n      \"@id\": \"https://ps.shumdev.ru/#person\",\n      \"name\": \"Pavel Shumilov\",\n      \"alternateName\": [\n        \"Павел Шумилов\",\n        \"พาเวล ชูมิลอฟ\"\n      ],\n      \"url\": \"https://ps.shumdev.ru/\",\n      \"image\": \"https://ps.shumdev.ru/site/img/hero/portrait.webp\",\n      \"jobTitle\": \"Full-Stack Software Engineer & Co-founder of ShumDev\",\n      \"description\": \"Full-stack software engineer, entrepreneur and co-founder of ShumDev, focused on building reliable, scalable and thoughtfully designed digital products.\",\n      \"worksFor\": {\n        \"@id\": \"https://shumdev.ru/#organization\"\n      },\n      \"alumniOf\": {\n        \"@type\": \"CollegeOrUniversity\",\n        \"name\": \"Siberian Federal University\"\n      },\n      \"knowsAbout\": [\n        \"Web development\",\n        \"Frontend development\",\n        \"Backend development\",\n        \"HTML5\",\n        \"CSS3\",\n        \"JavaScript\",\n        \"Node.js\",\n        \"Express.js\",\n        \"REST API\",\n        \"Prisma ORM\",\n        \"PostgreSQL\",\n        \"SQLite\",\n        \"Linux\",\n        \"Nginx\",\n        \"PWA\"\n      ],\n      \"sameAs\": [\n        \"https://github.com/PabloAlligator\",\n        \"https://t.me/WinnerInYourselfWar\"\n      ]\n    },\n    {\n      \"@type\": \"Organization\",\n      \"@id\": \"https://shumdev.ru/#organization\",\n      \"name\": \"ShumDev\",\n      \"url\": \"https://shumdev.ru/\",\n      \"founder\": {\n        \"@id\": \"https://ps.shumdev.ru/#person\"\n      }\n    },\n    {\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://ps.shumdev.ru/#website\",\n      \"url\": \"https://ps.shumdev.ru/\",\n      \"name\": \"Pavel Shumilov | ShumDev\",\n      \"inLanguage\": [\n        \"en\",\n        \"ru\",\n        \"th\"\n      ],\n      \"publisher\": {\n        \"@id\": \"https://ps.shumdev.ru/#person\"\n      }\n    }\n  ]\n}</script>"], "ru": ["<link data-seo=\"\" href=\"https://ps.shumdev.ru/ru/\" rel=\"canonical\"/>", "<link data-seo=\"\" href=\"https://ps.shumdev.ru/\" hreflang=\"en\" rel=\"alternate\"/>", "<link data-seo=\"\" href=\"https://ps.shumdev.ru/ru/\" hreflang=\"ru\" rel=\"alternate\"/>", "<link data-seo=\"\" href=\"https://ps.shumdev.ru/th/\" hreflang=\"th\" rel=\"alternate\"/>", "<link data-seo=\"\" href=\"https://ps.shumdev.ru/\" hreflang=\"x-default\" rel=\"alternate\"/>", "<meta content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" data-seo=\"\" name=\"robots\"/>", "<meta content=\"Павел Шумилов\" data-seo=\"\" name=\"author\"/>", "<meta content=\"profile\" data-seo=\"\" property=\"og:type\"/>", "<meta content=\"Павел Шумилов — Full-Stack разработчик | ShumDev\" data-seo=\"\" property=\"og:title\"/>", "<meta content=\"Павел Шумилов — full-stack разработчик и сооснователь ShumDev. Разработка сайтов, фронтенд, бэкенд, REST API и архитектура баз данных. Таиланд.\" data-seo=\"\" property=\"og:description\"/>", "<meta content=\"https://ps.shumdev.ru/ru/\" data-seo=\"\" property=\"og:url\"/>", "<meta content=\"ShumDev\" data-seo=\"\" property=\"og:site_name\"/>", "<meta content=\"ru_RU\" data-seo=\"\" property=\"og:locale\"/>", "<meta content=\"https://ps.shumdev.ru/site/img/hero/portrait.webp\" data-seo=\"\" property=\"og:image\"/>", "<meta content=\"1057\" data-seo=\"\" property=\"og:image:width\"/>", "<meta content=\"928\" data-seo=\"\" property=\"og:image:height\"/>", "<meta content=\"Павел Шумилов\" data-seo=\"\" property=\"og:image:alt\"/>", "<meta content=\"image/webp\" data-seo=\"\" property=\"og:image:type\"/>", "<meta content=\"en_US\" data-seo=\"\" property=\"og:locale:alternate\"/>", "<meta content=\"th_TH\" data-seo=\"\" property=\"og:locale:alternate\"/>", "<meta content=\"summary_large_image\" data-seo=\"\" name=\"twitter:card\"/>", "<meta content=\"Павел Шумилов — Full-Stack разработчик | ShumDev\" data-seo=\"\" name=\"twitter:title\"/>", "<meta content=\"Павел Шумилов — full-stack разработчик и сооснователь ShumDev. Разработка сайтов, фронтенд, бэкенд, REST API и архитектура баз данных. Таиланд.\" data-seo=\"\" name=\"twitter:description\"/>", "<meta content=\"https://ps.shumdev.ru/site/img/hero/portrait.webp\" data-seo=\"\" name=\"twitter:image\"/>", "<meta content=\"Павел Шумилов\" data-seo=\"\" name=\"twitter:image:alt\"/>", "<script data-seo=\"\" type=\"application/ld+json\">{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://ps.shumdev.ru/ru/#profile-page\",\n      \"url\": \"https://ps.shumdev.ru/ru/\",\n      \"name\": \"Павел Шумилов — Full-Stack разработчик | ShumDev\",\n      \"description\": \"Павел Шумилов — full-stack разработчик и сооснователь ShumDev. Разработка сайтов, фронтенд, бэкенд, REST API и архитектура баз данных. Таиланд.\",\n      \"inLanguage\": \"ru\",\n      \"mainEntity\": {\n        \"@id\": \"https://ps.shumdev.ru/#person\"\n      },\n      \"isPartOf\": {\n        \"@id\": \"https://ps.shumdev.ru/#website\"\n      }\n    },\n    {\n      \"@type\": \"Person\",\n      \"@id\": \"https://ps.shumdev.ru/#person\",\n      \"name\": \"Pavel Shumilov\",\n      \"alternateName\": [\n        \"Павел Шумилов\",\n        \"พาเวล ชูมิลอฟ\"\n      ],\n      \"url\": \"https://ps.shumdev.ru/\",\n      \"image\": \"https://ps.shumdev.ru/site/img/hero/portrait.webp\",\n      \"jobTitle\": \"Full-Stack инженер-программист и сооснователь ShumDev\",\n      \"description\": \"Full-Stack инженер-программист, предприниматель и сооснователь ShumDev, специализирующийся на создании надёжных, масштабируемых и продуманных цифровых продуктов.\",\n      \"worksFor\": {\n        \"@id\": \"https://shumdev.ru/#organization\"\n      },\n      \"alumniOf\": {\n        \"@type\": \"CollegeOrUniversity\",\n        \"name\": \"Siberian Federal University\"\n      },\n      \"knowsAbout\": [\n        \"Web development\",\n        \"Frontend development\",\n        \"Backend development\",\n        \"HTML5\",\n        \"CSS3\",\n        \"JavaScript\",\n        \"Node.js\",\n        \"Express.js\",\n        \"REST API\",\n        \"Prisma ORM\",\n        \"PostgreSQL\",\n        \"SQLite\",\n        \"Linux\",\n        \"Nginx\",\n        \"PWA\"\n      ],\n      \"sameAs\": [\n        \"https://github.com/PabloAlligator\",\n        \"https://t.me/WinnerInYourselfWar\"\n      ]\n    },\n    {\n      \"@type\": \"Organization\",\n      \"@id\": \"https://shumdev.ru/#organization\",\n      \"name\": \"ShumDev\",\n      \"url\": \"https://shumdev.ru/\",\n      \"founder\": {\n        \"@id\": \"https://ps.shumdev.ru/#person\"\n      }\n    },\n    {\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://ps.shumdev.ru/#website\",\n      \"url\": \"https://ps.shumdev.ru/\",\n      \"name\": \"Pavel Shumilov | ShumDev\",\n      \"inLanguage\": [\n        \"en\",\n        \"ru\",\n        \"th\"\n      ],\n      \"publisher\": {\n        \"@id\": \"https://ps.shumdev.ru/#person\"\n      }\n    }\n  ]\n}</script>"], "th": ["<link data-seo=\"\" href=\"https://ps.shumdev.ru/th/\" rel=\"canonical\"/>", "<link data-seo=\"\" href=\"https://ps.shumdev.ru/\" hreflang=\"en\" rel=\"alternate\"/>", "<link data-seo=\"\" href=\"https://ps.shumdev.ru/ru/\" hreflang=\"ru\" rel=\"alternate\"/>", "<link data-seo=\"\" href=\"https://ps.shumdev.ru/th/\" hreflang=\"th\" rel=\"alternate\"/>", "<link data-seo=\"\" href=\"https://ps.shumdev.ru/\" hreflang=\"x-default\" rel=\"alternate\"/>", "<meta content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" data-seo=\"\" name=\"robots\"/>", "<meta content=\"พาเวล ชูมิลอฟ\" data-seo=\"\" name=\"author\"/>", "<meta content=\"profile\" data-seo=\"\" property=\"og:type\"/>", "<meta content=\"พาเวล ชูมิลอฟ — นักพัฒนาฟูลสแตก | ShumDev\" data-seo=\"\" property=\"og:title\"/>", "<meta content=\"พาเวล ชูมิลอฟ — วิศวกรซอฟต์แวร์ฟูลสแตกและผู้ร่วมก่อตั้ง ShumDev พัฒนาเว็บไซต์ ฟรอนต์เอนด์ แบ็กเอนด์ REST API และฐานข้อมูล พำนักในประเทศไทย\" data-seo=\"\" property=\"og:description\"/>", "<meta content=\"https://ps.shumdev.ru/th/\" data-seo=\"\" property=\"og:url\"/>", "<meta content=\"ShumDev\" data-seo=\"\" property=\"og:site_name\"/>", "<meta content=\"th_TH\" data-seo=\"\" property=\"og:locale\"/>", "<meta content=\"https://ps.shumdev.ru/site/img/hero/portrait.webp\" data-seo=\"\" property=\"og:image\"/>", "<meta content=\"1057\" data-seo=\"\" property=\"og:image:width\"/>", "<meta content=\"928\" data-seo=\"\" property=\"og:image:height\"/>", "<meta content=\"พาเวล ชูมิลอฟ\" data-seo=\"\" property=\"og:image:alt\"/>", "<meta content=\"image/webp\" data-seo=\"\" property=\"og:image:type\"/>", "<meta content=\"en_US\" data-seo=\"\" property=\"og:locale:alternate\"/>", "<meta content=\"ru_RU\" data-seo=\"\" property=\"og:locale:alternate\"/>", "<meta content=\"summary_large_image\" data-seo=\"\" name=\"twitter:card\"/>", "<meta content=\"พาเวล ชูมิลอฟ — นักพัฒนาฟูลสแตก | ShumDev\" data-seo=\"\" name=\"twitter:title\"/>", "<meta content=\"พาเวล ชูมิลอฟ — วิศวกรซอฟต์แวร์ฟูลสแตกและผู้ร่วมก่อตั้ง ShumDev พัฒนาเว็บไซต์ ฟรอนต์เอนด์ แบ็กเอนด์ REST API และฐานข้อมูล พำนักในประเทศไทย\" data-seo=\"\" name=\"twitter:description\"/>", "<meta content=\"https://ps.shumdev.ru/site/img/hero/portrait.webp\" data-seo=\"\" name=\"twitter:image\"/>", "<meta content=\"พาเวล ชูมิลอฟ\" data-seo=\"\" name=\"twitter:image:alt\"/>", "<script data-seo=\"\" type=\"application/ld+json\">{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://ps.shumdev.ru/th/#profile-page\",\n      \"url\": \"https://ps.shumdev.ru/th/\",\n      \"name\": \"พาเวล ชูมิลอฟ — นักพัฒนาฟูลสแตก | ShumDev\",\n      \"description\": \"พาเวล ชูมิลอฟ — วิศวกรซอฟต์แวร์ฟูลสแตกและผู้ร่วมก่อตั้ง ShumDev พัฒนาเว็บไซต์ ฟรอนต์เอนด์ แบ็กเอนด์ REST API และฐานข้อมูล พำนักในประเทศไทย\",\n      \"inLanguage\": \"th\",\n      \"mainEntity\": {\n        \"@id\": \"https://ps.shumdev.ru/#person\"\n      },\n      \"isPartOf\": {\n        \"@id\": \"https://ps.shumdev.ru/#website\"\n      }\n    },\n    {\n      \"@type\": \"Person\",\n      \"@id\": \"https://ps.shumdev.ru/#person\",\n      \"name\": \"Pavel Shumilov\",\n      \"alternateName\": [\n        \"Павел Шумилов\",\n        \"พาเวล ชูมิลอฟ\"\n      ],\n      \"url\": \"https://ps.shumdev.ru/\",\n      \"image\": \"https://ps.shumdev.ru/site/img/hero/portrait.webp\",\n      \"jobTitle\": \"วิศวกรซอฟต์แวร์ฟูลสแตกและผู้ร่วมก่อตั้ง ShumDev\",\n      \"description\": \"ผมเป็นวิศวกรซอฟต์แวร์ฟูลสแตก ผู้ประกอบการ และผู้ร่วมก่อตั้ง ShumDev มุ่งเน้นการสร้างผลิตภัณฑ์ดิจิทัลที่เชื่อถือได้ รองรับการขยายตัว และได้รับการออกแบบอย่างรอบคอบ\",\n      \"worksFor\": {\n        \"@id\": \"https://shumdev.ru/#organization\"\n      },\n      \"alumniOf\": {\n        \"@type\": \"CollegeOrUniversity\",\n        \"name\": \"Siberian Federal University\"\n      },\n      \"knowsAbout\": [\n        \"Web development\",\n        \"Frontend development\",\n        \"Backend development\",\n        \"HTML5\",\n        \"CSS3\",\n        \"JavaScript\",\n        \"Node.js\",\n        \"Express.js\",\n        \"REST API\",\n        \"Prisma ORM\",\n        \"PostgreSQL\",\n        \"SQLite\",\n        \"Linux\",\n        \"Nginx\",\n        \"PWA\"\n      ],\n      \"sameAs\": [\n        \"https://github.com/PabloAlligator\",\n        \"https://t.me/WinnerInYourselfWar\"\n      ]\n    },\n    {\n      \"@type\": \"Organization\",\n      \"@id\": \"https://shumdev.ru/#organization\",\n      \"name\": \"ShumDev\",\n      \"url\": \"https://shumdev.ru/\",\n      \"founder\": {\n        \"@id\": \"https://ps.shumdev.ru/#person\"\n      }\n    },\n    {\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://ps.shumdev.ru/#website\",\n      \"url\": \"https://ps.shumdev.ru/\",\n      \"name\": \"Pavel Shumilov | ShumDev\",\n      \"inLanguage\": [\n        \"en\",\n        \"ru\",\n        \"th\"\n      ],\n      \"publisher\": {\n        \"@id\": \"https://ps.shumdev.ru/#person\"\n      }\n    }\n  ]\n}</script>"]};
+  function navigate(next, push) {
+    if (!supported.includes(next) || next === language) return;
+    if (push) history.pushState(history.state, '', routes[next]);
+    const template = document.createElement('template');
+    template.innerHTML = seo[next].join('');
+    document.head.querySelectorAll('[data-seo]').forEach(node => node.remove());
+    document.head.append(template.content);
+    select(next);
+  }
+  document.addEventListener('click', (event) => {
+    const link = event.target.closest?.('a[data-language]');
+    if (!link || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || link.target || link.hasAttribute('download')) return;
+    if (!supported.includes(link.dataset.language)) return;
+    event.preventDefault();
+    navigate(link.dataset.language, true);
+  });
+  window.addEventListener('popstate', () => {
+    const next = supported.find(lang => routes[lang] === location.pathname);
+    if (next) navigate(next, false);
+  });
+  select(document.documentElement.lang);
 })();

@@ -38,6 +38,11 @@ export function createApp(
     }),
   );
   app.use(express.json({ limit: "8kb" }));
+  // Booking session data and health endpoints are not search content.
+  app.use("/api", (req, res, next) => {
+    res.set("X-Robots-Tag", "noindex, nofollow");
+    next();
+  });
   app.use("/api", healthRoutes(db), bookingRoutes(db, secure));
   app.use("/api", (req, res) => res.status(404).json({ error: "not_found" }));
   // Serve only the assets intended for browsers; never expose the repository root.
@@ -50,7 +55,26 @@ export function createApp(
       }),
     );
   }
-  app.use(express.static(resolve(root, "public"), { dotfiles: "deny" }));
+  // Canonical language paths prevent duplicate index.html URLs.
+  const canonicalPaths = new Map([
+    ["/index.html", "/"], ["/en", "/"], ["/en/", "/"],
+    ["/en/index.html", "/"], ["/ru", "/ru/"], ["/ru/index.html", "/ru/"],
+    ["/th", "/th/"], ["/th/index.html", "/th/"],
+  ]);
+  app.use((req, res, next) => {
+    const target = canonicalPaths.get(req.path);
+    if (target && ["GET", "HEAD"].includes(req.method)) {
+      const query = req.originalUrl.indexOf("?");
+      return res.redirect(301, target + (query < 0 ? "" : req.originalUrl.slice(query)));
+    }
+    next();
+  });
+  app.use(express.static(resolve(root, "public"), {
+    dotfiles: "deny",
+    setHeaders(res, path) {
+      if (path.endsWith("offline.html")) res.set("X-Robots-Tag", "noindex, nofollow");
+    },
+  }));
   app.use((req, res) => res.status(404).type("text").send("Not found"));
   app.use(errorHandler);
   return app;

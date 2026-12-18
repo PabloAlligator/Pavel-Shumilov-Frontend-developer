@@ -6,15 +6,7 @@ test("Pavel's real contacts, QR modal and translations", async ({ page }) => {
     ru: "Отсканируйте, чтобы связаться",
     th: "สแกนเพื่อเชื่อมต่อ",
   })) {
-    await page.goto("/");
-    await page.evaluate(
-      (lang) =>
-        window.shumdevLanguage &&
-        document
-          .querySelector(".site-header [data-language='" + lang + "']")
-          .click(),
-      lang,
-    );
+    await page.goto(lang === "en" ? "/" : "/" + lang + "/");
     const footer = page.locator(".site-footer");
     await expect(footer.locator(".footer-share__contact")).toHaveCount(3);
     await expect(

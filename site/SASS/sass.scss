@@ -2885,7 +2885,7 @@ html.site-menu-open {
 .language-switch[hidden] {
   display: none;
 }
-.language-switch button {
+.language-switch [data-language] {
   display: grid;
   place-items: center;
   min-width: 29px;
@@ -2903,17 +2903,17 @@ html.site-menu-open {
     box-shadow $transition-base,
     transform $transition-base;
 }
-.language-switch button[aria-pressed='true'] {
+.language-switch [data-language][aria-current='page'] {
   background: #242424;
   color: #fff;
   box-shadow: 0 3px 8px rgba(8, 8, 8, 0.12);
 }
 @media (hover: hover) and (pointer: fine) {
-  .language-switch button:not([aria-pressed='true']):hover {
+  .language-switch [data-language]:not([aria-current='page']):hover {
     background: rgba(255, 255, 255, 0.8);
   }
 }
-.language-switch button:active {
+.language-switch [data-language]:active {
   transform: scale(0.96);
 }
 .language-switch--menu {
@@ -2921,7 +2921,7 @@ html.site-menu-open {
   width: fit-content;
   margin-bottom: 12px;
 }
-.language-switch--menu button {
+.language-switch--menu [data-language] {
   min-width: 46px;
   min-height: 40px;
 }
@@ -2946,7 +2946,7 @@ html.site-menu-open {
   .site-header .language-menu-label {
     display: none;
   }
-  .language-switch button {
+  .language-switch [data-language] {
     min-width: 27px;
     min-height: 32px;
   }
@@ -3015,10 +3015,10 @@ html:not([lang='en']) .site-menu__footer {
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .language-switch button {
+  .language-switch [data-language] {
     transition: none;
   }
-  .language-switch button:active {
+  .language-switch [data-language]:active {
     transform: none;
   }
 }

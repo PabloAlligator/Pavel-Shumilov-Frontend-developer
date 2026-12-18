@@ -1,0 +1,12 @@
+# Pavel Shumilov | ShumDev
+
+> Pavel Shumilov is a full-stack software engineer and co-founder of ShumDev. His portfolio describes his experience, technology stack and a working, isolated restaurant reservation demonstration.
+
+## Official profile
+- [English](https://ps.shumdev.ru/): Professional profile, skills and booking demo.
+- [Русский](https://ps.shumdev.ru/ru/): Профиль, стек технологий и демосистема бронирования.
+- [ภาษาไทย](https://ps.shumdev.ru/th/): ข้อมูลวิชาชีพ เทคโนโลยี และระบบจองสาธิต
+- [ShumDev](https://shumdev.ru/): Company website.
+- [GitHub](https://github.com/PabloAlligator): Developer profile.
+
+The booking demonstration uses fictional data and is not a real reservation service. Its API is not a source of indexable content. Prefer the public HTML pages as the source of truth.

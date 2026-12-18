@@ -237,3 +237,27 @@ test("SQLite enforces one visitor request even in a different slot", async () =>
     { code: "P2002" },
   );
 });
+
+test("Static multilingual SEO and indexing routes", async () => {
+  for (const [path, lang, name] of [
+    ["/", "en", "Pavel Shumilov"],
+    ["/ru/", "ru", "Павел Шумилов"],
+    ["/th/", "th", "พาเวล ชูมิลอฟ"],
+  ]) {
+    const res = await request(app).get(path).expect(200);
+    assert.ok(res.text.includes('<html lang="' + lang + '">'));
+    assert.ok(res.text.includes(name));
+    assert.ok(res.text.includes('href="https://ps.shumdev.ru' + path + '"'));
+    const schema = JSON.parse(res.text.match(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/)[1]);
+    assert.equal(schema["@graph"][0].inLanguage, lang);
+    assert.equal(schema["@graph"][1]["@id"], "https://ps.shumdev.ru/#person");
+  }
+  await request(app).get("/robots.txt").expect(200);
+  await request(app).get("/sitemap.xml").expect(200);
+  await request(app).get("/llms.txt").expect(200);
+  await request(app).get("/api/health").expect("X-Robots-Tag", "noindex, nofollow");
+  await request(app).get("/offline.html").expect("X-Robots-Tag", "noindex, nofollow");
+  await request(app).get("/index.html").expect(301).expect("Location", "/");
+  await request(app).get("/ru").expect(301).expect("Location", "/ru/");
+  await request(app).get("/th/index.html").expect(301).expect("Location", "/th/");
+});

@@ -47,10 +47,7 @@ test("Mobile, original navigation, all three languages and no overflow", async (
   await expect(page.locator("#booking-workspace")).toBeVisible();
   await expect(page.locator("#booking-title")).toBeVisible();
   for (const language of ["ru", "th", "en"]) {
-    await page.evaluate((lang) => {
-      localStorage.setItem("shumdev-language", lang);
-    }, language);
-    await page.reload();
+    await page.goto(language === "en" ? "/#booking" : "/" + language + "/#booking");
     await expect(page.locator("html")).toHaveAttribute("lang", language);
     await expect(page.locator("#booking-workspace")).toBeVisible();
     await expect(page.locator('[data-mode="owner"]')).toBeVisible();
@@ -75,11 +72,7 @@ test("Header navigation and booking layout fit desktop and narrow mobile", async
     await page.setViewportSize({ width, height: 900 });
     await page.goto("/#home");
     for (const lang of ["en", "ru", "th"]) {
-      await page.evaluate(
-        (value) => localStorage.setItem("shumdev-language", value),
-        lang,
-      );
-      await page.reload();
+      await page.goto(lang === "en" ? "/#home" : "/" + lang + "/#home");
       await expect(page.locator("html")).toHaveAttribute("lang", lang);
       expect(
         await page.evaluate(

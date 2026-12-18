@@ -14,8 +14,12 @@ test("Installation offer appears after ten seconds and returns next visit", asyn
   await expect(panel.locator("a")).toHaveCount(0);
   await expect(panel.locator(".pwa-install__app")).toHaveCount(1);
   await expect(panel.locator("[data-pwa-install]")).toBeEnabled();
-  await page.locator(".language-switch [data-language='ru']").first().click();
+  // Each locale is a full document; verify the installation offer on the localized visit.
+  await page.goto("/ru/");
+  await expect(page).toHaveURL(/\/ru\/$/);
+  await page.clock.runFor(10_100);
   await expect(panel.locator("h2")).toHaveText("Всегда под рукой");
+  await expect(panel).toBeVisible();
   await panel.locator(".pwa-install__later").click();
   await expect(panel).toBeHidden();
   await page.clock.runFor(15_000);
