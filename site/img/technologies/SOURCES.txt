@@ -1,0 +1,6 @@
+Technology icon sources (local copies; trademarks belong to their respective owners).
+Devicon v2.17.0 — https://github.com/devicons/devicon (MIT; see DEVICON-LICENSE.txt).
+HTML5, CSS3, Sass, JavaScript, Node.js, Express, PostgreSQL, SQLite, Prisma, Linux, Nginx, Git, GitHub.
+Simple Icons v14.15.0 — https://github.com/simple-icons/simple-icons (CC0; see SIMPLE-ICONS-LICENSE.txt).
+GreenSock/GSAP, PM2, PWA, OpenAI. Fill colors adapted for this portfolio.
+REST API and Security: custom pictograms; no brand logo is implied.

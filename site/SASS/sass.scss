@@ -3076,3 +3076,78 @@ html:not([lang='en']) .site-menu__footer {
     transform: none;
   }
 }
+
+/* Technology logos: local, square visual box, preserved brand proportions. */
+.tech-card__logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: 100%;
+  min-width: 0;
+  padding: 8px;
+}
+.tech-card__logo {
+  display: block;
+  width: clamp(88px, 8vw, 128px);
+  height: clamp(88px, 8vw, 128px);
+  max-width: 100%;
+  object-fit: contain;
+  flex: 0 1 auto;
+  filter: drop-shadow(0 5px 8px #30343c16);
+}
+.tech-card__logos--pair .tech-card__logo {
+  width: clamp(64px, 6vw, 92px);
+  height: clamp(64px, 6vw, 92px);
+}
+.is-spatial .tech-card__logo {
+  width: clamp(90px, min(12vw, 19vh), 160px);
+  height: clamp(90px, min(12vw, 19vh), 160px);
+}
+.is-spatial .tech-card__logos--pair .tech-card__logo {
+  width: clamp(56px, min(8vw, 14vh), 108px);
+  height: clamp(56px, min(8vw, 14vh), 108px);
+}
+/* Footer: explicit dimensions and flex centering avoid mobile Safari grid/aspect-ratio issues. */
+.footer-share__contacts {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.footer-share__contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 52px;
+  width: 52px;
+  height: 52px;
+  min-height: 52px;
+  padding: 0;
+  box-sizing: border-box;
+  line-height: 1;
+  aspect-ratio: auto;
+  text-decoration: none;
+}
+.footer-share__contact svg {
+  display: block;
+  flex-shrink: 0;
+  width: 23px;
+  height: 23px;
+}
+.footer-share__contact:focus-visible {
+  outline: 2px solid #a74b00;
+  outline-offset: 3px;
+}
+@media (max-width: 768px), (pointer: coarse), (hover: none) {
+  .tech-card__logo {
+    width: 88px;
+    height: 88px;
+    filter: none;
+  }
+  .tech-card__logos--pair .tech-card__logo {
+    width: 62px;
+    height: 62px;
+  }
+}
+
